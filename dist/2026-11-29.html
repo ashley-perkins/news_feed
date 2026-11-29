@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aiashley — Global Digest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@300;400&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* ─── TOKENS ─── */
+        :root {
+            --bg:          #0D0D0D;
+            --bg-card:     #141414;
+            --bg-surface:  #1A1A1A;
+            --border:      #2A2A2A;
+            --border-subtle: #1E1E1E;
+            --text-primary:   #F0EDE8;
+            --text-secondary: #8A8480;
+            --text-tertiary:  #5A5550;
+            --gold:        #C17D3C;
+            --gold-dim:    #C17D3C30;
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body:    'IBM Plex Sans', sans-serif;
+            --font-mono:    'IBM Plex Mono', monospace;
+        }
+
+        /* ─── RESET ─── */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: var(--bg);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-weight: 300;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* ─── GRAIN OVERLAY ─── */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.4;
+        }
+
+        /* ─── LAYOUT ─── */
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ─── HEADER ─── */
+        header {
+            padding: 64px 0 48px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .masthead {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 32px;
+        }
+
+        .wordmark {
+            font-family: var(--font-mono);
+            font-weight: 300;
+            font-size: 13px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+        }
+
+        .edition-info {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .header-title {
+            font-family: var(--font-display);
+            font-size: clamp(36px, 6vw, 58px);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .header-subtitle {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        /* ─── DAILY BRIEF ─── */
+        .brief-section {
+            padding: 40px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .section-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-label::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        .daily-brief-text {
+            font-family: var(--font-display);
+            font-size: 17px;
+            font-weight: 400;
+            line-height: 1.75;
+            color: var(--text-primary);
+            max-width: 720px;
+        }
+
+        .daily-brief-text cite {
+            font-style: normal;
+            color: var(--gold);
+            font-size: 0.85em;
+            font-family: var(--font-mono);
+            vertical-align: super;
+            font-size: 10px;
+            letter-spacing: 0.05em;
+        }
+
+        /* ─── TOP STORIES ─── */
+        .stories-section {
+            padding: 40px 0;
+        }
+
+        .story-card {
+            padding: 32px 0;
+            border-bottom: 1px solid var(--border-subtle);
+            position: relative;
+        }
+
+        .story-card::before {
+            content: '';
+            position: absolute;
+            left: -24px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--cat-color, var(--gold));
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+
+        .story-card:hover::before {
+            opacity: 1;
+        }
+
+        .story-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .story-number {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .category-tag {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            border: 1px solid;
+            border-radius: 2px;
+        }
+
+        .story-headline {
+            font-family: var(--font-display);
+            font-size: clamp(20px, 3vw, 26px);
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+            letter-spacing: -0.01em;
+        }
+
+        .story-bullets {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .story-bullets li {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            padding: 4px 0 4px 16px;
+            position: relative;
+            font-weight: 300;
+        }
+
+        .story-bullets li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--text-tertiary);
+            font-size: 12px;
+        }
+
+        .source-coverage {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .coverage-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text-tertiary);
+            padding-top: 5px;
+            white-space: nowrap;
+        }
+
+        .source-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .source-chip {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            padding: 4px 10px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            border-radius: 2px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.15s;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .source-chip:hover {
+            border-color: var(--gold);
+            color: var(--text-primary);
+            background: var(--gold-dim);
+        }
+
+        .framing-note {
+            font-size: 9px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.05em;
+            font-style: italic;
+        }
+
+        /* ─── ADDITIONAL STORIES ─── */
+        .additional-section {
+            padding: 40px 0 80px;
+        }
+
+        .additional-list {
+            list-style: none;
+        }
+
+        .additional-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .additional-item a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            line-height: 1.5;
+            transition: color 0.15s;
+            flex: 1;
+        }
+
+        .additional-item a:hover {
+            color: var(--text-primary);
+        }
+
+        .additional-source {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+            white-space: nowrap;
+        }
+
+        /* ─── FOOTER ─── */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 32px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-brand {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.15em;
+        }
+
+        .footer-brand span {
+            color: var(--gold);
+        }
+
+        .footer-meta {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 600px) {
+            .masthead { flex-direction: column; gap: 8px; }
+            .additional-item { flex-direction: column; gap: 4px; }
+            footer { flex-direction: column; gap: 12px; text-align: center; }
+        }
+
+        /* ─── FADE IN ─── */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .story-card, .brief-section, .additional-section {
+            animation: fadeUp 0.4s ease both;
+        }
+
+        .story-card:nth-child(1) { animation-delay: 0.05s; }
+        .story-card:nth-child(2) { animation-delay: 0.10s; }
+        .story-card:nth-child(3) { animation-delay: 0.15s; }
+        .story-card:nth-child(4) { animation-delay: 0.20s; }
+        .story-card:nth-child(5) { animation-delay: 0.25s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <div class="masthead">
+                <span class="wordmark">aiashley — global digest</span>
+                <span class="edition-info">Generated 14:50 UTC</span>
+            </div>
+            <h1 class="header-title">Sunday, November 29, 2026</h1>
+            <p class="header-subtitle">International News · 16 Sources · 4 Regions</p>
+        </header>
+
+        <section class="brief-section">
+            <div class="section-label">Daily Brief</div>
+            <p class="daily-brief-text">Spain heads to the polls today in a snap general election that could bring the far-right Vox party into government for the first time since the country's democratic transition, with housing affordability dominating voter concerns [BBC, France 24, RFI, Le Monde, Financial Times]. In Israel, coalition talks between caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot concluded without agreement, leaving the country's political deadlock unresolved after October's inconclusive election [BBC, Al Jazeera, France 24]. Switzerland voted to ease its strict arms export rules, with exit polls showing 54% support for allowing weapons sales to 36 Western nations even during wartime, though Ukraine remains excluded [BBC]. The International Criminal Court opens the trial of former Philippine President Rodrigo Duterte on Monday for crimes against humanity related to his anti-drug campaign [BBC, Nikkei Asia]. Meanwhile, Iran's currency collapsed past 3 million rials to the dollar amid ongoing US sanctions and regional conflict [Al Jazeera], and the Saudi-led coalition urged Houthis to accept a UN peace plan, warning it has drawn a 'red line' around Yemen's interim capital Aden [Al Jazeera, ABC Australia].</p>
+        </section>
+
+        <section class="stories-section">
+            <div class="section-label">Top Stories</div>
+            
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">01</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">Spain Votes in Snap Election That Could Bring Far-Right Into Government</h2>
+            <ul class="story-bullets"><li>Polls opened across Spain for a snap general election called by Socialist PM Pedro Sánchez after parliament rejected his housing reform legislation</li><li>Opinion polls show Sánchez's PSOE trailing the conservative People's Party (PP), which may need far-right Vox support to form a majority</li><li>Housing affordability has emerged as the dominant campaign issue, alongside cost of living and immigration concerns</li><li>A PP-Vox coalition would mark the first time the far right enters Spain's national government since the post-Franco democratic transition</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="#" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC<span class="framing-note">Focused on procedural details and Sánchez's political survival record</span>
+            </a>
+            <a href="https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Emphasized housing crisis as primary voter concern</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="source-chip lean-center">
+                RFI<span class="framing-note">Highlighted European-wide implications and Sánchez as leftist leader</span>
+            </a>
+            <a href="https://www.lemonde.fr/en/environment/article/2026/11/29/in-northwestern-china-a-small-wildcat-stands-up-to-a-giant-wind-farm-project_6790984_114.html" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Le Monde<span class="framing-note">Emphasized risk of far-right entering government</span>
+            </a>
+            <a href="https://www.ft.com/content/c97c3995-0e48-4071-818b-6494d897018f?syn-25a6b1a6=1" target="_blank" rel="noopener" class="source-chip lean-centerright">
+                Financial Times<span class="framing-note">Framed Vox as likely junior partner in PP-led government</span>
+            </a>
+            <a href="https://www.thehindu.com/entertainment/movies/iffi-2026-turkish-filmmaker-faysal-soysal-dedicates-iffi-gandhi-medal-for-rahma-to-palestinians-israeli-diplomat-objects/article71757120.ece" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                The Hindu<span class="framing-note">Provided broader context on Spain's eight years under Sánchez</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">02</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">Netanyahu-Eisenkot Coalition Talks End Without Agreement as Israel's Political Deadlock Continues</h2>
+            <ul class="story-bullets"><li>Israeli caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot held two-hour talks in Tel Aviv but failed to reach a unity government deal</li><li>Neither bloc won a majority in October 27 elections: Netanyahu's bloc holds 53 seats, Eisenkot's holds 48, both short of the 61 needed</li><li>Eisenkot will now focus on forming a government with parties in his own bloc, while leaving the door open for Likud to join later</li><li>Eisenkot faces a December 6 deadline to form an administration</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="#" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC<span class="framing-note">Reported no further talks planned between negotiating teams</span>
+            </a>
+            <a href="https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Al Jazeera<span class="framing-note">Emphasized Netanyahu's fight for political survival</span>
+            </a>
+            <a href="https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Noted Eisenkot left door open for Likud to join government later</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #7B6FB0">
+            <div class="story-meta">
+                <span class="story-number">03</span>
+                <span class="category-tag" style="color: #7B6FB0; border-color: #7B6FB040">Policy</span>
+            </div>
+            <h2 class="story-headline">Switzerland Votes to Ease Arms Export Rules for 36 Western Nations</h2>
+            <ul class="story-bullets"><li>Exit polls show 54% of Swiss voters approved easing strict arms export restrictions for 36 Western countries including EU members, US, UK, and Japan</li><li>The reform allows weapons sales to these nations even when they are at war, without requiring consultation on future transfers</li><li>Ukraine will not benefit as exports there remain prohibited; Russia is under embargo</li><li>Supporters argued the change was necessary to keep Switzerland's arms industry competitive; opponents said it undermines neutrality</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="#" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #B05A5A">
+            <div class="story-meta">
+                <span class="story-number">04</span>
+                <span class="category-tag" style="color: #B05A5A; border-color: #B05A5A40">Conflict</span>
+            </div>
+            <h2 class="story-headline">Former Philippine President Duterte's ICC Trial for Crimes Against Humanity Opens Monday</h2>
+            <ul class="story-bullets"><li>The International Criminal Court will begin trial of former President Rodrigo Duterte, 81, on charges of murder and attempted murder during his anti-drug campaign</li><li>Thousands of alleged drug dealers were killed in the campaign; many families say victims were innocent</li><li>Duterte's supporters argue the Philippines sold out national sovereignty by sending him to a foreign court</li><li>For victims' families, the trial brings accountability denied to them in the Philippines over the past decade</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="#" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC<span class="framing-note">Included detailed testimony from victims' families</span>
+            </a>
+            <a href="https://asia.nikkei.com/business/education/a-school-for-north-korean-defector-children-tests-south-korean-tolerance" target="_blank" rel="noopener" class="source-chip lean-center">
+                Nikkei Asia<span class="framing-note">Brief mention as part of weekly preview; noted proceedings could last years</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #4A9E8E">
+            <div class="story-meta">
+                <span class="story-number">05</span>
+                <span class="category-tag" style="color: #4A9E8E; border-color: #4A9E8E40">Economics</span>
+            </div>
+            <h2 class="story-headline">Iran's Currency Crashes Past 3 Million Rials to the Dollar Amid US Sanctions</h2>
+            <ul class="story-bullets"><li>Iran's rial surpassed 3 million to the US dollar in open market trading, up from 1.15 million a year ago</li><li>The collapse follows nine months of US-Israeli strikes on Iranian infrastructure and US Treasury's 'Operation Economic Outcast' targeting Iran's income</li><li>A US naval blockade on Iran's southern ports has halted oil exports</li><li>The rial traded at under 40,000 to the dollar nine years ago before Trump withdrew from the 2015 nuclear deal</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Al Jazeera<span class="framing-note">Emphasized US economic pressure and war context as primary causes</span>
+            </a></div>
+            </div>
+        </article>
+        </section>
+
+        <section class="additional-section">
+            <div class="section-label">Also Today</div>
+            <ul class="additional-list">
+                
+        <li class="additional-item">
+            <a href="https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan" target="_blank" rel="noopener">Saudi-led coalition says Yemen war could end 'tomorrow' if Houthis accept UN peace plan, draws 'red line' around Aden</a>
+            <span class="additional-source">Al Jazeera, ABC Australia</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.rfi.fr/en/international/20261129-france-uk-and-six-other-countries-call-for-palestinian-elections-in-early-2027" target="_blank" rel="noopener">France, UK and six other countries call for Palestinian elections in early 2027 after Abbas postponed November vote</a>
+            <span class="additional-source">RFI, Le Monde</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo" target="_blank" rel="noopener">Google halts 'illegal construction' of AI data centre in Belgium after building without correct planning permission</a>
+            <span class="additional-source">BBC</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.thehindu.com/news/international/coal-mine-workers-abducted-and-killed-by-militants-in-pakistans-balochistan/article71757843.ece" target="_blank" rel="noopener">Eleven coal mine workers abducted and killed by militants in Pakistan's Balochistan province</a>
+            <span class="additional-source">The Hindu</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/cq36gk151xkdo" target="_blank" rel="noopener">Turkish authorities arrest nine people connected to pro-opposition Halk TV channel on money laundering and bribery charges</a>
+            <span class="additional-source">BBC</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo" target="_blank" rel="noopener">Taiwan's opposition KMT holds Taipei mayoralty as incumbent Chiang Wan-an defeats DPP challenger Puma Shen</a>
+            <span class="additional-source">BBC</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.thehindu.com/news/international/awami-league-activist-killed-in-fresh-violence-in-bangladesh/article71757223.ece" target="_blank" rel="noopener">Awami League activist killed in Bangladesh as violence erupts during 48-hour lockdown called by ousted PM Sheikh Hasina's party</a>
+            <span class="additional-source">The Hindu</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece" target="_blank" rel="noopener">Pakistan sends troops to Saudi Arabia under agreed defence commitment to ensure Kingdom's security</a>
+            <span class="additional-source">The Hindu</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244" target="_blank" rel="noopener">Beach Boys co-founder Mike Love dies at 85</a>
+            <span class="additional-source">France 24, ABC Australia</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway" target="_blank" rel="noopener">At least 31 killed as fuel tanker crash ignites large fire on Cairo ring road</a>
+            <span class="additional-source">The Guardian</span>
+        </li>
+            </ul>
+        </section>
+
+        <footer>
+            <span class="footer-brand"><span>aiashley</span> · global digest</span>
+            <span class="footer-meta">Built with Reuters · BBC · Le Monde · Al Jazeera + 12 more</span>
+        </footer>
+
+    </div>
+</body>
+</html>

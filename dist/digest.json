@@ -1,178 +1,196 @@
 {
-  "date": "Friday, November 27, 2026",
-  "daily_brief": "European Union leaders concluded a tense 12-hour summit in Brussels without agreement on the bloc's 2028-2034 budget, with negotiations set to resume in December amid deep divisions over spending priorities and Ukraine aid [BBC], [RFI]. The impasse comes as Ukraine braces for another difficult winter, with President Zelensky sharply criticizing President Trump's characterization of Vladimir Putin as 'my friend,' comparing it to befriending Hitler during World War Two [BBC]. In Spain, voters head to the polls Sunday in an election dominated by housing affordability protests, with polls suggesting the conservative People's Party will form a government with far-right Vox\u2014potentially the first time the far right enters national government since Franco's dictatorship [BBC]. A significant cybersecurity breach at the U.S. Air Force's Cloud One platform has compromised systems managing sensitive tactical, personnel, and logistics data across hundreds of locations worldwide [The Hindu]. Meanwhile, the UN's food agencies warned that hunger will worsen in 16 countries over the next six months, with Sudan, Yemen, South Sudan, Somalia, and northern Nigeria facing the gravest risks as conflict, fuel costs, and aid cuts converge [Globe and Mail].",
+  "date": "Sunday, November 29, 2026",
+  "daily_brief": "Spain heads to the polls today in a snap general election that could bring the far-right Vox party into government for the first time since the country's democratic transition, with housing affordability dominating voter concerns [BBC, France 24, RFI, Le Monde, Financial Times]. In Israel, coalition talks between caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot concluded without agreement, leaving the country's political deadlock unresolved after October's inconclusive election [BBC, Al Jazeera, France 24]. Switzerland voted to ease its strict arms export rules, with exit polls showing 54% support for allowing weapons sales to 36 Western nations even during wartime, though Ukraine remains excluded [BBC]. The International Criminal Court opens the trial of former Philippine President Rodrigo Duterte on Monday for crimes against humanity related to his anti-drug campaign [BBC, Nikkei Asia]. Meanwhile, Iran's currency collapsed past 3 million rials to the dollar amid ongoing US sanctions and regional conflict [Al Jazeera], and the Saudi-led coalition urged Houthis to accept a UN peace plan, warning it has drawn a 'red line' around Yemen's interim capital Aden [Al Jazeera, ABC Australia].",
   "top_stories": [
     {
-      "headline": "EU Budget Talks Collapse as Member States Clash Over Spending and Ukraine Aid",
-      "category": "Economics",
-      "bullets": [
-        "EU leaders ended 12 hours of negotiations in Brussels without agreement on the 2028-2034 budget, with talks postponed until December 17-18",
-        "A group of net-contributor countries including Germany, Netherlands, Austria, and Sweden opposed higher spending proposals favored by France and Italy",
-        "Germany's Chancellor Merz insisted that Ukraine aid of \u20ac45 billion must have unanimous EU support, while Slovakia, Czech Republic, and Hungary objected to the loan",
-        "European Council President Antonio Costa's proposal to cut \u20ac204 billion from the budget and introduce a digital tax failed to bridge divisions"
-      ],
-      "sources": [
-        {
-          "name": "BBC Europe",
-          "lean": "Center",
-          "framing_note": "Emphasized the walkout by some members and the pressure to reach agreement before 2027 elections",
-          "url": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "RFI English",
-          "lean": "Center",
-          "framing_note": "Highlighted the 'Sensible Seven' coalition and France's deadline concerns ahead of Macron's departure",
-          "url": "https://www.rfi.fr/en/france/20261127-french-citizens-tasked-with-finding-solutions-to-country-s-debt-crisis"
-        }
-      ]
-    },
-    {
-      "headline": "Zelensky Condemns Trump-Putin 'Friendship' as Ukraine Peace Talks Stall",
+      "headline": "Spain Votes in Snap Election That Could Bring Far-Right Into Government",
       "category": "Geopolitics",
       "bullets": [
-        "Ukrainian President Zelensky criticized Trump for calling Putin 'my friend' and posting a photo embracing the Russian leader, calling Putin 'an aggressor and a killer'",
-        "Zelensky compared the relationship to befriending Hitler during World War Two, marking his sharpest public criticism of Trump since their 2025 Oval Office meeting",
-        "Peace talks mediated in Abu Dhabi earlier this month made no progress; Zelensky said 'the more we know, the more problems'",
-        "Trump's envoys have been seen as more aligned with Moscow's positions than Kyiv's; talks are expected to resume in December"
+        "Polls opened across Spain for a snap general election called by Socialist PM Pedro S\u00e1nchez after parliament rejected his housing reform legislation",
+        "Opinion polls show S\u00e1nchez's PSOE trailing the conservative People's Party (PP), which may need far-right Vox support to form a majority",
+        "Housing affordability has emerged as the dominant campaign issue, alongside cost of living and immigration concerns",
+        "A PP-Vox coalition would mark the first time the far right enters Spain's national government since the post-Franco democratic transition"
       ],
       "sources": [
         {
-          "name": "BBC Europe",
+          "name": "BBC",
           "lean": "Center",
-          "framing_note": "Led with Zelensky's frustration and included context about delays in US missile deliveries costing Ukrainian lives",
-          "url": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Same coverage as BBC Europe",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5grlq78n9o?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Focused on procedural details and S\u00e1nchez's political survival record",
+          "url": "#"
         },
         {
           "name": "France 24",
           "lean": "Center",
-          "framing_note": "Brief video coverage focusing on Ukrainians bracing for winter hardships",
-          "url": "https://www.france24.com/en/video/20261127-ukraine-residents-brace-for-another-difficult-winter"
+          "framing_note": "Emphasized housing crisis as primary voter concern",
+          "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks"
+        },
+        {
+          "name": "RFI",
+          "lean": "Center",
+          "framing_note": "Highlighted European-wide implications and S\u00e1nchez as leftist leader",
+          "url": "#"
         },
         {
           "name": "Le Monde",
           "lean": "Center-Left",
-          "framing_note": "Opinion piece framing focused on 'naming the butcher' to stop Ukraine's slaughter",
-          "url": "https://www.lemonde.fr/en/politics/article/2026/11/27/pro-ukraine-and-pro-eu-presidential-candidates-struggle-to-engage-french-voters-on-these-issues_6789832_5.html"
-        }
-      ]
-    },
-    {
-      "headline": "Spain Heads to Polls Sunday with Far-Right Poised to Enter Government",
-      "category": "Policy",
-      "bullets": [
-        "Spanish voters go to ballot boxes Sunday with polls showing Socialist PM Pedro S\u00e1nchez likely to lose power after eight years",
-        "Conservative People's Party (PP) is projected to win and form a government with far-right Vox party",
-        "If Vox enters government, it would be the first time the far right holds national power in Spain's 50 years of post-Franco democracy",
-        "Housing affordability has dominated the campaign, with protesters jangling house keys across the country; PP leader pledged to build one million new homes"
-      ],
-      "sources": [
-        {
-          "name": "BBC Europe",
-          "lean": "Center",
-          "framing_note": "Emphasized the housing crisis as campaign's defining issue and historical significance of potential Vox participation",
-          "url": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Emphasized risk of far-right entering government",
+          "url": "https://www.lemonde.fr/en/environment/article/2026/11/29/in-northwestern-china-a-small-wildcat-stands-up-to-a-giant-wind-farm-project_6790984_114.html"
         },
         {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Included video interviews with young voters describing housing as 'impossible'",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5grlq78n9o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "headline": "Hackers Breach U.S. Air Force Cloud One Computing Platform",
-      "category": "Technology",
-      "bullets": [
-        "Hackers breached the U.S. Air Force's flagship Cloud One cloud computing platform, discovered during system upgrades within the past month",
-        "Cloud One manages sensitive applications including air defense radar data, personnel records, pay systems, and munitions tracking across 200+ locations worldwide",
-        "The platform combines resources from Microsoft, Amazon, Oracle, and Alphabet; SAIC was the prime contractor",
-        "The Air Force declined to comment on specifics; the identity of hackers and scope of data theft remain unknown"
-      ],
-      "sources": [
+          "name": "Financial Times",
+          "lean": "Center-Right",
+          "framing_note": "Framed Vox as likely junior partner in PP-led government",
+          "url": "https://www.ft.com/content/c97c3995-0e48-4071-818b-6494d897018f?syn-25a6b1a6=1"
+        },
         {
           "name": "The Hindu",
           "lean": "Center-Left",
-          "framing_note": "Detailed technical explanation of Cloud One's scope and the systems potentially compromised",
-          "url": "https://www.thehindu.com/news/international/pakistan-set-to-host-talks-with-saudi-arabia-turkey-under-trilateral-defence-pact/article71750047.ece"
+          "framing_note": "Provided broader context on Spain's eight years under S\u00e1nchez",
+          "url": "https://www.thehindu.com/entertainment/movies/iffi-2026-turkish-filmmaker-faysal-soysal-dedicates-iffi-gandhi-medal-for-rahma-to-palestinians-israeli-diplomat-objects/article71757120.ece"
         }
       ]
     },
     {
-      "headline": "UN Warns Hunger Crisis to Worsen in 16 Countries as Conflicts and Aid Cuts Collide",
-      "category": "Society",
+      "headline": "Netanyahu-Eisenkot Coalition Talks End Without Agreement as Israel's Political Deadlock Continues",
+      "category": "Geopolitics",
       "bullets": [
-        "UN food agencies report hunger will worsen in 16 countries over the next six months, with Sudan, Yemen, South Sudan, Somalia, and northern Nigeria at highest risk",
-        "In Sudan, nearly 19.5 million people (41% of population) face crisis-level hunger; famine risk persists in 13 areas through January",
-        "Sorghum and diesel prices in Sudan have more than doubled due to fighting and Middle East-linked fuel cost increases",
-        "Gaza was downgraded one level following the October 2025 ceasefire, though 67% of the population still faces crisis-level hunger or worse"
+        "Israeli caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot held two-hour talks in Tel Aviv but failed to reach a unity government deal",
+        "Neither bloc won a majority in October 27 elections: Netanyahu's bloc holds 53 seats, Eisenkot's holds 48, both short of the 61 needed",
+        "Eisenkot will now focus on forming a government with parties in his own bloc, while leaving the door open for Likud to join later",
+        "Eisenkot faces a December 6 deadline to form an administration"
       ],
       "sources": [
         {
-          "name": "Globe and Mail",
+          "name": "BBC",
           "lean": "Center",
-          "framing_note": "Emphasized the intersection of conflict, fuel costs, and aid cuts driving the crisis",
-          "url": "https://www.theglobeandmail.com/world/article-un-hunger-report-sudan-yemen-war-fuel-costs-aid-cuts/"
+          "framing_note": "Reported no further talks planned between negotiating teams",
+          "url": "#"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Emphasized Netanyahu's fight for political survival",
+          "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": "Noted Eisenkot left door open for Likud to join government later",
+          "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks"
+        }
+      ]
+    },
+    {
+      "headline": "Switzerland Votes to Ease Arms Export Rules for 36 Western Nations",
+      "category": "Policy",
+      "bullets": [
+        "Exit polls show 54% of Swiss voters approved easing strict arms export restrictions for 36 Western countries including EU members, US, UK, and Japan",
+        "The reform allows weapons sales to these nations even when they are at war, without requiring consultation on future transfers",
+        "Ukraine will not benefit as exports there remain prohibited; Russia is under embargo",
+        "Supporters argued the change was necessary to keep Switzerland's arms industry competitive; opponents said it undermines neutrality"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "Center",
+          "framing_note": null,
+          "url": "#"
+        }
+      ]
+    },
+    {
+      "headline": "Former Philippine President Duterte's ICC Trial for Crimes Against Humanity Opens Monday",
+      "category": "Conflict",
+      "bullets": [
+        "The International Criminal Court will begin trial of former President Rodrigo Duterte, 81, on charges of murder and attempted murder during his anti-drug campaign",
+        "Thousands of alleged drug dealers were killed in the campaign; many families say victims were innocent",
+        "Duterte's supporters argue the Philippines sold out national sovereignty by sending him to a foreign court",
+        "For victims' families, the trial brings accountability denied to them in the Philippines over the past decade"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "Center",
+          "framing_note": "Included detailed testimony from victims' families",
+          "url": "#"
+        },
+        {
+          "name": "Nikkei Asia",
+          "lean": "Center",
+          "framing_note": "Brief mention as part of weekly preview; noted proceedings could last years",
+          "url": "https://asia.nikkei.com/business/education/a-school-for-north-korean-defector-children-tests-south-korean-tolerance"
+        }
+      ]
+    },
+    {
+      "headline": "Iran's Currency Crashes Past 3 Million Rials to the Dollar Amid US Sanctions",
+      "category": "Economics",
+      "bullets": [
+        "Iran's rial surpassed 3 million to the US dollar in open market trading, up from 1.15 million a year ago",
+        "The collapse follows nine months of US-Israeli strikes on Iranian infrastructure and US Treasury's 'Operation Economic Outcast' targeting Iran's income",
+        "A US naval blockade on Iran's southern ports has halted oil exports",
+        "The rial traded at under 40,000 to the dollar nine years ago before Trump withdrew from the 2015 nuclear deal"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Emphasized US economic pressure and war context as primary causes",
+          "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "At least 31 killed in fuel tanker crash and fire on Cairo highway; funeral prayers held at Al-Azhar Mosque",
-      "source": "The Guardian, Al Jazeera",
+      "headline": "Saudi-led coalition says Yemen war could end 'tomorrow' if Houthis accept UN peace plan, draws 'red line' around Aden",
+      "source": "Al Jazeera, ABC Australia",
+      "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan"
+    },
+    {
+      "headline": "France, UK and six other countries call for Palestinian elections in early 2027 after Abbas postponed November vote",
+      "source": "RFI, Le Monde",
+      "url": "https://www.rfi.fr/en/international/20261129-france-uk-and-six-other-countries-call-for-palestinian-elections-in-early-2027"
+    },
+    {
+      "headline": "Google halts 'illegal construction' of AI data centre in Belgium after building without correct planning permission",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo"
+    },
+    {
+      "headline": "Eleven coal mine workers abducted and killed by militants in Pakistan's Balochistan province",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/coal-mine-workers-abducted-and-killed-by-militants-in-pakistans-balochistan/article71757843.ece"
+    },
+    {
+      "headline": "Turkish authorities arrest nine people connected to pro-opposition Halk TV channel on money laundering and bribery charges",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo"
+    },
+    {
+      "headline": "Taiwan's opposition KMT holds Taipei mayoralty as incumbent Chiang Wan-an defeats DPP challenger Puma Shen",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
+    },
+    {
+      "headline": "Awami League activist killed in Bangladesh as violence erupts during 48-hour lockdown called by ousted PM Sheikh Hasina's party",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/awami-league-activist-killed-in-fresh-violence-in-bangladesh/article71757223.ece"
+    },
+    {
+      "headline": "Pakistan sends troops to Saudi Arabia under agreed defence commitment to ensure Kingdom's security",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece"
+    },
+    {
+      "headline": "Beach Boys co-founder Mike Love dies at 85",
+      "source": "France 24, ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244"
+    },
+    {
+      "headline": "At least 31 killed as fuel tanker crash ignites large fire on Cairo ring road",
+      "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway"
-    },
-    {
-      "headline": "Canada's Supreme Court largely upholds Quebec's religious symbols ban (Bill 21) while ruling face-covering requirement for elected officials unconstitutional",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/27/canadas-top-court-largely-upholds-quebecs-religious-symbols-ban"
-    },
-    {
-      "headline": "Serbia's student-led protest movement nominates chemistry professor Radomir Saicic as presidential candidate ahead of December 27 election",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/27/serbias-student-led-movement-nominates-chemistry-professor-for-presidency"
-    },
-    {
-      "headline": "Indonesia, Philippines, and UAE to begin formal negotiations to join CPTPP trade pact amid rising global trade uncertainty",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/economy/indonesia-philippines-and-uae-to-begin-talks-on-joining-cptpp-trade-pact"
-    },
-    {
-      "headline": "Taiwan holds local elections Saturday in tight mayoral races watched closely by China and the United States",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/politics/taiwan-elections-5-things-to-know-about-city-races-eyed-by-china-and-us"
-    },
-    {
-      "headline": "Russia moves to criminalize sharing information about Ukrainian drone strikes on oil refineries, extending wartime crackdowns to bloggers and citizens",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/53a48a14-eadf-4fe3-bd33-9facd4c90266"
-    },
-    {
-      "headline": "Thailand presses Myanmar on mining pollution after arsenic levels in border water supplies found nearly 30 times government limits",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/arsenic-in-the-water-thailand-presses-myanmar-over-mining-pollution/article71750452.ece"
-    },
-    {
-      "headline": "Pakistan hosts trilateral defense talks with Saudi Arabia and Turkey amid ongoing Houthi attacks on Saudi Arabia",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/pakistan-set-to-host-talks-with-saudi-arabia-turkey-under-trilateral-defence-pact/article71750047.ece"
-    },
-    {
-      "headline": "UN marks first International Day for the Elimination of Child Marriage as 650 million women alive today were married as children",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/international/20261127-un-marks-first-global-day-against-child-marriage-as-millions-remain-at-risk"
-    },
-    {
-      "headline": "Thanksgiving storms leave over 600,000 without power across U.S. East Coast, force postponement of Macy's parade to Saturday",
-      "source": "Globe and Mail, BBC World",
-      "url": "https://www.theglobeandmail.com/world/article-us-thanksgiving-storm-power-east-coast/"
     }
   ]
 }
