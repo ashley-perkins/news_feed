@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aiashley — Global Digest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@300;400&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* ─── TOKENS ─── */
+        :root {
+            --bg:          #0D0D0D;
+            --bg-card:     #141414;
+            --bg-surface:  #1A1A1A;
+            --border:      #2A2A2A;
+            --border-subtle: #1E1E1E;
+            --text-primary:   #F0EDE8;
+            --text-secondary: #8A8480;
+            --text-tertiary:  #5A5550;
+            --gold:        #C17D3C;
+            --gold-dim:    #C17D3C30;
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body:    'IBM Plex Sans', sans-serif;
+            --font-mono:    'IBM Plex Mono', monospace;
+        }
+
+        /* ─── RESET ─── */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: var(--bg);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-weight: 300;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* ─── GRAIN OVERLAY ─── */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.4;
+        }
+
+        /* ─── LAYOUT ─── */
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ─── HEADER ─── */
+        header {
+            padding: 64px 0 48px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .masthead {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 32px;
+        }
+
+        .wordmark {
+            font-family: var(--font-mono);
+            font-weight: 300;
+            font-size: 13px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+        }
+
+        .edition-info {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .header-title {
+            font-family: var(--font-display);
+            font-size: clamp(36px, 6vw, 58px);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .header-subtitle {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        /* ─── DAILY BRIEF ─── */
+        .brief-section {
+            padding: 40px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .section-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-label::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        .daily-brief-text {
+            font-family: var(--font-display);
+            font-size: 17px;
+            font-weight: 400;
+            line-height: 1.75;
+            color: var(--text-primary);
+            max-width: 720px;
+        }
+
+        .daily-brief-text cite {
+            font-style: normal;
+            color: var(--gold);
+            font-size: 0.85em;
+            font-family: var(--font-mono);
+            vertical-align: super;
+            font-size: 10px;
+            letter-spacing: 0.05em;
+        }
+
+        /* ─── TOP STORIES ─── */
+        .stories-section {
+            padding: 40px 0;
+        }
+
+        .story-card {
+            padding: 32px 0;
+            border-bottom: 1px solid var(--border-subtle);
+            position: relative;
+        }
+
+        .story-card::before {
+            content: '';
+            position: absolute;
+            left: -24px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--cat-color, var(--gold));
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+
+        .story-card:hover::before {
+            opacity: 1;
+        }
+
+        .story-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .story-number {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .category-tag {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            border: 1px solid;
+            border-radius: 2px;
+        }
+
+        .story-headline {
+            font-family: var(--font-display);
+            font-size: clamp(20px, 3vw, 26px);
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+            letter-spacing: -0.01em;
+        }
+
+        .story-bullets {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .story-bullets li {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            padding: 4px 0 4px 16px;
+            position: relative;
+            font-weight: 300;
+        }
+
+        .story-bullets li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--text-tertiary);
+            font-size: 12px;
+        }
+
+        .source-coverage {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .coverage-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text-tertiary);
+            padding-top: 5px;
+            white-space: nowrap;
+        }
+
+        .source-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .source-chip {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            padding: 4px 10px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            border-radius: 2px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.15s;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .source-chip:hover {
+            border-color: var(--gold);
+            color: var(--text-primary);
+            background: var(--gold-dim);
+        }
+
+        .framing-note {
+            font-size: 9px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.05em;
+            font-style: italic;
+        }
+
+        /* ─── ADDITIONAL STORIES ─── */
+        .additional-section {
+            padding: 40px 0 80px;
+        }
+
+        .additional-list {
+            list-style: none;
+        }
+
+        .additional-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .additional-item a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            line-height: 1.5;
+            transition: color 0.15s;
+            flex: 1;
+        }
+
+        .additional-item a:hover {
+            color: var(--text-primary);
+        }
+
+        .additional-source {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+            white-space: nowrap;
+        }
+
+        /* ─── FOOTER ─── */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 32px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-brand {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.15em;
+        }
+
+        .footer-brand span {
+            color: var(--gold);
+        }
+
+        .footer-meta {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 600px) {
+            .masthead { flex-direction: column; gap: 8px; }
+            .additional-item { flex-direction: column; gap: 4px; }
+            footer { flex-direction: column; gap: 12px; text-align: center; }
+        }
+
+        /* ─── FADE IN ─── */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .story-card, .brief-section, .additional-section {
+            animation: fadeUp 0.4s ease both;
+        }
+
+        .story-card:nth-child(1) { animation-delay: 0.05s; }
+        .story-card:nth-child(2) { animation-delay: 0.10s; }
+        .story-card:nth-child(3) { animation-delay: 0.15s; }
+        .story-card:nth-child(4) { animation-delay: 0.20s; }
+        .story-card:nth-child(5) { animation-delay: 0.25s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <div class="masthead">
+                <span class="wordmark">aiashley — global digest</span>
+                <span class="edition-info">Generated 18:07 UTC</span>
+            </div>
+            <h1 class="header-title">Monday, November 30, 2026</h1>
+            <p class="header-subtitle">International News · 16 Sources · 4 Regions</p>
+        </header>
+
+        <section class="brief-section">
+            <div class="section-label">Daily Brief</div>
+            <p class="daily-brief-text">Spain's political landscape shifted dramatically as the conservative People's Party won Sunday's election, with PM Pedro Sánchez resigning as Socialist leader and coalition talks with far-right Vox now underway [BBC, France 24, Le Monde]. In France, former President Nicolas Sarkozy lost his appeal against a five-year prison sentence for conspiracy to secure Libyan campaign financing, though he remains free pending a final challenge to France's highest court [France 24, BBC, Globe and Mail, ABC Australia]. Russia continued its winter campaign against Ukraine's energy infrastructure, striking facilities in six regions as EU and NATO officials met in Kyiv to discuss security guarantees [Globe and Mail, ABC Australia, Al Jazeera]. Progress emerged on Gaza, with Israel approving an initial deployment of a US-backed International Stabilization Force expected to enter as early as January [The Hindu, Al Jazeera, Globe and Mail]. Meanwhile, North Korean leader Kim Jong Un announced a visit to China ahead of Xi Jinping's planned meeting with President Trump at the G20, signaling continued great-power maneuvering over Korean peninsula denuclearization [BBC].</p>
+        </section>
+
+        <section class="stories-section">
+            <div class="section-label">Top Stories</div>
+            
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">01</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">Spain's Right Wing Wins Election; Sánchez Resigns as Socialist Leader</h2>
+            <ul class="story-bullets"><li>The conservative People's Party (PP) led by Alberto Núñez Feijóo won Spain's election with over 48.6% combined vote share alongside far-right Vox</li><li>PM Pedro Sánchez announced his resignation as Socialist Party leader after the defeat</li><li>The PP-Vox coalition is projected to hold a 10-seat parliamentary majority, potentially bringing Vox into government for the first time in over 50 years</li><li>Coalition negotiations between PP and Vox must still conclude before Feijóo can become prime minister</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Focused on coalition mechanics and Vox's potential historic role in government</span>
+            </a>
+            <a href="https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC Europe<span class="framing-note">Additional analysis on PP-Vox relationship history and tensions over immigration</span>
+            </a>
+            <a href="https://www.france24.com/en/video/20261130-spain-s-political-survivor-sanchez-runs-out-of-road" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Video coverage only</span>
+            </a>
+            <a href="https://www.lemonde.fr/en/international/article/2026/11/30/duterte-pleads-not-guilty-at-start-of-blockbuster-icc-trial_6792106_4.html" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Le Monde<span class="framing-note">Opinion piece addressing youth attitudes toward dictatorship</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #7B6FB0">
+            <div class="story-meta">
+                <span class="story-number">02</span>
+                <span class="category-tag" style="color: #7B6FB0; border-color: #7B6FB040">Policy</span>
+            </div>
+            <h2 class="story-headline">French Court Upholds Sarkozy's Five-Year Sentence in Libya Financing Case</h2>
+            <ul class="story-bullets"><li>Paris Court of Appeals upheld Nicolas Sarkozy's conviction for conspiracy to secure campaign funds from Libyan dictator Muammar Gaddafi for his 2007 presidential campaign</li><li>The court found Sarkozy played a 'decisive role' in the scheme, calling the offenses 'unprecedented in the history of the Fifth Republic'</li><li>Sarkozy was acquitted of corruption charges due to presidential immunity at the time</li><li>He remains free pending appeal to France's highest court; a five-year voting ban took effect immediately, barring him from the 2027 presidential election</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.france24.com/en/video/20261130-spain-s-political-survivor-sanchez-runs-out-of-road" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Emphasized Sarkozy was first EU head of state jailed and noted his prison memoir</span>
+            </a>
+            <a href="https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Stressed the 'unprecedented' nature of the offense in modern French history</span>
+            </a>
+            <a href="https://www.theglobeandmail.com/world/article-russia-strikes-ukraine-energy-sites/" target="_blank" rel="noopener" class="source-chip lean-center">
+                Globe and Mail<span class="framing-note">Highlighted defense claims of 14 years of lies and no proof</span>
+            </a>
+            <a href="https://www.abc.net.au/news/2026-12-01/grid-boss-warns-of-reliability-as-coal-closures-escalate/107443724" target="_blank" rel="noopener" class="source-chip lean-center">
+                ABC Australia<span class="framing-note">Noted prosecutors had sought seven years, two more than imposed</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #B05A5A">
+            <div class="story-meta">
+                <span class="story-number">03</span>
+                <span class="category-tag" style="color: #B05A5A; border-color: #B05A5A40">Conflict</span>
+            </div>
+            <h2 class="story-headline">Russia Intensifies Strikes on Ukraine's Energy Grid as Winter Approaches</h2>
+            <ul class="story-bullets"><li>Russian forces struck energy facilities in six Ukrainian regions overnight, continuing 79 separate attacks on energy infrastructure last week</li><li>Ukraine's President Zelensky urged restrictions on media reporting of strike damage, drawing criticism from press freedom groups</li><li>EU delegation and US European commander held talks in Kyiv on security guarantees and postwar recovery</li><li>Temperatures in Ukraine can reach minus 30°C; officials describe Russia's campaign as 'weaponizing winter'</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.theglobeandmail.com/world/article-russia-strikes-ukraine-energy-sites/" target="_blank" rel="noopener" class="source-chip lean-center">
+                Globe and Mail<span class="framing-note">Emphasized US-mediated peace talks and Abu Dhabi negotiations</span>
+            </a>
+            <a href="https://www.abc.net.au/news/2026-12-01/grid-boss-warns-of-reliability-as-coal-closures-escalate/107443724" target="_blank" rel="noopener" class="source-chip lean-center">
+                ABC Australia<span class="framing-note">Focused on casualty figures and drone interceptions</span>
+            </a>
+            <a href="https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC Europe<span class="framing-note">Led with press freedom concerns over Zelensky's media restrictions</span>
+            </a>
+            <a href="https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Al Jazeera<span class="framing-note">Highlighted Zelensky's ceasefire proposal from exclusive interview</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #B05A5A">
+            <div class="story-meta">
+                <span class="story-number">04</span>
+                <span class="category-tag" style="color: #B05A5A; border-color: #B05A5A40">Conflict</span>
+            </div>
+            <h2 class="story-headline">Israel Approves Initial Deployment of International Stabilization Force to Gaza</h2>
+            <ul class="story-bullets"><li>Israeli PM Netanyahu and ministers approved an 'initial pilot' deployment of the US-backed International Stabilization Force</li><li>Foreign peacekeepers are expected to enter Gaza as early as January to collect weapons from Hamas</li><li>A temporary base will be built in Rafah for the initial deployment</li><li>Board of Peace officials briefed the UN Security Council and planned to meet with President Trump on Monday</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.thehindu.com/news/international/iran-calls-seized-starlink-gear-lawful-spoils-does-not-address-reported-military-use/article71762449.ece" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                The Hindu<span class="framing-note">Detailed operational plans including Rafah base construction</span>
+            </a>
+            <a href="https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Al Jazeera<span class="framing-note">Emphasized ongoing Israeli attacks despite ceasefire</span>
+            </a>
+            <a href="https://www.theglobeandmail.com/world/article-russia-strikes-ukraine-energy-sites/" target="_blank" rel="noopener" class="source-chip lean-center">
+                Globe and Mail<span class="framing-note">Focused on diplomatic progress and Board of Peace briefings</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">05</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">Kim Jong Un to Visit China Ahead of Xi-Trump G20 Meeting</h2>
+            <ul class="story-bullets"><li>North Korean leader Kim Jong Un will travel to China by train, departing Monday and returning Thursday</li><li>The visit comes two weeks before Xi Jinping meets President Trump at the G20 summit in Florida</li><li>Efforts to arrange a Trump-Kim meeting during the recent Shenzhen trilateral summit did not materialize</li><li>The trip follows the Xi-Trump-Putin 'joint declaration of peace' in Shenzhen stating 'nuclear war cannot be won and must never be fought'</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Emphasized geopolitical timing and failed efforts to arrange Trump-Kim meeting in Shenzhen</span>
+            </a></div>
+            </div>
+        </article>
+        </section>
+
+        <section class="additional-section">
+            <div class="section-label">Also Today</div>
+            <ul class="additional-list">
+                
+        <li class="additional-item">
+            <a href="https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2" target="_blank" rel="noopener">Lebanon arrests Syrian general Bassam al-Hassan wanted for 2013 Ghouta chemical attacks following French judicial request</a>
+            <span class="additional-source">Al Jazeera</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.france24.com/en/americas/20261130-haiti-bukele-has-given-security-forces-the-impetus-to-launch-operations" target="_blank" rel="noopener">El Salvador deploys approximately 2,500 troops to Haiti under new cooperation agreement to combat gangs controlling 80-90% of Port-au-Prince</a>
+            <span class="additional-source">France 24</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/c3y0xk5488v9o" target="_blank" rel="noopener">India's Modi government introduces bills to expand parliament by 50% and reserve one-third of seats for women ahead of 2029 elections</a>
+            <span class="additional-source">BBC World</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.thehindu.com/news/international/estonia-to-close-border-with-russia-amid-sabotage-claims/article71762504.ece" target="_blank" rel="noopener">Estonia closes its border with Russia for at least six months following alleged Moscow-orchestrated sabotage attempt on drone factory</a>
+            <span class="additional-source">The Hindu</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/cm93r0zgwnreo" target="_blank" rel="noopener">Switzerland votes to ease strict arms export rules, allowing sales to 36 Western countries even when at war, though Ukraine remains excluded</a>
+            <span class="additional-source">BBC Europe</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.theglobeandmail.com/world/article-international-criminal-court-braces-showdown-over-own-legitimacy/" target="_blank" rel="noopener">ICC member states hold emergency meetings in The Hague to counter US sanctions on the court, with Duterte trial beginning Monday</a>
+            <span class="additional-source">Globe and Mail</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.thehindu.com/news/international/vietnam-court-commutes-thousands-of-death-sentences-says-state-media/article71762553.ece" target="_blank" rel="noopener">Vietnamese Supreme Court commutes death sentences of 'thousands of individuals' to life imprisonment, implicitly revealing scale of execution system</a>
+            <span class="additional-source">The Hindu</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://asia.nikkei.com/business/companies/tata-sons-to-push-ahead-with-ipo-over-owner-s-opposition" target="_blank" rel="noopener">Tata Sons board approves IPO plan despite opposition from Tata Trusts chair, facing December 10 deadline from India's central bank</a>
+            <span class="additional-source">Nikkei Asia</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194" target="_blank" rel="noopener">Australian property values post largest downturn in 40 years, falling 8.5% since April peak</a>
+            <span class="additional-source">ABC Australia</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state" target="_blank" rel="noopener">Guardian investigation reveals covert US-UAE drone strike campaign in Somalia killing civilians with impunity</a>
+            <span class="additional-source">The Guardian</span>
+        </li>
+            </ul>
+        </section>
+
+        <footer>
+            <span class="footer-brand"><span>aiashley</span> · global digest</span>
+            <span class="footer-meta">Built with Reuters · BBC · Le Monde · Al Jazeera + 12 more</span>
+        </footer>
+
+    </div>
+</body>
+</html>

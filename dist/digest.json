@@ -1,196 +1,214 @@
 {
-  "date": "Sunday, November 29, 2026",
-  "daily_brief": "Spain heads to the polls today in a snap general election that could bring the far-right Vox party into government for the first time since the country's democratic transition, with housing affordability dominating voter concerns [BBC, France 24, RFI, Le Monde, Financial Times]. In Israel, coalition talks between caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot concluded without agreement, leaving the country's political deadlock unresolved after October's inconclusive election [BBC, Al Jazeera, France 24]. Switzerland voted to ease its strict arms export rules, with exit polls showing 54% support for allowing weapons sales to 36 Western nations even during wartime, though Ukraine remains excluded [BBC]. The International Criminal Court opens the trial of former Philippine President Rodrigo Duterte on Monday for crimes against humanity related to his anti-drug campaign [BBC, Nikkei Asia]. Meanwhile, Iran's currency collapsed past 3 million rials to the dollar amid ongoing US sanctions and regional conflict [Al Jazeera], and the Saudi-led coalition urged Houthis to accept a UN peace plan, warning it has drawn a 'red line' around Yemen's interim capital Aden [Al Jazeera, ABC Australia].",
+  "date": "Monday, November 30, 2026",
+  "daily_brief": "Spain's political landscape shifted dramatically as the conservative People's Party won Sunday's election, with PM Pedro S\u00e1nchez resigning as Socialist leader and coalition talks with far-right Vox now underway [BBC, France 24, Le Monde]. In France, former President Nicolas Sarkozy lost his appeal against a five-year prison sentence for conspiracy to secure Libyan campaign financing, though he remains free pending a final challenge to France's highest court [France 24, BBC, Globe and Mail, ABC Australia]. Russia continued its winter campaign against Ukraine's energy infrastructure, striking facilities in six regions as EU and NATO officials met in Kyiv to discuss security guarantees [Globe and Mail, ABC Australia, Al Jazeera]. Progress emerged on Gaza, with Israel approving an initial deployment of a US-backed International Stabilization Force expected to enter as early as January [The Hindu, Al Jazeera, Globe and Mail]. Meanwhile, North Korean leader Kim Jong Un announced a visit to China ahead of Xi Jinping's planned meeting with President Trump at the G20, signaling continued great-power maneuvering over Korean peninsula denuclearization [BBC].",
   "top_stories": [
     {
-      "headline": "Spain Votes in Snap Election That Could Bring Far-Right Into Government",
+      "headline": "Spain's Right Wing Wins Election; S\u00e1nchez Resigns as Socialist Leader",
       "category": "Geopolitics",
       "bullets": [
-        "Polls opened across Spain for a snap general election called by Socialist PM Pedro S\u00e1nchez after parliament rejected his housing reform legislation",
-        "Opinion polls show S\u00e1nchez's PSOE trailing the conservative People's Party (PP), which may need far-right Vox support to form a majority",
-        "Housing affordability has emerged as the dominant campaign issue, alongside cost of living and immigration concerns",
-        "A PP-Vox coalition would mark the first time the far right enters Spain's national government since the post-Franco democratic transition"
+        "The conservative People's Party (PP) led by Alberto N\u00fa\u00f1ez Feij\u00f3o won Spain's election with over 48.6% combined vote share alongside far-right Vox",
+        "PM Pedro S\u00e1nchez announced his resignation as Socialist Party leader after the defeat",
+        "The PP-Vox coalition is projected to hold a 10-seat parliamentary majority, potentially bringing Vox into government for the first time in over 50 years",
+        "Coalition negotiations between PP and Vox must still conclude before Feij\u00f3o can become prime minister"
       ],
       "sources": [
         {
-          "name": "BBC",
+          "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Focused on procedural details and S\u00e1nchez's political survival record",
-          "url": "#"
+          "framing_note": "Focused on coalition mechanics and Vox's potential historic role in government",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC Europe",
+          "lean": "Center",
+          "framing_note": "Additional analysis on PP-Vox relationship history and tensions over immigration",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "France 24",
           "lean": "Center",
-          "framing_note": "Emphasized housing crisis as primary voter concern",
-          "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks"
-        },
-        {
-          "name": "RFI",
-          "lean": "Center",
-          "framing_note": "Highlighted European-wide implications and S\u00e1nchez as leftist leader",
-          "url": "#"
+          "framing_note": "Video coverage only",
+          "url": "https://www.france24.com/en/video/20261130-spain-s-political-survivor-sanchez-runs-out-of-road"
         },
         {
           "name": "Le Monde",
           "lean": "Center-Left",
-          "framing_note": "Emphasized risk of far-right entering government",
-          "url": "https://www.lemonde.fr/en/environment/article/2026/11/29/in-northwestern-china-a-small-wildcat-stands-up-to-a-giant-wind-farm-project_6790984_114.html"
-        },
-        {
-          "name": "Financial Times",
-          "lean": "Center-Right",
-          "framing_note": "Framed Vox as likely junior partner in PP-led government",
-          "url": "https://www.ft.com/content/c97c3995-0e48-4071-818b-6494d897018f?syn-25a6b1a6=1"
-        },
-        {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Provided broader context on Spain's eight years under S\u00e1nchez",
-          "url": "https://www.thehindu.com/entertainment/movies/iffi-2026-turkish-filmmaker-faysal-soysal-dedicates-iffi-gandhi-medal-for-rahma-to-palestinians-israeli-diplomat-objects/article71757120.ece"
+          "framing_note": "Opinion piece addressing youth attitudes toward dictatorship",
+          "url": "https://www.lemonde.fr/en/international/article/2026/11/30/duterte-pleads-not-guilty-at-start-of-blockbuster-icc-trial_6792106_4.html"
         }
       ]
     },
     {
-      "headline": "Netanyahu-Eisenkot Coalition Talks End Without Agreement as Israel's Political Deadlock Continues",
-      "category": "Geopolitics",
+      "headline": "French Court Upholds Sarkozy's Five-Year Sentence in Libya Financing Case",
+      "category": "Policy",
       "bullets": [
-        "Israeli caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot held two-hour talks in Tel Aviv but failed to reach a unity government deal",
-        "Neither bloc won a majority in October 27 elections: Netanyahu's bloc holds 53 seats, Eisenkot's holds 48, both short of the 61 needed",
-        "Eisenkot will now focus on forming a government with parties in his own bloc, while leaving the door open for Likud to join later",
-        "Eisenkot faces a December 6 deadline to form an administration"
+        "Paris Court of Appeals upheld Nicolas Sarkozy's conviction for conspiracy to secure campaign funds from Libyan dictator Muammar Gaddafi for his 2007 presidential campaign",
+        "The court found Sarkozy played a 'decisive role' in the scheme, calling the offenses 'unprecedented in the history of the Fifth Republic'",
+        "Sarkozy was acquitted of corruption charges due to presidential immunity at the time",
+        "He remains free pending appeal to France's highest court; a five-year voting ban took effect immediately, barring him from the 2027 presidential election"
       ],
       "sources": [
-        {
-          "name": "BBC",
-          "lean": "Center",
-          "framing_note": "Reported no further talks planned between negotiating teams",
-          "url": "#"
-        },
-        {
-          "name": "Al Jazeera",
-          "lean": "Center-Left",
-          "framing_note": "Emphasized Netanyahu's fight for political survival",
-          "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss"
-        },
         {
           "name": "France 24",
           "lean": "Center",
-          "framing_note": "Noted Eisenkot left door open for Likud to join government later",
-          "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks"
-        }
-      ]
-    },
-    {
-      "headline": "Switzerland Votes to Ease Arms Export Rules for 36 Western Nations",
-      "category": "Policy",
-      "bullets": [
-        "Exit polls show 54% of Swiss voters approved easing strict arms export restrictions for 36 Western countries including EU members, US, UK, and Japan",
-        "The reform allows weapons sales to these nations even when they are at war, without requiring consultation on future transfers",
-        "Ukraine will not benefit as exports there remain prohibited; Russia is under embargo",
-        "Supporters argued the change was necessary to keep Switzerland's arms industry competitive; opponents said it undermines neutrality"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lean": "Center",
-          "framing_note": null,
-          "url": "#"
-        }
-      ]
-    },
-    {
-      "headline": "Former Philippine President Duterte's ICC Trial for Crimes Against Humanity Opens Monday",
-      "category": "Conflict",
-      "bullets": [
-        "The International Criminal Court will begin trial of former President Rodrigo Duterte, 81, on charges of murder and attempted murder during his anti-drug campaign",
-        "Thousands of alleged drug dealers were killed in the campaign; many families say victims were innocent",
-        "Duterte's supporters argue the Philippines sold out national sovereignty by sending him to a foreign court",
-        "For victims' families, the trial brings accountability denied to them in the Philippines over the past decade"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lean": "Center",
-          "framing_note": "Included detailed testimony from victims' families",
-          "url": "#"
+          "framing_note": "Emphasized Sarkozy was first EU head of state jailed and noted his prison memoir",
+          "url": "https://www.france24.com/en/video/20261130-spain-s-political-survivor-sanchez-runs-out-of-road"
         },
         {
-          "name": "Nikkei Asia",
+          "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Brief mention as part of weekly preview; noted proceedings could last years",
-          "url": "https://asia.nikkei.com/business/education/a-school-for-north-korean-defector-children-tests-south-korean-tolerance"
+          "framing_note": "Stressed the 'unprecedented' nature of the offense in modern French history",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Globe and Mail",
+          "lean": "Center",
+          "framing_note": "Highlighted defense claims of 14 years of lies and no proof",
+          "url": "https://www.theglobeandmail.com/world/article-russia-strikes-ukraine-energy-sites/"
+        },
+        {
+          "name": "ABC Australia",
+          "lean": "Center",
+          "framing_note": "Noted prosecutors had sought seven years, two more than imposed",
+          "url": "https://www.abc.net.au/news/2026-12-01/grid-boss-warns-of-reliability-as-coal-closures-escalate/107443724"
         }
       ]
     },
     {
-      "headline": "Iran's Currency Crashes Past 3 Million Rials to the Dollar Amid US Sanctions",
-      "category": "Economics",
+      "headline": "Russia Intensifies Strikes on Ukraine's Energy Grid as Winter Approaches",
+      "category": "Conflict",
       "bullets": [
-        "Iran's rial surpassed 3 million to the US dollar in open market trading, up from 1.15 million a year ago",
-        "The collapse follows nine months of US-Israeli strikes on Iranian infrastructure and US Treasury's 'Operation Economic Outcast' targeting Iran's income",
-        "A US naval blockade on Iran's southern ports has halted oil exports",
-        "The rial traded at under 40,000 to the dollar nine years ago before Trump withdrew from the 2015 nuclear deal"
+        "Russian forces struck energy facilities in six Ukrainian regions overnight, continuing 79 separate attacks on energy infrastructure last week",
+        "Ukraine's President Zelensky urged restrictions on media reporting of strike damage, drawing criticism from press freedom groups",
+        "EU delegation and US European commander held talks in Kyiv on security guarantees and postwar recovery",
+        "Temperatures in Ukraine can reach minus 30\u00b0C; officials describe Russia's campaign as 'weaponizing winter'"
       ],
       "sources": [
+        {
+          "name": "Globe and Mail",
+          "lean": "Center",
+          "framing_note": "Emphasized US-mediated peace talks and Abu Dhabi negotiations",
+          "url": "https://www.theglobeandmail.com/world/article-russia-strikes-ukraine-energy-sites/"
+        },
+        {
+          "name": "ABC Australia",
+          "lean": "Center",
+          "framing_note": "Focused on casualty figures and drone interceptions",
+          "url": "https://www.abc.net.au/news/2026-12-01/grid-boss-warns-of-reliability-as-coal-closures-escalate/107443724"
+        },
+        {
+          "name": "BBC Europe",
+          "lean": "Center",
+          "framing_note": "Led with press freedom concerns over Zelensky's media restrictions",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "name": "Al Jazeera",
           "lean": "Center-Left",
-          "framing_note": "Emphasized US economic pressure and war context as primary causes",
-          "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss"
+          "framing_note": "Highlighted Zelensky's ceasefire proposal from exclusive interview",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Israel Approves Initial Deployment of International Stabilization Force to Gaza",
+      "category": "Conflict",
+      "bullets": [
+        "Israeli PM Netanyahu and ministers approved an 'initial pilot' deployment of the US-backed International Stabilization Force",
+        "Foreign peacekeepers are expected to enter Gaza as early as January to collect weapons from Hamas",
+        "A temporary base will be built in Rafah for the initial deployment",
+        "Board of Peace officials briefed the UN Security Council and planned to meet with President Trump on Monday"
+      ],
+      "sources": [
+        {
+          "name": "The Hindu",
+          "lean": "Center-Left",
+          "framing_note": "Detailed operational plans including Rafah base construction",
+          "url": "https://www.thehindu.com/news/international/iran-calls-seized-starlink-gear-lawful-spoils-does-not-address-reported-military-use/article71762449.ece"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Emphasized ongoing Israeli attacks despite ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss"
+        },
+        {
+          "name": "Globe and Mail",
+          "lean": "Center",
+          "framing_note": "Focused on diplomatic progress and Board of Peace briefings",
+          "url": "https://www.theglobeandmail.com/world/article-russia-strikes-ukraine-energy-sites/"
+        }
+      ]
+    },
+    {
+      "headline": "Kim Jong Un to Visit China Ahead of Xi-Trump G20 Meeting",
+      "category": "Geopolitics",
+      "bullets": [
+        "North Korean leader Kim Jong Un will travel to China by train, departing Monday and returning Thursday",
+        "The visit comes two weeks before Xi Jinping meets President Trump at the G20 summit in Florida",
+        "Efforts to arrange a Trump-Kim meeting during the recent Shenzhen trilateral summit did not materialize",
+        "The trip follows the Xi-Trump-Putin 'joint declaration of peace' in Shenzhen stating 'nuclear war cannot be won and must never be fought'"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Emphasized geopolitical timing and failed efforts to arrange Trump-Kim meeting in Shenzhen",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "Saudi-led coalition says Yemen war could end 'tomorrow' if Houthis accept UN peace plan, draws 'red line' around Aden",
-      "source": "Al Jazeera, ABC Australia",
-      "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan"
+      "headline": "Lebanon arrests Syrian general Bassam al-Hassan wanted for 2013 Ghouta chemical attacks following French judicial request",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2"
     },
     {
-      "headline": "France, UK and six other countries call for Palestinian elections in early 2027 after Abbas postponed November vote",
-      "source": "RFI, Le Monde",
-      "url": "https://www.rfi.fr/en/international/20261129-france-uk-and-six-other-countries-call-for-palestinian-elections-in-early-2027"
+      "headline": "El Salvador deploys approximately 2,500 troops to Haiti under new cooperation agreement to combat gangs controlling 80-90% of Port-au-Prince",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/americas/20261130-haiti-bukele-has-given-security-forces-the-impetus-to-launch-operations"
     },
     {
-      "headline": "Google halts 'illegal construction' of AI data centre in Belgium after building without correct planning permission",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo"
+      "headline": "India's Modi government introduces bills to expand parliament by 50% and reserve one-third of seats for women ahead of 2029 elections",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o"
     },
     {
-      "headline": "Eleven coal mine workers abducted and killed by militants in Pakistan's Balochistan province",
+      "headline": "Estonia closes its border with Russia for at least six months following alleged Moscow-orchestrated sabotage attempt on drone factory",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/coal-mine-workers-abducted-and-killed-by-militants-in-pakistans-balochistan/article71757843.ece"
+      "url": "https://www.thehindu.com/news/international/estonia-to-close-border-with-russia-amid-sabotage-claims/article71762504.ece"
     },
     {
-      "headline": "Turkish authorities arrest nine people connected to pro-opposition Halk TV channel on money laundering and bribery charges",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo"
+      "headline": "Switzerland votes to ease strict arms export rules, allowing sales to 36 Western countries even when at war, though Ukraine remains excluded",
+      "source": "BBC Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo"
     },
     {
-      "headline": "Taiwan's opposition KMT holds Taipei mayoralty as incumbent Chiang Wan-an defeats DPP challenger Puma Shen",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
+      "headline": "ICC member states hold emergency meetings in The Hague to counter US sanctions on the court, with Duterte trial beginning Monday",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-international-criminal-court-braces-showdown-over-own-legitimacy/"
     },
     {
-      "headline": "Awami League activist killed in Bangladesh as violence erupts during 48-hour lockdown called by ousted PM Sheikh Hasina's party",
+      "headline": "Vietnamese Supreme Court commutes death sentences of 'thousands of individuals' to life imprisonment, implicitly revealing scale of execution system",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/awami-league-activist-killed-in-fresh-violence-in-bangladesh/article71757223.ece"
+      "url": "https://www.thehindu.com/news/international/vietnam-court-commutes-thousands-of-death-sentences-says-state-media/article71762553.ece"
     },
     {
-      "headline": "Pakistan sends troops to Saudi Arabia under agreed defence commitment to ensure Kingdom's security",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece"
+      "headline": "Tata Sons board approves IPO plan despite opposition from Tata Trusts chair, facing December 10 deadline from India's central bank",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/companies/tata-sons-to-push-ahead-with-ipo-over-owner-s-opposition"
     },
     {
-      "headline": "Beach Boys co-founder Mike Love dies at 85",
-      "source": "France 24, ABC Australia",
-      "url": "https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244"
+      "headline": "Australian property values post largest downturn in 40 years, falling 8.5% since April peak",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194"
     },
     {
-      "headline": "At least 31 killed as fuel tanker crash ignites large fire on Cairo ring road",
+      "headline": "Guardian investigation reveals covert US-UAE drone strike campaign in Somalia killing civilians with impunity",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway"
+      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"
     }
   ]
 }
