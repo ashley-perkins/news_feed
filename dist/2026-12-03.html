@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aiashley — Global Digest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@300;400&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* ─── TOKENS ─── */
+        :root {
+            --bg:          #0D0D0D;
+            --bg-card:     #141414;
+            --bg-surface:  #1A1A1A;
+            --border:      #2A2A2A;
+            --border-subtle: #1E1E1E;
+            --text-primary:   #F0EDE8;
+            --text-secondary: #8A8480;
+            --text-tertiary:  #5A5550;
+            --gold:        #C17D3C;
+            --gold-dim:    #C17D3C30;
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body:    'IBM Plex Sans', sans-serif;
+            --font-mono:    'IBM Plex Mono', monospace;
+        }
+
+        /* ─── RESET ─── */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: var(--bg);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-weight: 300;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* ─── GRAIN OVERLAY ─── */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.4;
+        }
+
+        /* ─── LAYOUT ─── */
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ─── HEADER ─── */
+        header {
+            padding: 64px 0 48px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .masthead {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 32px;
+        }
+
+        .wordmark {
+            font-family: var(--font-mono);
+            font-weight: 300;
+            font-size: 13px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+        }
+
+        .edition-info {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .header-title {
+            font-family: var(--font-display);
+            font-size: clamp(36px, 6vw, 58px);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .header-subtitle {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        /* ─── DAILY BRIEF ─── */
+        .brief-section {
+            padding: 40px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .section-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-label::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        .daily-brief-text {
+            font-family: var(--font-display);
+            font-size: 17px;
+            font-weight: 400;
+            line-height: 1.75;
+            color: var(--text-primary);
+            max-width: 720px;
+        }
+
+        .daily-brief-text cite {
+            font-style: normal;
+            color: var(--gold);
+            font-size: 0.85em;
+            font-family: var(--font-mono);
+            vertical-align: super;
+            font-size: 10px;
+            letter-spacing: 0.05em;
+        }
+
+        /* ─── TOP STORIES ─── */
+        .stories-section {
+            padding: 40px 0;
+        }
+
+        .story-card {
+            padding: 32px 0;
+            border-bottom: 1px solid var(--border-subtle);
+            position: relative;
+        }
+
+        .story-card::before {
+            content: '';
+            position: absolute;
+            left: -24px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--cat-color, var(--gold));
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+
+        .story-card:hover::before {
+            opacity: 1;
+        }
+
+        .story-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .story-number {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .category-tag {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            border: 1px solid;
+            border-radius: 2px;
+        }
+
+        .story-headline {
+            font-family: var(--font-display);
+            font-size: clamp(20px, 3vw, 26px);
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+            letter-spacing: -0.01em;
+        }
+
+        .story-bullets {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .story-bullets li {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            padding: 4px 0 4px 16px;
+            position: relative;
+            font-weight: 300;
+        }
+
+        .story-bullets li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--text-tertiary);
+            font-size: 12px;
+        }
+
+        .source-coverage {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .coverage-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text-tertiary);
+            padding-top: 5px;
+            white-space: nowrap;
+        }
+
+        .source-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .source-chip {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            padding: 4px 10px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            border-radius: 2px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.15s;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .source-chip:hover {
+            border-color: var(--gold);
+            color: var(--text-primary);
+            background: var(--gold-dim);
+        }
+
+        .framing-note {
+            font-size: 9px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.05em;
+            font-style: italic;
+        }
+
+        /* ─── ADDITIONAL STORIES ─── */
+        .additional-section {
+            padding: 40px 0 80px;
+        }
+
+        .additional-list {
+            list-style: none;
+        }
+
+        .additional-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .additional-item a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            line-height: 1.5;
+            transition: color 0.15s;
+            flex: 1;
+        }
+
+        .additional-item a:hover {
+            color: var(--text-primary);
+        }
+
+        .additional-source {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+            white-space: nowrap;
+        }
+
+        /* ─── FOOTER ─── */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 32px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-brand {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.15em;
+        }
+
+        .footer-brand span {
+            color: var(--gold);
+        }
+
+        .footer-meta {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 600px) {
+            .masthead { flex-direction: column; gap: 8px; }
+            .additional-item { flex-direction: column; gap: 4px; }
+            footer { flex-direction: column; gap: 12px; text-align: center; }
+        }
+
+        /* ─── FADE IN ─── */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .story-card, .brief-section, .additional-section {
+            animation: fadeUp 0.4s ease both;
+        }
+
+        .story-card:nth-child(1) { animation-delay: 0.05s; }
+        .story-card:nth-child(2) { animation-delay: 0.10s; }
+        .story-card:nth-child(3) { animation-delay: 0.15s; }
+        .story-card:nth-child(4) { animation-delay: 0.20s; }
+        .story-card:nth-child(5) { animation-delay: 0.25s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <div class="masthead">
+                <span class="wordmark">aiashley — global digest</span>
+                <span class="edition-info">Generated 06:02 UTC</span>
+            </div>
+            <h1 class="header-title">Thursday, December 03, 2026</h1>
+            <p class="header-subtitle">International News · 16 Sources · 4 Regions</p>
+        </header>
+
+        <section class="brief-section">
+            <div class="section-label">Daily Brief</div>
+            <p class="daily-brief-text">The day's most consequential developments center on escalating tensions in the Russia-Ukraine conflict and mounting scrutiny of US chipmaker Nvidia. Secretary of State Marco Rubio warned at a NATO meeting in Brussels that the war risks 'metastasising' into neighboring countries, as Russian strikes killed at least 25 people across Ukraine, damaged the German embassy in Kyiv, and struck Ukraine's National Opera House [BBC], [The Hindu]. Poland is pressing NATO allies to consider shooting down missiles threatening alliance territory after Russian missiles struck Polish soil last month. Meanwhile, Nvidia CEO Jensen Huang faces a high-stakes Senate hearing Thursday after congressional testimony revealed he considered hiring a suspected Chinese spy for a government relations role in China [France 24], [Al Jazeera]. In the Horn of Africa, Haiti deployed Salvadoran soldiers in a significant push to reclaim gang-controlled territory near Port-au-Prince [France 24], while a Guardian investigation revealed an undisclosed UAE-US drone strike campaign in Somalia allegedly killing civilians [The Guardian]. A US appeals court cleared the way for the first US military execution in decades, though Nidal Hasan's lawyers are appealing to the Supreme Court [France 24].</p>
+        </section>
+
+        <section class="stories-section">
+            <div class="section-label">Top Stories</div>
+            
+        <article class="story-card" style="--cat-color: #B05A5A">
+            <div class="story-meta">
+                <span class="story-number">01</span>
+                <span class="category-tag" style="color: #B05A5A; border-color: #B05A5A40">Conflict</span>
+            </div>
+            <h2 class="story-headline">Russian Strikes Kill 25 Across Ukraine, Damage German Embassy and National Opera in Kyiv</h2>
+            <ul class="story-bullets"><li>At least 25 people killed and over 90 injured across Ukraine in Russian drone and missile strikes, with 10 fatalities in Kyiv alone</li><li>German embassy facade damaged in Kyiv strikes; a member of Ukraine's National Opera orchestra among the dead</li><li>Six killed in strike on Kharkiv bus terminal; additional casualties reported in Zaporizhzhia, Odesa, Poltava, and Donetsk regions</li><li>President Zelensky condemned attacks as 'absolutely deliberate, brazen and vile Russian terror'</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Focused on factual casualty figures and diplomatic implications of embassy damage</span>
+            </a>
+            <a href="https://www.lemonde.fr/en/international/article/2026/12/03/us-appeals-court-allows-execution-of-military-base-shooter-to-proceed_6793876_4.html" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Le Monde<span class="framing-note">Headline emphasized Moscow 'challenging Zelensky's allies' by targeting embassy district</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">02</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">Rubio Warns Ukraine War Risks Spreading to Other Countries as Poland Seeks NATO Missile Defense</h2>
+            <ul class="story-bullets"><li>US Secretary of State Marco Rubio warned at NATO foreign ministers meeting that the war risks 'metastasising' beyond Ukraine's borders</li><li>Poland requested NATO consider shooting down missiles and drones threatening alliance territory after three Russian missiles struck Polish soil last month</li><li>Ukrainian drones have struck Russian tankers off Libya and in the Gulf of Finland; Russia summoned Libyan and Albanian ambassadors to protest</li><li>Several NATO countries supportive of Poland's request but wary of unintended consequences of striking targets over long distances</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Emphasized Rubio's warning and recent cross-border incidents</span>
+            </a>
+            <a href="https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC Europe<span class="framing-note">Same coverage as BBC World</span>
+            </a>
+            <a href="https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                The Hindu<span class="framing-note">Included more detail on Polish military exercise context and Italian concerns about Libya incident</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #4A7EB0">
+            <div class="story-meta">
+                <span class="story-number">03</span>
+                <span class="category-tag" style="color: #4A7EB0; border-color: #4A7EB040">Technology</span>
+            </div>
+            <h2 class="story-headline">Nvidia CEO Huang Considered Hiring Suspected Chinese Spy for Government Role, Lawmakers Reveal</h2>
+            <ul class="story-bullets"><li>Congressman Gregory Meeks disclosed that Nvidia general counsel testified CEO Jensen Huang explored hiring Alice Huang—a suspected Chinese spy with whom he was having an affair—for a government relations job in China</li><li>Nvidia's general counsel Tim Teter reportedly advised Huang against the hire; Huang did not disclose this during his 12-hour testimony</li><li>Lawmakers said Teter provided more candid answers than Huang about company customers and ties to Chinese government</li><li>Huang faces a public Senate hearing Thursday amid scrutiny of Nvidia's compliance with US chip export restrictions to China</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.france24.com/en/jensen-huang-jokes-about-ouster-in-surprise-nvidia-appearance" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Led with the revelation about hiring consideration and affair</span>
+            </a>
+            <a href="https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Al Jazeera<span class="framing-note">Focused on Teter contradicting Huang's testimony and export compliance concerns</span>
+            </a>
+            <a href="https://www.lemonde.fr/en/international/article/2026/12/03/us-appeals-court-allows-execution-of-military-base-shooter-to-proceed_6793876_4.html" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Le Monde<span class="framing-note">Article title referenced the story but content unavailable</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #B05A5A">
+            <div class="story-meta">
+                <span class="story-number">04</span>
+                <span class="category-tag" style="color: #B05A5A; border-color: #B05A5A40">Conflict</span>
+            </div>
+            <h2 class="story-headline">Haiti Deploys Salvadoran Soldiers to Retake Gang-Controlled Territory Near Port-au-Prince</h2>
+            <ul class="story-bullets"><li>Haitian police, army, foreign mercenaries and Salvadoran soldiers launched joint operation to reclaim Carrefour municipality from gangs</li><li>Carrefour, controlled by gangs for three years without mayor or police, is a strategic choke point on highway to southwestern Haiti</li><li>Prime Minister Fils-Aimé declared 'the battle has entered a new phase' as capital's main public hospital reopened</li><li>Salvadoran troops sent by President Nayib Bukele transported to Carrefour base by Haiti's National Police</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.france24.com/en/jensen-huang-jokes-about-ouster-in-surprise-nvidia-appearance" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Straightforward reporting on military operation and strategic significance</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #7B6FB0">
+            <div class="story-meta">
+                <span class="story-number">05</span>
+                <span class="category-tag" style="color: #7B6FB0; border-color: #7B6FB040">Policy</span>
+            </div>
+            <h2 class="story-headline">US Appeals Court Clears Path for First Military Execution in Decades Despite Legal Challenge</h2>
+            <ul class="story-bullets"><li>Three-judge panel of 10th Circuit Court of Appeals overturned lower court order blocking execution of Nidal Hasan, convicted of killing 13 at Fort Hood in 2009</li><li>Hasan would be executed by firing squad, potentially as early as Thursday as originally scheduled</li><li>ACLU lawyers said they will appeal to the Supreme Court, calling the decision 'unprecedented'</li><li>Panel ruled the district court 'committed legal error and thus abused its discretion' in pausing the execution</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.france24.com/en/jensen-huang-jokes-about-ouster-in-surprise-nvidia-appearance" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Balanced coverage of legal procedural details</span>
+            </a>
+            <a href="https://www.lemonde.fr/en/international/article/2026/12/03/us-appeals-court-allows-execution-of-military-base-shooter-to-proceed_6793876_4.html" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Le Monde<span class="framing-note">Article title referenced story but content unavailable</span>
+            </a></div>
+            </div>
+        </article>
+        </section>
+
+        <section class="additional-section">
+            <div class="section-label">Also Today</div>
+            <ul class="additional-list">
+                
+        <li class="additional-item">
+            <a href="https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general" target="_blank" rel="noopener">UAE exits Sudan diplomatic alliance in apparent bid to lift UK veto on its UN secretary general candidate</a>
+            <span class="additional-source">The Guardian</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state" target="_blank" rel="noopener">Guardian investigation reveals covert US-UAE drone strikes in Somalia allegedly killing civilians</a>
+            <span class="additional-source">The Guardian</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo" target="_blank" rel="noopener">EU naval force boards suspected Russian 'shadow fleet' tanker evading oil sanctions in Arabian Sea</a>
+            <span class="additional-source">BBC Europe</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/c6y80j3yexgyo" target="_blank" rel="noopener">Pentagon considering new Arctic strategy pressuring NATO allies to increase security spending in blunt terms</a>
+            <span class="additional-source">BBC World</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.france24.com/en/middle-east/20261202-eisenkot-ally-threatens-bid-to-oust-netanyahu-over-arab-party-support" target="_blank" rel="noopener">Eisenkot's bid to oust Netanyahu complicated as Bennett rules out minority government backed by Arab parties</a>
+            <span class="additional-source">France 24</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.thehindu.com/news/international/nepal-death-toll-jumps-to-5366-in-august-flood-disaster-authority/article71771846.ece" target="_blank" rel="noopener">Nepal declares 3,915 missing persons dead from August glacial flood, bringing total death toll to 5,366</a>
+            <span class="additional-source">The Hindu</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.rfi.fr/en/africa/20261202-dr-congo-begins-vaccine-trial-against-ebola-strain-that-has-killed-thousands" target="_blank" rel="noopener">DRC begins vaccine trial against Bundibugyo Ebola strain that has killed over 6,000 in ongoing outbreak</a>
+            <span class="additional-source">RFI English</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/videos/cqy80jm9497go" target="_blank" rel="noopener">Hundreds feared dead after migrant boat incident off Mauritania coast; vessel carried over 300 from Senegal</a>
+            <span class="additional-source">BBC World</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.abc.net.au/news/2026-12-03/federal-government-approves-massive-hunter-coal-mine-extension/107456822" target="_blank" rel="noopener">Australian government approves Hunter Valley coal mine extension to 2045, expected to generate 800 million tonnes of emissions</a>
+            <span class="additional-source">ABC Australia</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera" target="_blank" rel="noopener">Milan's La Scala to abandon blackface in Otello for first time since 1887 debut</a>
+            <span class="additional-source">The Guardian</span>
+        </li>
+            </ul>
+        </section>
+
+        <footer>
+            <span class="footer-brand"><span>aiashley</span> · global digest</span>
+            <span class="footer-meta">Built with Reuters · BBC · Le Monde · Al Jazeera + 12 more</span>
+        </footer>
+
+    </div>
+</body>
+</html>
