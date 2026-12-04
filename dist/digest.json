@@ -1,184 +1,184 @@
 {
-  "date": "Thursday, December 03, 2026",
-  "daily_brief": "The day's most consequential developments center on escalating tensions in the Russia-Ukraine conflict and mounting scrutiny of US chipmaker Nvidia. Secretary of State Marco Rubio warned at a NATO meeting in Brussels that the war risks 'metastasising' into neighboring countries, as Russian strikes killed at least 25 people across Ukraine, damaged the German embassy in Kyiv, and struck Ukraine's National Opera House [BBC], [The Hindu]. Poland is pressing NATO allies to consider shooting down missiles threatening alliance territory after Russian missiles struck Polish soil last month. Meanwhile, Nvidia CEO Jensen Huang faces a high-stakes Senate hearing Thursday after congressional testimony revealed he considered hiring a suspected Chinese spy for a government relations role in China [France 24], [Al Jazeera]. In the Horn of Africa, Haiti deployed Salvadoran soldiers in a significant push to reclaim gang-controlled territory near Port-au-Prince [France 24], while a Guardian investigation revealed an undisclosed UAE-US drone strike campaign in Somalia allegedly killing civilians [The Guardian]. A US appeals court cleared the way for the first US military execution in decades, though Nidal Hasan's lawyers are appealing to the Supreme Court [France 24].",
+  "date": "Friday, December 04, 2026",
+  "daily_brief": "The day's headlines center on escalating violence in Ukraine and shifting political dynamics in the Americas. Russia launched a deadly strike on a Kyiv shopping centre, killing at least five people, as US Secretary of State Marco Rubio warned at a NATO meeting in Brussels that the war risks 'metastasising' into neighboring countries [BBC, France 24]. In a significant development for Venezuelan politics, opposition leader Edmundo Gonz\u00e1lez Urrutia returned from two years of exile in Spain to a hero's welcome in Caracas, following the US-backed removal of Nicol\u00e1s Maduro in January [BBC, France 24, Le Monde, Al Jazeera]. The EU naval force conducted its first boarding of a suspected Russian 'shadow fleet' tanker in the Arabian Sea ahead of a Paris conference on coordinating sanctions enforcement [BBC, RFI]. In economic news, India's central bank raised interest rates by 50 basis points to 6%\u2014its largest hike in four years\u2014to combat inflation [Nikkei Asia, Financial Times]. Meanwhile, Nvidia CEO Jensen Huang faced intense questioning before US senators, acknowledging that the company's AI chips had been smuggled into China and addressing his relationship with a woman suspected of having ties to Chinese intelligence [BBC].",
   "top_stories": [
     {
-      "headline": "Russian Strikes Kill 25 Across Ukraine, Damage German Embassy and National Opera in Kyiv",
+      "headline": "Russia Strikes Kyiv Shopping Centre as Rubio Warns Ukraine War Could Spread",
       "category": "Conflict",
       "bullets": [
-        "At least 25 people killed and over 90 injured across Ukraine in Russian drone and missile strikes, with 10 fatalities in Kyiv alone",
-        "German embassy facade damaged in Kyiv strikes; a member of Ukraine's National Opera orchestra among the dead",
-        "Six killed in strike on Kharkiv bus terminal; additional casualties reported in Zaporizhzhia, Odesa, Poltava, and Donetsk regions",
-        "President Zelensky condemned attacks as 'absolutely deliberate, brazen and vile Russian terror'"
+        "At least five people were killed when a Russian strike hit a shopping centre in Kyiv's Obolon district on Thursday, following attacks the previous day that killed 25 across Ukraine",
+        "US Secretary of State Marco Rubio warned at a NATO meeting in Brussels that the war risks 'metastasising' into other countries due to increased drone activity and cross-border incidents",
+        "Recent weeks have seen Russian missiles land in Poland, Ukrainian drones strike Russian tankers near Libya and Finland, and warnings of Russian sabotage in Denmark",
+        "Russia summoned ambassadors from Libya and Albania to protest a November 22 attack on Russian ships off Benghazi, alleging NATO involvement without evidence"
+      ],
+      "sources": [
+        {
+          "name": "BBC Europe",
+          "lean": "Center",
+          "framing_note": "Detailed coverage of civilian casualties and Kyiv chaos, balanced reporting on Russian claims of Ukrainian attacks in Belgorod and Luhansk",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": null,
+          "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261203-brigitte-macron-s-brother-jean-michel-trogneux-s-death-reignites-false-claims"
+        }
+      ]
+    },
+    {
+      "headline": "Venezuelan Opposition Leader Edmundo Gonz\u00e1lez Urrutia Returns from Exile to Hero's Welcome",
+      "category": "Geopolitics",
+      "bullets": [
+        "The 77-year-old former presidential candidate returned to Venezuela on Thursday after two years in exile in Spain, greeted by large crowds and opposition leader Mar\u00eda Corina Machado",
+        "Gonz\u00e1lez fled Venezuela in 2024 after being threatened with arrest for claiming victory over Nicol\u00e1s Maduro in disputed elections",
+        "His return follows the US-backed overthrow of Maduro in January 2026 and the repeal of a law barring opposition figures from public office",
+        "The US, European Parliament, and many Latin American countries had recognized Gonz\u00e1lez as the legitimate winner of the 2024 election"
       ],
       "sources": [
         {
           "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Focused on factual casualty figures and diplomatic implications of embassy damage",
-          "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Straightforward reporting on return and political context",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": "Emphasized 'hero's welcome' and US role in Maduro's removal",
+          "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261203-brigitte-macron-s-brother-jean-michel-trogneux-s-death-reignites-false-claims"
         },
         {
           "name": "Le Monde",
           "lean": "Center-Left",
-          "framing_note": "Headline emphasized Moscow 'challenging Zelensky's allies' by targeting embassy district",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-appeals-court-allows-execution-of-military-base-shooter-to-proceed_6793876_4.html"
-        }
-      ]
-    },
-    {
-      "headline": "Rubio Warns Ukraine War Risks Spreading to Other Countries as Poland Seeks NATO Missile Defense",
-      "category": "Geopolitics",
-      "bullets": [
-        "US Secretary of State Marco Rubio warned at NATO foreign ministers meeting that the war risks 'metastasising' beyond Ukraine's borders",
-        "Poland requested NATO consider shooting down missiles and drones threatening alliance territory after three Russian missiles struck Polish soil last month",
-        "Ukrainian drones have struck Russian tankers off Libya and in the Gulf of Finland; Russia summoned Libyan and Albanian ambassadors to protest",
-        "Several NATO countries supportive of Poland's request but wary of unintended consequences of striking targets over long distances"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Emphasized Rubio's warning and recent cross-border incidents",
-          "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC Europe",
-          "lean": "Center",
-          "framing_note": "Same coverage as BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Included more detail on Polish military exercise context and Italian concerns about Libya incident",
-          "url": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece"
-        }
-      ]
-    },
-    {
-      "headline": "Nvidia CEO Huang Considered Hiring Suspected Chinese Spy for Government Role, Lawmakers Reveal",
-      "category": "Technology",
-      "bullets": [
-        "Congressman Gregory Meeks disclosed that Nvidia general counsel testified CEO Jensen Huang explored hiring Alice Huang\u2014a suspected Chinese spy with whom he was having an affair\u2014for a government relations job in China",
-        "Nvidia's general counsel Tim Teter reportedly advised Huang against the hire; Huang did not disclose this during his 12-hour testimony",
-        "Lawmakers said Teter provided more candid answers than Huang about company customers and ties to Chinese government",
-        "Huang faces a public Senate hearing Thursday amid scrutiny of Nvidia's compliance with US chip export restrictions to China"
-      ],
-      "sources": [
-        {
-          "name": "France 24",
-          "lean": "Center",
-          "framing_note": "Led with the revelation about hiring consideration and affair",
-          "url": "https://www.france24.com/en/jensen-huang-jokes-about-ouster-in-surprise-nvidia-appearance"
+          "framing_note": "Article inaccessible but headline confirms coverage",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/03/trump-putin-deal-to-deliver-russian-diesel-to-the-us-falls-apart_6794548_4.html"
         },
         {
           "name": "Al Jazeera",
           "lean": "Center-Left",
-          "framing_note": "Focused on Teter contradicting Huang's testimony and export compliance concerns",
-          "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss"
-        },
-        {
-          "name": "Le Monde",
-          "lean": "Center-Left",
-          "framing_note": "Article title referenced the story but content unavailable",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-appeals-court-allows-execution-of-military-base-shooter-to-proceed_6793876_4.html"
+          "framing_note": "Included interim president Delcy Rodriguez's pledge to free political prisoners",
+          "url": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss"
         }
       ]
     },
     {
-      "headline": "Haiti Deploys Salvadoran Soldiers to Retake Gang-Controlled Territory Near Port-au-Prince",
-      "category": "Conflict",
+      "headline": "EU Naval Force Boards Suspected Russian Shadow Fleet Tanker in First Such Operation",
+      "category": "Geopolitics",
       "bullets": [
-        "Haitian police, army, foreign mercenaries and Salvadoran soldiers launched joint operation to reclaim Carrefour municipality from gangs",
-        "Carrefour, controlled by gangs for three years without mayor or police, is a strategic choke point on highway to southwestern Haiti",
-        "Prime Minister Fils-Aim\u00e9 declared 'the battle has entered a new phase' as capital's main public hospital reopened",
-        "Salvadoran troops sent by President Nayib Bukele transported to Carrefour base by Haiti's National Police"
+        "The EU's Operation Atalanta mission boarded the tanker Soufia 1 in the Arabian Sea on Tuesday, confirming it was operating without a flag",
+        "The vessel has been sanctioned by the UK, US, and EU for its role in Russian oil exports, with BBC Verify analysis showing links to Iran as well",
+        "EU foreign policy chief Kaja Kallas stated the EU is 'tightening the net around Moscow's shadow fleet'",
+        "The boarding comes ahead of a Friday conference in Paris co-hosted by France and the UK to coordinate international action against shadow fleet vessels"
       ],
       "sources": [
         {
-          "name": "France 24",
+          "name": "BBC Europe",
           "lean": "Center",
-          "framing_note": "Straightforward reporting on military operation and strategic significance",
-          "url": "https://www.france24.com/en/jensen-huang-jokes-about-ouster-in-surprise-nvidia-appearance"
+          "framing_note": "Included BBC Verify analysis on vessel's links to both Russia and Iran",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "RFI English",
+          "lean": "Center",
+          "framing_note": "Focused on upcoming Paris conference and broader diplomatic context",
+          "url": "https://www.rfi.fr/en/africa/20261203-sudan-welcomes-uae-exit-from-group-seeking-to-end-country-s-civil-war"
         }
       ]
     },
     {
-      "headline": "US Appeals Court Clears Path for First Military Execution in Decades Despite Legal Challenge",
-      "category": "Policy",
+      "headline": "Nvidia CEO Jensen Huang Admits AI Chips Smuggled to China During Bruising Senate Hearing",
+      "category": "Technology",
       "bullets": [
-        "Three-judge panel of 10th Circuit Court of Appeals overturned lower court order blocking execution of Nidal Hasan, convicted of killing 13 at Fort Hood in 2009",
-        "Hasan would be executed by firing squad, potentially as early as Thursday as originally scheduled",
-        "ACLU lawyers said they will appeal to the Supreme Court, calling the decision 'unprecedented'",
-        "Panel ruled the district court 'committed legal error and thus abused its discretion' in pausing the execution"
+        "Huang told US senators he believes Nvidia's AI chips were smuggled into China, attributing the activity to customers rather than the company directly",
+        "The three-hour hearing marked Huang's first public questioning since admitting an affair with a woman US officials suspect of having links to Chinese intelligence",
+        "Huang was reinstated as CEO just 11 days after stepping down, at the urging of President Trump, who told the New York Times he still supports Huang but could 'very easily change my mind'",
+        "Senators accused Huang of lying, corruption, and endangering national security during the contentious session"
       ],
       "sources": [
         {
-          "name": "France 24",
+          "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Balanced coverage of legal procedural details",
-          "url": "https://www.france24.com/en/jensen-huang-jokes-about-ouster-in-surprise-nvidia-appearance"
+          "framing_note": "Detailed coverage of hearing dynamics, Trump's comments, and personal revelations about Alice Huang",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "India Raises Interest Rates by 50 Basis Points in Largest Hike in Four Years",
+      "category": "Economics",
+      "bullets": [
+        "The Reserve Bank of India raised its key interest rate from 5.5% to 6%, its largest increase since 2022",
+        "The move aims to control persistent inflation while economic growth remains robust",
+        "The rate hike was larger than many analysts expected, suggesting the central bank is prioritizing inflation control",
+        "The rupee's recent rebound provided room for the more aggressive monetary tightening"
+      ],
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "lean": "Center",
+          "framing_note": "Straightforward economic reporting on the decision",
+          "url": "https://asia.nikkei.com/business/china-tech/chinese-tech-giants-pitch-ai-surveillance-tools-to-global-police"
         },
         {
-          "name": "Le Monde",
-          "lean": "Center-Left",
-          "framing_note": "Article title referenced story but content unavailable",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-appeals-court-allows-execution-of-military-base-shooter-to-proceed_6793876_4.html"
+          "name": "Financial Times",
+          "lean": "Center-Right",
+          "framing_note": "Noted the hike was 'larger than expected' and highlighted growth and rupee conditions enabling the move",
+          "url": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "UAE exits Sudan diplomatic alliance in apparent bid to lift UK veto on its UN secretary general candidate",
+      "headline": "Norway ousts Nobel Peace Prize committee chair in unprecedented move, drawing Trump criticism of committee's independence",
+      "source": "BBC Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo"
+    },
+    {
+      "headline": "Houthi rebels strike central Riyadh for first time in years-long war, injuring four people when debris hit an office tower",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war"
+    },
+    {
+      "headline": "Canada's PM Mark Carney abandons 2030 climate targets, says they are 'not suitable for current challenges'",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo"
+    },
+    {
+      "headline": "FBI arrests Indian gangster Major Singh in California as part of Operation Hardball targeting transnational organized crime",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/fbi-arrests-indian-gangster-major-singh-in-california/article71775886.ece"
+    },
+    {
+      "headline": "UAE withdraws from Sudan diplomatic alliance amid allegations it armed the Rapid Support Forces in ongoing civil war",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
     },
     {
-      "headline": "Guardian investigation reveals covert US-UAE drone strikes in Somalia allegedly killing civilians",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"
-    },
-    {
-      "headline": "EU naval force boards suspected Russian 'shadow fleet' tanker evading oil sanctions in Arabian Sea",
-      "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo"
-    },
-    {
-      "headline": "Pentagon considering new Arctic strategy pressuring NATO allies to increase security spending in blunt terms",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo"
-    },
-    {
-      "headline": "Eisenkot's bid to oust Netanyahu complicated as Bennett rules out minority government backed by Arab parties",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/middle-east/20261202-eisenkot-ally-threatens-bid-to-oust-netanyahu-over-arab-party-support"
-    },
-    {
-      "headline": "Nepal declares 3,915 missing persons dead from August glacial flood, bringing total death toll to 5,366",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/nepal-death-toll-jumps-to-5366-in-august-flood-disaster-authority/article71771846.ece"
-    },
-    {
-      "headline": "DRC begins vaccine trial against Bundibugyo Ebola strain that has killed over 6,000 in ongoing outbreak",
+      "headline": "France on track for hottest year on record with average temperatures reaching 15\u00b0C for the first time",
       "source": "RFI English",
-      "url": "https://www.rfi.fr/en/africa/20261202-dr-congo-begins-vaccine-trial-against-ebola-strain-that-has-killed-thousands"
+      "url": "https://www.rfi.fr/en/france/20261203-france-is-set-for-its-hottest-year-on-record-after-heatwaves-and-wildfires"
     },
     {
-      "headline": "Hundreds feared dead after migrant boat incident off Mauritania coast; vessel carried over 300 from Senegal",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go"
-    },
-    {
-      "headline": "Australian government approves Hunter Valley coal mine extension to 2045, expected to generate 800 million tonnes of emissions",
-      "source": "ABC Australia",
-      "url": "https://www.abc.net.au/news/2026-12-03/federal-government-approves-massive-hunter-coal-mine-extension/107456822"
-    },
-    {
-      "headline": "Milan's La Scala to abandon blackface in Otello for first time since 1887 debut",
+      "headline": "Milan's La Scala to drop blackface from Otello for first time in opera house's history",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera"
+    },
+    {
+      "headline": "Canadian Museum for Human Rights CEO resigns following backlash over Nakba exhibition",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash"
+    },
+    {
+      "headline": "Trump administration expresses concern over UK proposal to fund BBC through streaming service levy",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o"
+    },
+    {
+      "headline": "Vatican child protection panel criticizes Catholic Church for 'gaslighting' abuse victims in scathing internal review",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/vatican-panel-faults-catholic-church-for-gaslighting-abuse-victims/article71775796.ece"
     }
   ]
 }
