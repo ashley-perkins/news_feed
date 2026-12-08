@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aiashley — Global Digest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@300;400&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* ─── TOKENS ─── */
+        :root {
+            --bg:          #0D0D0D;
+            --bg-card:     #141414;
+            --bg-surface:  #1A1A1A;
+            --border:      #2A2A2A;
+            --border-subtle: #1E1E1E;
+            --text-primary:   #F0EDE8;
+            --text-secondary: #8A8480;
+            --text-tertiary:  #5A5550;
+            --gold:        #C17D3C;
+            --gold-dim:    #C17D3C30;
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body:    'IBM Plex Sans', sans-serif;
+            --font-mono:    'IBM Plex Mono', monospace;
+        }
+
+        /* ─── RESET ─── */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: var(--bg);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-weight: 300;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* ─── GRAIN OVERLAY ─── */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.4;
+        }
+
+        /* ─── LAYOUT ─── */
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ─── HEADER ─── */
+        header {
+            padding: 64px 0 48px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .masthead {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 32px;
+        }
+
+        .wordmark {
+            font-family: var(--font-mono);
+            font-weight: 300;
+            font-size: 13px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+        }
+
+        .edition-info {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .header-title {
+            font-family: var(--font-display);
+            font-size: clamp(36px, 6vw, 58px);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .header-subtitle {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        /* ─── DAILY BRIEF ─── */
+        .brief-section {
+            padding: 40px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .section-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-label::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        .daily-brief-text {
+            font-family: var(--font-display);
+            font-size: 17px;
+            font-weight: 400;
+            line-height: 1.75;
+            color: var(--text-primary);
+            max-width: 720px;
+        }
+
+        .daily-brief-text cite {
+            font-style: normal;
+            color: var(--gold);
+            font-size: 0.85em;
+            font-family: var(--font-mono);
+            vertical-align: super;
+            font-size: 10px;
+            letter-spacing: 0.05em;
+        }
+
+        /* ─── TOP STORIES ─── */
+        .stories-section {
+            padding: 40px 0;
+        }
+
+        .story-card {
+            padding: 32px 0;
+            border-bottom: 1px solid var(--border-subtle);
+            position: relative;
+        }
+
+        .story-card::before {
+            content: '';
+            position: absolute;
+            left: -24px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--cat-color, var(--gold));
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+
+        .story-card:hover::before {
+            opacity: 1;
+        }
+
+        .story-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .story-number {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .category-tag {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            border: 1px solid;
+            border-radius: 2px;
+        }
+
+        .story-headline {
+            font-family: var(--font-display);
+            font-size: clamp(20px, 3vw, 26px);
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+            letter-spacing: -0.01em;
+        }
+
+        .story-bullets {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .story-bullets li {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            padding: 4px 0 4px 16px;
+            position: relative;
+            font-weight: 300;
+        }
+
+        .story-bullets li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--text-tertiary);
+            font-size: 12px;
+        }
+
+        .source-coverage {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .coverage-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text-tertiary);
+            padding-top: 5px;
+            white-space: nowrap;
+        }
+
+        .source-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .source-chip {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            padding: 4px 10px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            border-radius: 2px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.15s;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .source-chip:hover {
+            border-color: var(--gold);
+            color: var(--text-primary);
+            background: var(--gold-dim);
+        }
+
+        .framing-note {
+            font-size: 9px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.05em;
+            font-style: italic;
+        }
+
+        /* ─── ADDITIONAL STORIES ─── */
+        .additional-section {
+            padding: 40px 0 80px;
+        }
+
+        .additional-list {
+            list-style: none;
+        }
+
+        .additional-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .additional-item a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            line-height: 1.5;
+            transition: color 0.15s;
+            flex: 1;
+        }
+
+        .additional-item a:hover {
+            color: var(--text-primary);
+        }
+
+        .additional-source {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+            white-space: nowrap;
+        }
+
+        /* ─── FOOTER ─── */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 32px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-brand {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.15em;
+        }
+
+        .footer-brand span {
+            color: var(--gold);
+        }
+
+        .footer-meta {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 600px) {
+            .masthead { flex-direction: column; gap: 8px; }
+            .additional-item { flex-direction: column; gap: 4px; }
+            footer { flex-direction: column; gap: 12px; text-align: center; }
+        }
+
+        /* ─── FADE IN ─── */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .story-card, .brief-section, .additional-section {
+            animation: fadeUp 0.4s ease both;
+        }
+
+        .story-card:nth-child(1) { animation-delay: 0.05s; }
+        .story-card:nth-child(2) { animation-delay: 0.10s; }
+        .story-card:nth-child(3) { animation-delay: 0.15s; }
+        .story-card:nth-child(4) { animation-delay: 0.20s; }
+        .story-card:nth-child(5) { animation-delay: 0.25s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <div class="masthead">
+                <span class="wordmark">aiashley — global digest</span>
+                <span class="edition-info">Generated 17:31 UTC</span>
+            </div>
+            <h1 class="header-title">Tuesday, December 08, 2026</h1>
+            <p class="header-subtitle">International News · 16 Sources · 4 Regions</p>
+        </header>
+
+        <section class="brief-section">
+            <div class="section-label">Daily Brief</div>
+            <p class="daily-brief-text">The most consequential development today is the election of AfD leader Ulrich Siegmund as state premier of Saxony-Anhalt, marking the first time a far-right party has taken power in a German state since World War Two [BBC, Financial Times, Le Monde, France 24]. Chancellor Friedrich Merz warned of a 'profound turning-point' as over 1,500 protesters gathered in Magdeburg. In the United States, Representative Alexandria Ocasio-Cortez announced her intention to run for Senate in 2028, reshaping both the race to succeed Chuck Schumer and the Democratic presidential field [Globe and Mail, Financial Times, France 24]. Microsoft President Brad Smith issued urgent warnings about AI safety, stating the world is on 'borrowed time' as technology outpaces safeguards [BBC]. Meanwhile, the WHO warned that fighting in eastern DRC will trigger an Ebola surge in areas previously brought under control, with over 1,000 contacts lost to follow-up during two weeks of violence [Al Jazeera, The Hindu, RFI]. In France, Cannes Mayor David Lisnard's unexpected surge in presidential polls has injected uncertainty into the 2027 race, with surveys suggesting he could reach the second round ahead of hard-left candidate Jean-Luc Mélenchon [BBC, RFI].</p>
+        </section>
+
+        <section class="stories-section">
+            <div class="section-label">Top Stories</div>
+            
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">01</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">Far-Right AfD Takes Power in German State for First Time Since WWII</h2>
+            <ul class="story-bullets"><li>Ulrich Siegmund was sworn in as state premier of Saxony-Anhalt after winning 44 votes in the state legislature, securing support from five MPs outside his party</li><li>Chancellor Friedrich Merz warned of a 'profound turning-point' while more than 1,500 anti-AfD protesters gathered in the state capital Magdeburg</li><li>AfD national leader Alice Weidel called it a 'historic day' and confirmed the party's ambition to govern at the federal level</li><li>Some MPs left the chamber or turned their backs during the swearing-in ceremony</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Extensive coverage emphasizing historical significance and quoting both AfD leaders and critics</span>
+            </a>
+            <a href="https://www.ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1" target="_blank" rel="noopener" class="source-chip lean-centerright">
+                Financial Times<span class="framing-note">Factual headline focused on electoral mechanics</span>
+            </a>
+            <a href="https://www.lemonde.fr/en/opinion/article/2026/12/08/regardless-of-the-makeup-of-israel-s-next-government-the-push-for-self-reliance-will-likely-continue_6798508_23.html" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Le Monde<span class="framing-note">Headline emphasizes 'first in Germany since 1945' framing</span>
+            </a>
+            <a href="https://www.france24.com/en/video/20261208-mexico-president-announces-minimum-wage-hike-of-10-5" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Framed within broader European far-right trend</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #7B6FB0">
+            <div class="story-meta">
+                <span class="story-number">02</span>
+                <span class="category-tag" style="color: #7B6FB0; border-color: #7B6FB040">Policy</span>
+            </div>
+            <h2 class="story-headline">Alexandria Ocasio-Cortez Announces 2028 US Senate Run, Rules Out Presidential Bid</h2>
+            <ul class="story-bullets"><li>The progressive Democrat announced she will seek the Senate seat currently held by Chuck Schumer in 2028</li><li>The decision effectively removes her from consideration as a 2028 Democratic presidential candidate</li><li>The announcement reshapes both the New York Senate race and the field of potential Democratic presidential contenders</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.theglobeandmail.com/world/us-politics/article-alexandria-ocasio-cortez-us-senate/" target="_blank" rel="noopener" class="source-chip lean-center">
+                Globe and Mail<span class="framing-note">Emphasized impact on both Senate race and presidential field</span>
+            </a>
+            <a href="https://www.ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1" target="_blank" rel="noopener" class="source-chip lean-centerright">
+                Financial Times<span class="framing-note">Headline focused on presidential implications</span>
+            </a>
+            <a href="https://www.france24.com/en/video/20261208-mexico-president-announces-minimum-wage-hike-of-10-5" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24
+            </a>
+            <a href="https://www.lemonde.fr/en/opinion/article/2026/12/08/regardless-of-the-makeup-of-israel-s-next-government-the-push-for-self-reliance-will-likely-continue_6798508_23.html" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Le Monde
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #4A7EB0">
+            <div class="story-meta">
+                <span class="story-number">03</span>
+                <span class="category-tag" style="color: #4A7EB0; border-color: #4A7EB040">Technology</span>
+            </div>
+            <h2 class="story-headline">Microsoft Warns World on 'Borrowed Time' as AI Safety Lags Behind Technology</h2>
+            <ul class="story-bullets"><li>Microsoft President Brad Smith called for urgent global action to reduce AI risks, warning power of technology is 'moving faster than its safety'</li><li>Smith expressed particular concern about recursive self-improvement, where AI effectively develops itself</li><li>He questioned whether the world will 'wait for something truly catastrophic to happen' before acting</li><li>US President Donald Trump has dismissed the idea of tighter AI regulation</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Featured extensive quotes from Smith and noted Microsoft's commercial interests in AI</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #B05A5A">
+            <div class="story-meta">
+                <span class="story-number">04</span>
+                <span class="category-tag" style="color: #B05A5A; border-color: #B05A5A40">Conflict</span>
+            </div>
+            <h2 class="story-headline">WHO Warns Ebola Surge Imminent in Eastern DRC as Fighting Halts Medical Response</h2>
+            <ul class="story-bullets"><li>Armed conflict along a key road in Ituri Province caused medical officials to flee and blocked supplies for approximately two weeks</li><li>Over 1,000 contacts were lost to follow-up during the fighting, and labs received no samples to test</li><li>Healthcare workers at one treatment center were forced to bury Ebola patients in the hospital yard, sometimes under gunfire</li><li>The outbreak, caused by the rare Bundibugyo strain, is the second-largest on record globally</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Al Jazeera<span class="framing-note">Focused on humanitarian crisis and WHO warnings</span>
+            </a>
+            <a href="https://www.thehindu.com/news/international/uk-pm-andy-burnham-openai-ceo-sam-altman-meeting/article71792066.ece" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                The Hindu<span class="framing-note">Included detailed quotes from WHO official on operational challenges</span>
+            </a>
+            <a href="https://www.rfi.fr/en/podcasts/spotlight-on-africa/20261208-ebola-in-the-drc-how-a-rare-strain-spread-beyond-its-borders" target="_blank" rel="noopener" class="source-chip lean-center">
+                RFI English<span class="framing-note">Provided broader context on cross-border spread to Uganda, Kenya, France, and Nigeria</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">05</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">Cannes Mayor Lisnard's Poll Surge Upends French Presidential Race</h2>
+            <ul class="story-bullets"><li>David Lisnard, 57-year-old mayor of Cannes, has risen rapidly in polls and is now within striking distance of reaching the second-round runoff</li><li>An Ifop-Fiducial poll suggested Lisnard could reach the second round ahead of hard-left candidate Jean-Luc Mélenchon if he were the sole right-center candidate</li><li>His platform combines aggressive welfare and education reform, tax cuts, and a hard line on immigration and crime</li><li>Lisnard faces his first major test Thursday with a two-hour televised interview, followed by a rally in Lyon on Sunday</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC Europe<span class="framing-note">Described him as a 'political species traditionally regarded as an endangered minority' in France</span>
+            </a>
+            <a href="https://www.rfi.fr/en/podcasts/spotlight-on-africa/20261208-ebola-in-the-drc-how-a-rare-strain-spread-beyond-its-borders" target="_blank" rel="noopener" class="source-chip lean-center">
+                RFI English<span class="framing-note">More detailed polling data and campaign timeline</span>
+            </a></div>
+            </div>
+        </article>
+        </section>
+
+        <section class="additional-section">
+            <div class="section-label">Also Today</div>
+            <ul class="additional-list">
+                
+        <li class="additional-item">
+            <a href="https://www.theglobeandmail.com/business/article-pakistan-says-more-than-three-dozen-terrorists-killed-after-barrick/" target="_blank" rel="noopener">Pakistan conducted airstrikes in Afghanistan killing over three dozen militants linked to the Reko Diq mine attack; Kabul says three security personnel were killed</a>
+            <span class="additional-source">Globe and Mail, The Hindu</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks" target="_blank" rel="noopener">China and Russia pledged closer security cooperation at Beijing talks, agreeing to oppose Japan's military build-up</a>
+            <span class="additional-source">Al Jazeera</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/cm3wg2131z7yo" target="_blank" rel="noopener">Chinese executive indicted for conspiring to divert Nvidia AI chips to China in first known prosecution related to the chipmaker</a>
+            <span class="additional-source">BBC World, Globe and Mail</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.thehindu.com/news/international/uk-introduces-life-sentence-for-adults-who-have-sex-with-under-16s/article71792836.ece" target="_blank" rel="noopener">UK introduces life sentences for adults who have penetrative sex with children under 16, prompted by grooming gangs scandal</a>
+            <span class="additional-source">The Hindu, Le Monde</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.rfi.fr/en/international/20261208-syria-marks-two-years-since-assad-s-fall-as-sharaa-vows-to-rebuild" target="_blank" rel="noopener">Syria marks two years since Assad's fall with celebrations as President Sharaa vows to rebuild the country</a>
+            <span class="additional-source">RFI English, France 24</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/cmn503dlkgezo" target="_blank" rel="noopener">Pentagon prepares directive to withdraw troops from Europe and halt Ukraine aid if US government shuts down Friday</a>
+            <span class="additional-source">BBC Europe</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.thehindu.com/news/international/iran-declares-december-9-a-public-holiday-to-conserve-fuel/article71792905.ece" target="_blank" rel="noopener">Iran declares Wednesday a public holiday to conserve fuel amid natural gas shortages exacerbated by war with US and Israel</a>
+            <span class="additional-source">The Hindu</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.thehindu.com/news/international/uk-pm-andy-burnham-openai-ceo-sam-altman-meeting/article71792066.ece" target="_blank" rel="noopener">UK Prime Minister Andy Burnham and OpenAI CEO Sam Altman discussed international AI safeguards ahead of Britain's G20 presidency</a>
+            <span class="additional-source">The Hindu</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.theglobeandmail.com/business/article-canadas-rental-vacancy-rate-hits-highest-since-1997-cmhc-reports/" target="_blank" rel="noopener">Canada's rental vacancy rate reaches 4.2%, the highest since 1997, as rent growth slows</a>
+            <span class="additional-source">Globe and Mail</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.rnz.co.nz/life/music/michael-jackson-s-iconic-thriller-jacket-sells-for-usd24-6-million-smashing-auction-record" target="_blank" rel="noopener">Michael Jackson's iconic red 'Thriller' jacket sold for record $24.6 million at auction in Abu Dhabi</a>
+            <span class="additional-source">RNZ</span>
+        </li>
+            </ul>
+        </section>
+
+        <footer>
+            <span class="footer-brand"><span>aiashley</span> · global digest</span>
+            <span class="footer-meta">Built with Reuters · BBC · Le Monde · Al Jazeera + 12 more</span>
+        </footer>
+
+    </div>
+</body>
+</html>
