@@ -1,201 +1,184 @@
 {
-  "date": "Tuesday, December 08, 2026",
-  "daily_brief": "The most consequential development today is the election of AfD leader Ulrich Siegmund as state premier of Saxony-Anhalt, marking the first time a far-right party has taken power in a German state since World War Two [BBC, Financial Times, Le Monde, France 24]. Chancellor Friedrich Merz warned of a 'profound turning-point' as over 1,500 protesters gathered in Magdeburg. In the United States, Representative Alexandria Ocasio-Cortez announced her intention to run for Senate in 2028, reshaping both the race to succeed Chuck Schumer and the Democratic presidential field [Globe and Mail, Financial Times, France 24]. Microsoft President Brad Smith issued urgent warnings about AI safety, stating the world is on 'borrowed time' as technology outpaces safeguards [BBC]. Meanwhile, the WHO warned that fighting in eastern DRC will trigger an Ebola surge in areas previously brought under control, with over 1,000 contacts lost to follow-up during two weeks of violence [Al Jazeera, The Hindu, RFI]. In France, Cannes Mayor David Lisnard's unexpected surge in presidential polls has injected uncertainty into the 2027 race, with surveys suggesting he could reach the second round ahead of hard-left candidate Jean-Luc M\u00e9lenchon [BBC, RFI].",
+  "date": "Wednesday, December 09, 2026",
+  "daily_brief": "The day's most consequential development came from Germany, where the far-right Alternative f\u00fcr Deutschland (AfD) took control of Saxony-Anhalt, marking the first time since World War Two that a far-right party has governed a German state [BBC], [Financial Times], [Al Jazeera]. Chancellor Friedrich Merz faced sharp criticism in the Bundestag amid allegations that some CDU members may have enabled the AfD's rise. Meanwhile, the US Federal Reserve defied President Trump's calls for rate cuts, raising interest rates by a quarter point to 4-4.25 percent, signaling further tightening in 2027 [ABC Australia], [Financial Times], [Al Jazeera]. In Israel, opposition leader Gadi Eisenkot expanded his coalition by securing an agreement with the ultra-Orthodox United Torah Judaism party, bringing him to 54 seats ahead of Thursday's confidence vote that could unseat Prime Minister Netanyahu [BBC]. Iran declared a nationwide shutdown citing flu outbreaks and fuel shortages exacerbated by ongoing conflict with the US and Israel [BBC]. France announced plans for eight new nuclear reactors as President Macron seeks to cement the country's position as Europe's nuclear leader [RFI], [France 24].",
   "top_stories": [
     {
       "headline": "Far-Right AfD Takes Power in German State for First Time Since WWII",
       "category": "Geopolitics",
       "bullets": [
-        "Ulrich Siegmund was sworn in as state premier of Saxony-Anhalt after winning 44 votes in the state legislature, securing support from five MPs outside his party",
-        "Chancellor Friedrich Merz warned of a 'profound turning-point' while more than 1,500 anti-AfD protesters gathered in the state capital Magdeburg",
-        "AfD national leader Alice Weidel called it a 'historic day' and confirmed the party's ambition to govern at the federal level",
-        "Some MPs left the chamber or turned their backs during the swearing-in ceremony"
+        "The AfD's Ulrich Siegmund was elected state premier of Saxony-Anhalt on Tuesday, with his government beginning work Wednesday",
+        "The AfD won 39 of 97 seats in September elections but needed support from five additional MPs in the secret ballot to secure the premiership",
+        "Chancellor Friedrich Merz denied CDU members voted for the AfD candidate, facing protests in the Bundestag where MPs displayed banners reading 'shame on you, CDU'",
+        "The AfD now controls state-level education, policing, culture, and media policy in Saxony-Anhalt, with protests erupting in Magdeburg and across Germany"
       ],
       "sources": [
         {
           "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Extensive coverage emphasizing historical significance and quoting both AfD leaders and critics",
-          "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Emphasized historical significance as first far-right government since WWII and Merz's defensive response",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Financial Times",
           "lean": "Center-Right",
-          "framing_note": "Factual headline focused on electoral mechanics",
-          "url": "https://www.ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1"
+          "framing_note": "Characterized it as 'an alarming watershed' and 'a test for postwar democracy'",
+          "url": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1"
         },
-        {
-          "name": "Le Monde",
-          "lean": "Center-Left",
-          "framing_note": "Headline emphasizes 'first in Germany since 1945' framing",
-          "url": "https://www.lemonde.fr/en/opinion/article/2026/12/08/regardless-of-the-makeup-of-israel-s-next-government-the-push-for-self-reliance-will-likely-continue_6798508_23.html"
-        },
-        {
-          "name": "France 24",
-          "lean": "Center",
-          "framing_note": "Framed within broader European far-right trend",
-          "url": "https://www.france24.com/en/video/20261208-mexico-president-announces-minimum-wage-hike-of-10-5"
-        }
-      ]
-    },
-    {
-      "headline": "Alexandria Ocasio-Cortez Announces 2028 US Senate Run, Rules Out Presidential Bid",
-      "category": "Policy",
-      "bullets": [
-        "The progressive Democrat announced she will seek the Senate seat currently held by Chuck Schumer in 2028",
-        "The decision effectively removes her from consideration as a 2028 Democratic presidential candidate",
-        "The announcement reshapes both the New York Senate race and the field of potential Democratic presidential contenders"
-      ],
-      "sources": [
-        {
-          "name": "Globe and Mail",
-          "lean": "Center",
-          "framing_note": "Emphasized impact on both Senate race and presidential field",
-          "url": "https://www.theglobeandmail.com/world/us-politics/article-alexandria-ocasio-cortez-us-senate/"
-        },
-        {
-          "name": "Financial Times",
-          "lean": "Center-Right",
-          "framing_note": "Headline focused on presidential implications",
-          "url": "https://www.ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1"
-        },
-        {
-          "name": "France 24",
-          "lean": "Center",
-          "framing_note": null,
-          "url": "https://www.france24.com/en/video/20261208-mexico-president-announces-minimum-wage-hike-of-10-5"
-        },
-        {
-          "name": "Le Monde",
-          "lean": "Center-Left",
-          "framing_note": null,
-          "url": "https://www.lemonde.fr/en/opinion/article/2026/12/08/regardless-of-the-makeup-of-israel-s-next-government-the-push-for-self-reliance-will-likely-continue_6798508_23.html"
-        }
-      ]
-    },
-    {
-      "headline": "Microsoft Warns World on 'Borrowed Time' as AI Safety Lags Behind Technology",
-      "category": "Technology",
-      "bullets": [
-        "Microsoft President Brad Smith called for urgent global action to reduce AI risks, warning power of technology is 'moving faster than its safety'",
-        "Smith expressed particular concern about recursive self-improvement, where AI effectively develops itself",
-        "He questioned whether the world will 'wait for something truly catastrophic to happen' before acting",
-        "US President Donald Trump has dismissed the idea of tighter AI regulation"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Featured extensive quotes from Smith and noted Microsoft's commercial interests in AI",
-          "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "headline": "WHO Warns Ebola Surge Imminent in Eastern DRC as Fighting Halts Medical Response",
-      "category": "Conflict",
-      "bullets": [
-        "Armed conflict along a key road in Ituri Province caused medical officials to flee and blocked supplies for approximately two weeks",
-        "Over 1,000 contacts were lost to follow-up during the fighting, and labs received no samples to test",
-        "Healthcare workers at one treatment center were forced to bury Ebola patients in the hospital yard, sometimes under gunfire",
-        "The outbreak, caused by the rare Bundibugyo strain, is the second-largest on record globally"
-      ],
-      "sources": [
         {
           "name": "Al Jazeera",
           "lean": "Center-Left",
-          "framing_note": "Focused on humanitarian crisis and WHO warnings",
-          "url": "https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss"
+          "framing_note": "Framed through Inside Story analysis asking 'why has this happened'",
+          "url": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss"
         },
         {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Included detailed quotes from WHO official on operational challenges",
-          "url": "https://www.thehindu.com/news/international/uk-pm-andy-burnham-openai-ceo-sam-altman-meeting/article71792066.ece"
-        },
-        {
-          "name": "RFI English",
+          "name": "France 24",
           "lean": "Center",
-          "framing_note": "Provided broader context on cross-border spread to Uganda, Kenya, France, and Nigeria",
-          "url": "https://www.rfi.fr/en/podcasts/spotlight-on-africa/20261208-ebola-in-the-drc-how-a-rare-strain-spread-beyond-its-borders"
+          "framing_note": "Limited detail available from video-only content",
+          "url": "https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power"
         }
       ]
     },
     {
-      "headline": "Cannes Mayor Lisnard's Poll Surge Upends French Presidential Race",
-      "category": "Geopolitics",
+      "headline": "Federal Reserve Raises Rates Despite Trump's Demands for Cuts",
+      "category": "Economics",
       "bullets": [
-        "David Lisnard, 57-year-old mayor of Cannes, has risen rapidly in polls and is now within striking distance of reaching the second-round runoff",
-        "An Ifop-Fiducial poll suggested Lisnard could reach the second round ahead of hard-left candidate Jean-Luc M\u00e9lenchon if he were the sole right-center candidate",
-        "His platform combines aggressive welfare and education reform, tax cuts, and a hard line on immigration and crime",
-        "Lisnard faces his first major test Thursday with a two-hour televised interview, followed by a rally in Lyon on Sunday"
+        "The Fed unanimously approved a quarter-point rate increase, bringing the overnight rate to 4-4.25 percent",
+        "New projections indicate at least another half-point of increases expected in 2027, with eight of 18 officials favoring additional tightening",
+        "This marks the second rate hike of 2026, following a September increase, as the central bank seeks to control persistent inflation",
+        "President Trump had publicly called for a 'giant' rate cut ahead of the meeting after appointing Kevin Warsh as Fed chairman"
       ],
       "sources": [
         {
-          "name": "BBC Europe",
+          "name": "ABC Australia",
           "lean": "Center",
-          "framing_note": "Described him as a 'political species traditionally regarded as an endangered minority' in France",
-          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Straightforward reporting on the decision and Trump's expectations",
+          "url": "https://www.abc.net.au/news/2026-12-10/florfenicol-compensation-deal-for-tasmanian-fisheries-upcoming/107478430"
         },
+        {
+          "name": "Financial Times",
+          "lean": "Center-Right",
+          "framing_note": "Emphasized that decision 'defies Donald Trump's calls'",
+          "url": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Highlighted 'growing rhetorical pressure from the White House'",
+          "url": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Israeli Opposition Leader Eisenkot Secures Ultra-Orthodox Support Ahead of Confidence Vote",
+      "category": "Geopolitics",
+      "bullets": [
+        "Gadi Eisenkot's Yashar party signed a coalition agreement with United Torah Judaism (UTJ), adding seven seats to reach 54 in the 120-seat Knesset",
+        "The confidence vote is scheduled for Thursday afternoon, with Netanyahu's bloc holding only 46 seats",
+        "Eisenkot needs two Arab-led parties with 19 seats to abstain in the vote, which they have pledged to do",
+        "Netanyahu has urged supporters to 'fight' as his coalition of right-wing, far-right, and religious parties faces potential collapse"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Detailed procedural explanation of coalition mechanics and vote requirements",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Iran Declares Nationwide Shutdown Amid Flu Outbreak and Fuel Crisis",
+      "category": "Policy",
+      "bullets": [
+        "The Iranian government ordered closure of all government offices, schools, and universities, citing need to conserve fuel and stop flu spread",
+        "President Pezeshkian warned the winter would be worse due to attacks on Iran's gas infrastructure from ongoing conflict with US and Israel",
+        "Iran has the world's second-largest proven natural gas reserves but faces shortages due to sanctions, war, and underinvestment",
+        "Military, police, essential services, and designated banks will continue operating during the shutdown"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Balanced coverage noting both domestic factors and external conflict impacts",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "France Announces Eight New Nuclear Reactors in Major Energy Expansion",
+      "category": "Policy",
+      "bullets": [
+        "President Macron confirmed plans for eight new EPR2 reactors at four sites: Chinon, Nogent-sur-Seine, Blayais, and Creys-M\u00e9pieu",
+        "The reactors would begin operating from 2050, adding to six already-planned reactors due to come online starting 2038",
+        "The European Commission has approved France's financing plan for the first six reactors, clearing the way for EDF to begin construction",
+        "Macron has also asked EDF to study building six additional reactors at three more sites by 2030"
+      ],
+      "sources": [
         {
           "name": "RFI English",
           "lean": "Center",
-          "framing_note": "More detailed polling data and campaign timeline",
-          "url": "https://www.rfi.fr/en/podcasts/spotlight-on-africa/20261208-ebola-in-the-drc-how-a-rare-strain-spread-beyond-its-borders"
+          "framing_note": "Focused on technical details and EU approval",
+          "url": "https://www.rfi.fr/en/france/20261208-cannes-mayor-s-surge-in-polls-reshapes-france-s-2027-presidential-race"
+        },
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": "Emphasized historical context of France's 'love affair' with nuclear power since the 1973 oil shock",
+          "url": "https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "Pakistan conducted airstrikes in Afghanistan killing over three dozen militants linked to the Reko Diq mine attack; Kabul says three security personnel were killed",
-      "source": "Globe and Mail, The Hindu",
-      "url": "https://www.theglobeandmail.com/business/article-pakistan-says-more-than-three-dozen-terrorists-killed-after-barrick/"
+      "headline": "UK prosecutors charge Andrew Tate with four new counts of sexual activity with a 15-year-old girl, bringing total UK charges to 46",
+      "source": "France 24, Le Monde",
+      "url": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity"
     },
     {
-      "headline": "China and Russia pledged closer security cooperation at Beijing talks, agreeing to oppose Japan's military build-up",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks"
-    },
-    {
-      "headline": "Chinese executive indicted for conspiring to divert Nvidia AI chips to China in first known prosecution related to the chipmaker",
-      "source": "BBC World, Globe and Mail",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
-    },
-    {
-      "headline": "UK introduces life sentences for adults who have penetrative sex with children under 16, prompted by grooming gangs scandal",
-      "source": "The Hindu, Le Monde",
-      "url": "https://www.thehindu.com/news/international/uk-introduces-life-sentence-for-adults-who-have-sex-with-under-16s/article71792836.ece"
-    },
-    {
-      "headline": "Syria marks two years since Assad's fall with celebrations as President Sharaa vows to rebuild the country",
-      "source": "RFI English, France 24",
-      "url": "https://www.rfi.fr/en/international/20261208-syria-marks-two-years-since-assad-s-fall-as-sharaa-vows-to-rebuild"
-    },
-    {
-      "headline": "Pentagon prepares directive to withdraw troops from Europe and halt Ukraine aid if US government shuts down Friday",
+      "headline": "Pentagon drafts directive to withdraw US troops from Europe and halt Ukraine aid if government shutdown occurs",
       "source": "BBC Europe",
       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
     },
     {
-      "headline": "Iran declares Wednesday a public holiday to conserve fuel amid natural gas shortages exacerbated by war with US and Israel",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/iran-declares-december-9-a-public-holiday-to-conserve-fuel/article71792905.ece"
-    },
-    {
-      "headline": "UK Prime Minister Andy Burnham and OpenAI CEO Sam Altman discussed international AI safeguards ahead of Britain's G20 presidency",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/uk-pm-andy-burnham-openai-ceo-sam-altman-meeting/article71792066.ece"
-    },
-    {
-      "headline": "Canada's rental vacancy rate reaches 4.2%, the highest since 1997, as rent growth slows",
+      "headline": "US House passes short-term funding bill to avert government shutdown, extending agency funding through March 19",
       "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-canadas-rental-vacancy-rate-hits-highest-since-1997-cmhc-reports/"
+      "url": "https://www.theglobeandmail.com/world/us-politics/article-us-house-funding-bill-government-shutdown/"
     },
     {
-      "headline": "Michael Jackson's iconic red 'Thriller' jacket sold for record $24.6 million at auction in Abu Dhabi",
-      "source": "RNZ",
-      "url": "https://www.rnz.co.nz/life/music/michael-jackson-s-iconic-thriller-jacket-sells-for-usd24-6-million-smashing-auction-record"
+      "headline": "Princess Diana's 'revenge dress' sells for $5.8 million at Sotheby's auction, setting world record for fashion garment",
+      "source": "BBC World, Globe and Mail",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o"
+    },
+    {
+      "headline": "Estonia's defense minister questions whether NATO would be ready to fend off Russian attack before 2030",
+      "source": "BBC Europe",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po"
+    },
+    {
+      "headline": "Secretary of State Rubio rejects speculation about leaving post for 2028 presidential run but declines to rule out future candidacy",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-10/marco-rubio-year-end-press-conference/107482074"
+    },
+    {
+      "headline": "Nobel laureate Navi Pillay says she is 'almost certain' Israeli leaders will face international tribunal over Gaza",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza"
+    },
+    {
+      "headline": "US existing home sales fall to lowest annual pace since 2010 amid high borrowing costs",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73"
+    },
+    {
+      "headline": "Cannes mayor David Lisnard surges in French presidential polls, potentially challenging Le Pen and M\u00e9lenchon for runoff spot",
+      "source": "RFI English, BBC Europe",
+      "url": "https://www.rfi.fr/en/france/20261208-cannes-mayor-s-surge-in-polls-reshapes-france-s-2027-presidential-race"
+    },
+    {
+      "headline": "Nigeria ends decades of federal control over policing as President Tinubu signs constitutional amendment allowing state police forces",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/africa/20261209-nigeria-ends-decades-of-federal-control-over-policing-with-landmark-law"
     }
   ]
 }
