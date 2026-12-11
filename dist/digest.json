@@ -1,184 +1,220 @@
 {
-  "date": "Thursday, December 10, 2026",
-  "daily_brief": "The day's most consequential development was the end of Benjamin Netanyahu's nearly two-decade grip on Israeli politics, as former IDF chief Gadi Eisenkot secured a narrow 58-50 confidence vote in the Knesset to become prime minister [RFI, Al Jazeera, France 24, The Hindu, Globe and Mail]. Eisenkot's minority government\u2014drawing support from Arab parties and ultra-Orthodox lawmakers who previously backed Netanyahu\u2014faces immediate challenges including Gaza, Iran, and deep domestic divisions. In Europe, President Macron warned that artificial intelligence is ushering in a transformative era of warfare comparable to nuclear weapons, calling for accelerated defense modernization and greater European cooperation around French AI capabilities [RFI, Le Monde]. Meanwhile, President Putin used his annual televised address to insist Russia's conquest of eastern Ukraine is 'inevitable,' claiming Ukrainian territorial control in Donetsk has shrunk dramatically\u2014figures disputed by independent analysts [BBC]. The humanitarian situation in Sudan drew renewed attention as the WHO urged the UN Security Council to call for a six-month ceasefire to protect Ebola health workers amid escalating conflict [RFI], while a UK-backed investigation documented deliberate use of starvation as a weapon by both warring parties [The Guardian]. Canada's Prime Minister Carney revealed that Ottawa has quietly begun building its first dedicated foreign intelligence service, with legislation expected in 2027 [BBC].",
+  "date": "Friday, December 11, 2026",
+  "daily_brief": "The day's most consequential developments center on the Ukraine conflict, where deadly Russian strikes killed 29 people including attacks on two buses in Zaporizhzhia and a car bomb in Kyiv that killed senior military officers [BBC, Al Jazeera]. However, both Putin and Zelensky signaled support for Trump-brokered Christmas and New Year ceasefires, potentially the first pause in fighting since the invasion began [France 24, BBC]. In Israel, Gadi Eisenkot's first full day as prime minister saw him call for national unity while Netanyahu vowed to return to power through street protests; oil prices tumbled to four-month lows on hopes the leadership change could ease regional tensions [RFI, Financial Times]. European governments are quietly establishing diplomatic contacts with the Taliban to facilitate deportations of Afghan nationals, with Germany and Norway already accrediting envoys from Kabul [RFI]. The UK imposed an unprecedented blanket visa ban on all Eritrean nationals after the country refused to accept deported asylum seekers, drawing condemnation from Asmara [The Guardian]. A shooting at an Islamic center in Milwaukee left two dead including the suspected attacker [AP via Globe and Mail, ABC Australia].",
   "top_stories": [
     {
-      "headline": "Eisenkot Becomes Israel's Prime Minister, Ending Netanyahu's 19-Year Tenure",
-      "category": "Geopolitics",
-      "bullets": [
-        "The Knesset approved Gadi Eisenkot's minority government by 58-50 with 12 abstentions, making him Israel's 15th prime minister and first of Mizrahi (North African) descent.",
-        "Eisenkot, 66, served as IDF chief under Netanyahu (2015-2019) and resigned from the war cabinet in June 2024 over disagreements on Gaza strategy; his son and two nephews were killed in the conflict.",
-        "The new government includes Avigdor Lieberman as defense minister, Yair Golan as internal security minister, and Yair Lapid as foreign minister; Arab parties and ultra-Orthodox lawmakers who previously backed Netanyahu provided crucial support.",
-        "Eisenkot has pledged to investigate failures preceding the October 7, 2023 attacks, curb settler violence in the West Bank, and rehabilitate Israel's international standing."
-      ],
-      "sources": [
-        {
-          "name": "RFI English",
-          "lean": "Center",
-          "framing_note": "Focused on Eisenkot's biography, Mizrahi heritage, and policy pledges",
-          "url": "https://www.rfi.fr/en/france/20261210-hard-left-lfi-party-leader-m%C3%A9lenchon-accused-of-sharing-anti-semitic-content"
-        },
-        {
-          "name": "Al Jazeera",
-          "lean": "Center-Left",
-          "framing_note": "Emphasized the end of Israel's 'most far-right government ever' and Netanyahu's pending corruption charges",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss"
-        },
-        {
-          "name": "France 24",
-          "lean": "Center",
-          "framing_note": "Highlighted the coalition's unlikely composition and questions about national healing",
-          "url": "https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years"
-        },
-        {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Straightforward coverage emphasizing the oath ceremony and vote tallies",
-          "url": "https://www.thehindu.com/news/national/infosys-signs-agreement-with-sri-lankan-government-for-unique-digital-identity-project/article71799859.ece"
-        },
-        {
-          "name": "Globe and Mail",
-          "lean": "Center",
-          "framing_note": "Stressed the fragility of the minority government and divided political landscape",
-          "url": "https://www.theglobeandmail.com/world/article-trump-family-jared-kushner-albania-development-protests-environment/"
-        },
-        {
-          "name": "Le Monde",
-          "lean": "Center-Left",
-          "framing_note": null,
-          "url": "https://www.lemonde.fr/en/france/article/2026/12/10/ai-marks-a-new-era-of-warfare-macron-says-calling-for-faster-military-overhaul_6800323_7.html"
-        }
-      ]
-    },
-    {
-      "headline": "Macron Declares AI a Transformative Force in Warfare, Calls for European Defense Overhaul",
-      "category": "Technology",
-      "bullets": [
-        "Speaking at the \u00c9cole de Guerre's 150th anniversary, Macron said AI is driving changes comparable to nuclear weapons in the 20th century, calling it 'a profound anthropological rupture.'",
-        "The French president called for an 'existential effort' to transform armed forces, citing AI, drones, and robotics already reshaping combat in Ukraine and the US-Israeli operations against Iran.",
-        "Macron urged greater European cooperation around French AI company Mistral and warned that doubling France's defense budget since 2017 would not suffice to meet emerging challenges.",
-        "He emphasized that new technologies cannot replace conventional capabilities like manned aircraft, armored vehicles, and artillery."
-      ],
-      "sources": [
-        {
-          "name": "RFI English",
-          "lean": "Center",
-          "framing_note": "Detailed coverage of speech content and policy implications",
-          "url": "https://www.rfi.fr/en/france/20261210-hard-left-lfi-party-leader-m%C3%A9lenchon-accused-of-sharing-anti-semitic-content"
-        },
-        {
-          "name": "Le Monde",
-          "lean": "Center-Left",
-          "framing_note": null,
-          "url": "https://www.lemonde.fr/en/france/article/2026/12/10/ai-marks-a-new-era-of-warfare-macron-says-calling-for-faster-military-overhaul_6800323_7.html"
-        }
-      ]
-    },
-    {
-      "headline": "Putin Claims Ukraine's Eastern Defeat Is 'Inevitable' as Russians Ask When War Will End",
+      "headline": "Russia and Ukraine Signal Support for Trump-Brokered Holiday Ceasefires Amid Deadly Strikes",
       "category": "Conflict",
       "bullets": [
-        "In his annual televised phone-in, Putin said the pace of Russia's military operation is 'accelerating' and conquest of Donbas is 'inevitable.'",
-        "Putin claimed Ukraine's control of Donetsk region fell from 18% to 8% this year; independent estimates suggest Ukraine still controls approximately 20% of the region.",
-        "The Russian president stated the conflict would end 'in a few months' if Western countries stopped supporting Kyiv.",
-        "The broadcast received over three million submitted questions, with many Russians asking when the nearly five-year-old war would conclude."
-      ],
-      "sources": [
-        {
-          "name": "BBC Europe",
-          "lean": "Center",
-          "framing_note": "Noted discrepancies between Putin's claims and independent territorial estimates; highlighted public war fatigue",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "headline": "WHO Urges Six-Month Ceasefire in DRC to Enable Ebola Response Amid Deadly Attacks on Health Workers",
-      "category": "Conflict",
-      "bullets": [
-        "WHO Director-General Tedros Adhanom Ghebreyesus told the UN Security Council that security\u2014not funding or vaccines\u2014is the greatest obstacle to controlling the Ebola outbreak.",
-        "Since May, when WHO declared a public health emergency of international concern, 119 verified attacks on healthcare workers and facilities have occurred in eastern DRC.",
-        "Tedros called for a ceasefire involving all parties and provinces for at least six months, similar to the 90-day humanitarian pause the Security Council demanded during the COVID pandemic.",
-        "The United States has separately suspended risk bonuses for government-employed health workers, raising additional concerns about the response capacity."
-      ],
-      "sources": [
-        {
-          "name": "RFI English",
-          "lean": "Center",
-          "framing_note": "Emphasized Tedros's plea and the security dimension of the crisis",
-          "url": "https://www.rfi.fr/en/france/20261210-hard-left-lfi-party-leader-m%C3%A9lenchon-accused-of-sharing-anti-semitic-content"
-        }
-      ]
-    },
-    {
-      "headline": "Canada Reveals It Has Been Secretly Building Its First Foreign Intelligence Service",
-      "category": "Policy",
-      "bullets": [
-        "Prime Minister Mark Carney disclosed that Canada began building a dedicated foreign human intelligence network last year, with some intelligence gathering already underway.",
-        "Canada is the only G7 nation without a foreign spy service, having previously relied on allies including MI6 and the CIA.",
-        "Legislation formally establishing the service will be introduced in early 2027, with the agency expected to be fully operational by 2030.",
-        "Carney described the initiative as a defensive measure to protect Canadians from foreign threats, noting that 'all our rivals and adversaries have foreign spy agencies.'"
+        "Russian strikes killed 29 people across Ukraine on Friday, including 20 in a bus attack in Zaporizhzhia and four in a car bomb in Kyiv targeting senior military officers",
+        "Following separate phone calls with Trump, both Putin and Zelensky expressed support for temporary ceasefires over Christmas (Dec 24-26), New Year (Dec 31-Jan 2), and Orthodox Christmas (Jan 6-8)",
+        "Trump also announced arrangements for a prisoner exchange involving 3,404 prisoners (1,702 from each side), which Zelensky described as potentially the largest of the war",
+        "Zelensky called the bus strike 'absolutely insane, savage' while expressing hope the ceasefires could lead to lasting peace negotiations"
       ],
       "sources": [
         {
           "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Straightforward reporting on the announcement and timeline",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Emphasized death toll and ceasefire mechanics equally",
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": "Highlighted Zelensky's framing as 'opportunity to negotiate lasting peace'",
+          "url": "https://www.france24.com/en/tv-shows/spotlight/20261211-choosing-the-un-s-final-boss"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Led with ceasefire announcement, secondary coverage of strikes",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss"
+        },
+        {
+          "name": "Le Monde",
+          "lean": "Center-Left",
+          "framing_note": "Content unavailable due to technical issues",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/11/eu-targets-russian-athletes-in-latest-sanctions-over-ukraine-conflict_6801478_4.html"
+        },
+        {
+          "name": "Globe and Mail",
+          "lean": "Center",
+          "framing_note": "Brief coverage focusing on casualty figures",
+          "url": "https://www.theglobeandmail.com/canada/toronto/article-queens-park-toronto-clash-over-data-centre-freeze/"
+        }
+      ]
+    },
+    {
+      "headline": "Eisenkot Takes Power in Israel as Netanyahu Vows Return; Oil Prices Plunge",
+      "category": "Geopolitics",
+      "bullets": [
+        "Gadi Eisenkot, 66-year-old former army chief, was sworn in as Israeli PM after winning confidence vote 58-50, leading a minority coalition spanning left to nationalist right",
+        "Trump congratulated Eisenkot and invited him to the White House; celebrations erupted in Tel Aviv with signs reading 'To The Hague now' referencing ICC warrant against Netanyahu",
+        "Netanyahu called for street protests in Tel Aviv on Saturday and vowed to return to power; he remains under ICC arrest warrant for alleged war crimes in Gaza",
+        "Oil prices fell sharply with Brent crude dropping as much as 7.1% to four-month lows on hopes the leadership change could reduce regional conflict risks"
+      ],
+      "sources": [
+        {
+          "name": "RFI English",
+          "lean": "Center",
+          "framing_note": "Emphasized European hopes to rebuild ties with Israel and questions over Gaza policy",
+          "url": "https://www.rfi.fr/en/france/20261211-macron-admits-record-in-french-caribbean-not-good-enough-ahead-of-final-visit"
+        },
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Focused on Trump relationship and Netanyahu's combative response",
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": "Analyzed shift in context of European radical right and regional dynamics",
+          "url": "https://www.france24.com/en/tv-shows/spotlight/20261211-choosing-the-un-s-final-boss"
+        },
+        {
+          "name": "Financial Times",
+          "lean": "Center-Right",
+          "framing_note": "Led with market implications, oil price movements",
+          "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Highlighted NYC Mayor Mamdani's call to end 'Gaza genocide' and comply with international law",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "headline": "UK Imposes Unprecedented Total Visa Ban on Eritrean Nationals",
+      "category": "Policy",
+      "bullets": [
+        "The Home Office suspended all visas for Eritrean nationals\u2014the first time an entire country has been blocked\u2014following Eritrea's refusal to accept deported asylum seekers",
+        "Eritrea's information minister condemned the move, claiming 40-60% of asylum seekers falsely present as Eritrean; UK officials disputed this and said claims are decided on merit",
+        "Human rights groups criticized the policy, noting Eritrea is one of the world's most repressive states and most asylum claims from Eritreans are granted",
+        "The ban covers all visitor visas including holidays, family visits, and business trips; Eritreans are the most common nationality arriving on small boats to the UK"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "Center-Left",
+          "framing_note": "Emphasized human rights concerns and criticism from refugee organizations",
+          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
+        },
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Connected ban to broader context of military conscription driving Eritrean emigration",
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Taliban Gain European Diplomatic Foothold as Governments Seek Afghan Deportations",
+      "category": "Geopolitics",
+      "bullets": [
+        "Germany and Norway have officially accredited Taliban envoys despite not formally recognizing the Afghan government",
+        "France has held 'technical discussions' with Kabul about deportations; a Taliban delegation visit to Paris was scheduled but postponed",
+        "A French court ruling revealed authorities contacted Afghan counterparts in November about identifying nationals facing deportation",
+        "The diplomatic engagement comes as European governments face pressure to return Afghan nationals deemed security risks"
+      ],
+      "sources": [
+        {
+          "name": "RFI English",
+          "lean": "Center",
+          "framing_note": "Investigative tone examining how contacts are expanding despite non-recognition policy",
+          "url": "https://www.rfi.fr/en/france/20261211-macron-admits-record-in-french-caribbean-not-good-enough-ahead-of-final-visit"
+        }
+      ]
+    },
+    {
+      "headline": "Shooting at Milwaukee Islamic Center Leaves Two Dead Including Suspected Attacker",
+      "category": "Society",
+      "bullets": [
+        "A shooting at the Islamic Dawa Center in Milwaukee left two people dead, including the suspected shooter, with a third person injured",
+        "The Milwaukee Police Department, County Sheriff's Department, and FBI field office responded to the scene",
+        "The shooter was initially reported dead but later confirmed to be critically injured",
+        "Mayor's office described 'multiple victims' as authorities worked to establish full details"
+      ],
+      "sources": [
+        {
+          "name": "Globe and Mail",
+          "lean": "Center",
+          "framing_note": "Updated with correction that suspect was critically injured, not dead",
+          "url": "https://www.theglobeandmail.com/canada/toronto/article-queens-park-toronto-clash-over-data-centre-freeze/"
+        },
+        {
+          "name": "ABC Australia",
+          "lean": "Center",
+          "framing_note": "Straightforward factual reporting from AP wire",
+          "url": "https://www.abc.net.au/news/2026-12-12/community-reax-voxpop-dean-winter-labor-stadium-cost/107490444"
+        },
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": "Brief initial report",
+          "url": "https://www.france24.com/en/tv-shows/spotlight/20261211-choosing-the-un-s-final-boss"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Video coverage emphasizing police response at mosque",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "UK Home Office bans all Eritrean nationals from visiting the country in unprecedented move over deportation dispute",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
-    },
-    {
-      "headline": "UAE accused of attempting to 'bully' UN investigator who uncovered evidence linking Gulf state to arms smuggling into Sudan",
+      "headline": "UAE allegedly attempted to 'bully' UN investigator who uncovered evidence linking Gulf state to arms smuggling route into Sudan",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
     },
     {
-      "headline": "UK Africa minister condemns deliberate use of starvation as weapon of war in Sudan following investigative report",
+      "headline": "Security researcher exposes passport data of Prince Harry, Meghan, former UK PMs and world leaders through immigration system vulnerabilities in six countries",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo"
+    },
+    {
+      "headline": "UK minister condemns 'weaponisation of hunger' in Sudan as investigation blames both government forces and RSF for exploiting food shortages",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
     },
     {
-      "headline": "Ukrainian drone strike on Russian city of Taganrog kills 14, targeting drone manufacturing plant",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o"
-    },
-    {
-      "headline": "FBI Director Kash Patel made unannounced visit to Moscow for counterpart meetings, US Attorney General confirms",
-      "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo"
-    },
-    {
-      "headline": "France 24 investigation finds Elon Musk's Starlink equipment present within Iran's Revolutionary Guards",
+      "headline": "Human Rights Watch urges probe into alleged Ethiopian army war crimes after September shelling killed at least 62 civilians in Tigray",
       "source": "France 24",
-      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals"
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray"
     },
     {
-      "headline": "French data protection regulator gives tax authority six months to fix cybersecurity failings after breaches affecting nearly one million records",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/france/20261210-french-tax-office-ordered-to-address-cybersecurity-failings-after-data-breach"
-    },
-    {
-      "headline": "Uzbekistan's Javokhir Sindarov defeats India's Gukesh Dommaraju to become 19th undisputed world chess champion",
+      "headline": "Modi faces Sikh protesters in Toronto demanding accountability over Nijjar killing as PM makes first bilateral Canada visit since 2015",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion"
+      "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability"
     },
     {
-      "headline": "Germany's AfD runs a state government for first time since WWII as party takes control in Saxony-Anhalt",
-      "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do"
+      "headline": "Morocco announces \u20ac2 billion defense industry program with Israeli, Turkish and French partnerships aiming for 40% domestic military equipment production by 2035",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/international/20261211-morocco-s-drive-to-build-its-own-weapons-industry-opens-doors-for-israel"
     },
     {
-      "headline": "PM Modi becomes first Indian leader to visit Czech Republic, announces elevation of ties to strategic partnership",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece"
+      "headline": "Japan tightens controls on security-sensitive land purchases, introducing permit system to monitor foreign acquisitions",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/defense/japan-tightens-controls-on-purchases-of-security-sensitive-land"
+    },
+    {
+      "headline": "Toyota faces potential EU emissions fines as new European EV incentive plan may exclude Japanese automakers",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/toyota-risks-emissions-fines-if-excluded-from-eu-incentives-for-evs"
+    },
+    {
+      "headline": "African visa-free travel reaches record high with 30% of intra-continental journeys now requiring no advance visa",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/africa/20261211-visa-free-travel-in-africa-hits-record-high-but-border-barriers-remain-visa-openness-index"
+    },
+    {
+      "headline": "Singer-songwriter Don McLean, known for 'American Pie,' dies at age 81",
+      "source": "RNZ",
+      "url": "https://www.rnz.co.nz/life/music/american-pie-singer-don-mclean-has-died-aged-81"
     }
   ]
 }

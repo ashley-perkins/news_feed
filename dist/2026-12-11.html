@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aiashley — Global Digest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@300;400&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* ─── TOKENS ─── */
+        :root {
+            --bg:          #0D0D0D;
+            --bg-card:     #141414;
+            --bg-surface:  #1A1A1A;
+            --border:      #2A2A2A;
+            --border-subtle: #1E1E1E;
+            --text-primary:   #F0EDE8;
+            --text-secondary: #8A8480;
+            --text-tertiary:  #5A5550;
+            --gold:        #C17D3C;
+            --gold-dim:    #C17D3C30;
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body:    'IBM Plex Sans', sans-serif;
+            --font-mono:    'IBM Plex Mono', monospace;
+        }
+
+        /* ─── RESET ─── */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: var(--bg);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-weight: 300;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* ─── GRAIN OVERLAY ─── */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.4;
+        }
+
+        /* ─── LAYOUT ─── */
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ─── HEADER ─── */
+        header {
+            padding: 64px 0 48px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .masthead {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 32px;
+        }
+
+        .wordmark {
+            font-family: var(--font-mono);
+            font-weight: 300;
+            font-size: 13px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+        }
+
+        .edition-info {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .header-title {
+            font-family: var(--font-display);
+            font-size: clamp(36px, 6vw, 58px);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .header-subtitle {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        /* ─── DAILY BRIEF ─── */
+        .brief-section {
+            padding: 40px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .section-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-label::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        .daily-brief-text {
+            font-family: var(--font-display);
+            font-size: 17px;
+            font-weight: 400;
+            line-height: 1.75;
+            color: var(--text-primary);
+            max-width: 720px;
+        }
+
+        .daily-brief-text cite {
+            font-style: normal;
+            color: var(--gold);
+            font-size: 0.85em;
+            font-family: var(--font-mono);
+            vertical-align: super;
+            font-size: 10px;
+            letter-spacing: 0.05em;
+        }
+
+        /* ─── TOP STORIES ─── */
+        .stories-section {
+            padding: 40px 0;
+        }
+
+        .story-card {
+            padding: 32px 0;
+            border-bottom: 1px solid var(--border-subtle);
+            position: relative;
+        }
+
+        .story-card::before {
+            content: '';
+            position: absolute;
+            left: -24px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--cat-color, var(--gold));
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+
+        .story-card:hover::before {
+            opacity: 1;
+        }
+
+        .story-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .story-number {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .category-tag {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            border: 1px solid;
+            border-radius: 2px;
+        }
+
+        .story-headline {
+            font-family: var(--font-display);
+            font-size: clamp(20px, 3vw, 26px);
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+            letter-spacing: -0.01em;
+        }
+
+        .story-bullets {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .story-bullets li {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            padding: 4px 0 4px 16px;
+            position: relative;
+            font-weight: 300;
+        }
+
+        .story-bullets li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--text-tertiary);
+            font-size: 12px;
+        }
+
+        .source-coverage {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .coverage-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text-tertiary);
+            padding-top: 5px;
+            white-space: nowrap;
+        }
+
+        .source-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .source-chip {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            padding: 4px 10px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            border-radius: 2px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.15s;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .source-chip:hover {
+            border-color: var(--gold);
+            color: var(--text-primary);
+            background: var(--gold-dim);
+        }
+
+        .framing-note {
+            font-size: 9px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.05em;
+            font-style: italic;
+        }
+
+        /* ─── ADDITIONAL STORIES ─── */
+        .additional-section {
+            padding: 40px 0 80px;
+        }
+
+        .additional-list {
+            list-style: none;
+        }
+
+        .additional-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .additional-item a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            line-height: 1.5;
+            transition: color 0.15s;
+            flex: 1;
+        }
+
+        .additional-item a:hover {
+            color: var(--text-primary);
+        }
+
+        .additional-source {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+            white-space: nowrap;
+        }
+
+        /* ─── FOOTER ─── */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 32px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-brand {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.15em;
+        }
+
+        .footer-brand span {
+            color: var(--gold);
+        }
+
+        .footer-meta {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 600px) {
+            .masthead { flex-direction: column; gap: 8px; }
+            .additional-item { flex-direction: column; gap: 4px; }
+            footer { flex-direction: column; gap: 12px; text-align: center; }
+        }
+
+        /* ─── FADE IN ─── */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .story-card, .brief-section, .additional-section {
+            animation: fadeUp 0.4s ease both;
+        }
+
+        .story-card:nth-child(1) { animation-delay: 0.05s; }
+        .story-card:nth-child(2) { animation-delay: 0.10s; }
+        .story-card:nth-child(3) { animation-delay: 0.15s; }
+        .story-card:nth-child(4) { animation-delay: 0.20s; }
+        .story-card:nth-child(5) { animation-delay: 0.25s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <div class="masthead">
+                <span class="wordmark">aiashley — global digest</span>
+                <span class="edition-info">Generated 22:45 UTC</span>
+            </div>
+            <h1 class="header-title">Friday, December 11, 2026</h1>
+            <p class="header-subtitle">International News · 16 Sources · 4 Regions</p>
+        </header>
+
+        <section class="brief-section">
+            <div class="section-label">Daily Brief</div>
+            <p class="daily-brief-text">The day's most consequential developments center on the Ukraine conflict, where deadly Russian strikes killed 29 people including attacks on two buses in Zaporizhzhia and a car bomb in Kyiv that killed senior military officers [BBC, Al Jazeera]. However, both Putin and Zelensky signaled support for Trump-brokered Christmas and New Year ceasefires, potentially the first pause in fighting since the invasion began [France 24, BBC]. In Israel, Gadi Eisenkot's first full day as prime minister saw him call for national unity while Netanyahu vowed to return to power through street protests; oil prices tumbled to four-month lows on hopes the leadership change could ease regional tensions [RFI, Financial Times]. European governments are quietly establishing diplomatic contacts with the Taliban to facilitate deportations of Afghan nationals, with Germany and Norway already accrediting envoys from Kabul [RFI]. The UK imposed an unprecedented blanket visa ban on all Eritrean nationals after the country refused to accept deported asylum seekers, drawing condemnation from Asmara [The Guardian]. A shooting at an Islamic center in Milwaukee left two dead including the suspected attacker [AP via Globe and Mail, ABC Australia].</p>
+        </section>
+
+        <section class="stories-section">
+            <div class="section-label">Top Stories</div>
+            
+        <article class="story-card" style="--cat-color: #B05A5A">
+            <div class="story-meta">
+                <span class="story-number">01</span>
+                <span class="category-tag" style="color: #B05A5A; border-color: #B05A5A40">Conflict</span>
+            </div>
+            <h2 class="story-headline">Russia and Ukraine Signal Support for Trump-Brokered Holiday Ceasefires Amid Deadly Strikes</h2>
+            <ul class="story-bullets"><li>Russian strikes killed 29 people across Ukraine on Friday, including 20 in a bus attack in Zaporizhzhia and four in a car bomb in Kyiv targeting senior military officers</li><li>Following separate phone calls with Trump, both Putin and Zelensky expressed support for temporary ceasefires over Christmas (Dec 24-26), New Year (Dec 31-Jan 2), and Orthodox Christmas (Jan 6-8)</li><li>Trump also announced arrangements for a prisoner exchange involving 3,404 prisoners (1,702 from each side), which Zelensky described as potentially the largest of the war</li><li>Zelensky called the bus strike 'absolutely insane, savage' while expressing hope the ceasefires could lead to lasting peace negotiations</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Emphasized death toll and ceasefire mechanics equally</span>
+            </a>
+            <a href="https://www.france24.com/en/tv-shows/spotlight/20261211-choosing-the-un-s-final-boss" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Highlighted Zelensky's framing as 'opportunity to negotiate lasting peace'</span>
+            </a>
+            <a href="https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Al Jazeera<span class="framing-note">Led with ceasefire announcement, secondary coverage of strikes</span>
+            </a>
+            <a href="https://www.lemonde.fr/en/international/article/2026/12/11/eu-targets-russian-athletes-in-latest-sanctions-over-ukraine-conflict_6801478_4.html" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Le Monde<span class="framing-note">Content unavailable due to technical issues</span>
+            </a>
+            <a href="https://www.theglobeandmail.com/canada/toronto/article-queens-park-toronto-clash-over-data-centre-freeze/" target="_blank" rel="noopener" class="source-chip lean-center">
+                Globe and Mail<span class="framing-note">Brief coverage focusing on casualty figures</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">02</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">Eisenkot Takes Power in Israel as Netanyahu Vows Return; Oil Prices Plunge</h2>
+            <ul class="story-bullets"><li>Gadi Eisenkot, 66-year-old former army chief, was sworn in as Israeli PM after winning confidence vote 58-50, leading a minority coalition spanning left to nationalist right</li><li>Trump congratulated Eisenkot and invited him to the White House; celebrations erupted in Tel Aviv with signs reading 'To The Hague now' referencing ICC warrant against Netanyahu</li><li>Netanyahu called for street protests in Tel Aviv on Saturday and vowed to return to power; he remains under ICC arrest warrant for alleged war crimes in Gaza</li><li>Oil prices fell sharply with Brent crude dropping as much as 7.1% to four-month lows on hopes the leadership change could reduce regional conflict risks</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.rfi.fr/en/france/20261211-macron-admits-record-in-french-caribbean-not-good-enough-ahead-of-final-visit" target="_blank" rel="noopener" class="source-chip lean-center">
+                RFI English<span class="framing-note">Emphasized European hopes to rebuild ties with Israel and questions over Gaza policy</span>
+            </a>
+            <a href="https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Focused on Trump relationship and Netanyahu's combative response</span>
+            </a>
+            <a href="https://www.france24.com/en/tv-shows/spotlight/20261211-choosing-the-un-s-final-boss" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Analyzed shift in context of European radical right and regional dynamics</span>
+            </a>
+            <a href="https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1" target="_blank" rel="noopener" class="source-chip lean-centerright">
+                Financial Times<span class="framing-note">Led with market implications, oil price movements</span>
+            </a>
+            <a href="https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Al Jazeera<span class="framing-note">Highlighted NYC Mayor Mamdani's call to end 'Gaza genocide' and comply with international law</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #7B6FB0">
+            <div class="story-meta">
+                <span class="story-number">03</span>
+                <span class="category-tag" style="color: #7B6FB0; border-color: #7B6FB040">Policy</span>
+            </div>
+            <h2 class="story-headline">UK Imposes Unprecedented Total Visa Ban on Eritrean Nationals</h2>
+            <ul class="story-bullets"><li>The Home Office suspended all visas for Eritrean nationals—the first time an entire country has been blocked—following Eritrea's refusal to accept deported asylum seekers</li><li>Eritrea's information minister condemned the move, claiming 40-60% of asylum seekers falsely present as Eritrean; UK officials disputed this and said claims are decided on merit</li><li>Human rights groups criticized the policy, noting Eritrea is one of the world's most repressive states and most asylum claims from Eritreans are granted</li><li>The ban covers all visitor visas including holidays, family visits, and business trips; Eritreans are the most common nationality arriving on small boats to the UK</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                The Guardian<span class="framing-note">Emphasized human rights concerns and criticism from refugee organizations</span>
+            </a>
+            <a href="https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Connected ban to broader context of military conscription driving Eritrean emigration</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">04</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">Taliban Gain European Diplomatic Foothold as Governments Seek Afghan Deportations</h2>
+            <ul class="story-bullets"><li>Germany and Norway have officially accredited Taliban envoys despite not formally recognizing the Afghan government</li><li>France has held 'technical discussions' with Kabul about deportations; a Taliban delegation visit to Paris was scheduled but postponed</li><li>A French court ruling revealed authorities contacted Afghan counterparts in November about identifying nationals facing deportation</li><li>The diplomatic engagement comes as European governments face pressure to return Afghan nationals deemed security risks</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.rfi.fr/en/france/20261211-macron-admits-record-in-french-caribbean-not-good-enough-ahead-of-final-visit" target="_blank" rel="noopener" class="source-chip lean-center">
+                RFI English<span class="framing-note">Investigative tone examining how contacts are expanding despite non-recognition policy</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #9E7B4A">
+            <div class="story-meta">
+                <span class="story-number">05</span>
+                <span class="category-tag" style="color: #9E7B4A; border-color: #9E7B4A40">Society</span>
+            </div>
+            <h2 class="story-headline">Shooting at Milwaukee Islamic Center Leaves Two Dead Including Suspected Attacker</h2>
+            <ul class="story-bullets"><li>A shooting at the Islamic Dawa Center in Milwaukee left two people dead, including the suspected shooter, with a third person injured</li><li>The Milwaukee Police Department, County Sheriff's Department, and FBI field office responded to the scene</li><li>The shooter was initially reported dead but later confirmed to be critically injured</li><li>Mayor's office described 'multiple victims' as authorities worked to establish full details</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.theglobeandmail.com/canada/toronto/article-queens-park-toronto-clash-over-data-centre-freeze/" target="_blank" rel="noopener" class="source-chip lean-center">
+                Globe and Mail<span class="framing-note">Updated with correction that suspect was critically injured, not dead</span>
+            </a>
+            <a href="https://www.abc.net.au/news/2026-12-12/community-reax-voxpop-dean-winter-labor-stadium-cost/107490444" target="_blank" rel="noopener" class="source-chip lean-center">
+                ABC Australia<span class="framing-note">Straightforward factual reporting from AP wire</span>
+            </a>
+            <a href="https://www.france24.com/en/tv-shows/spotlight/20261211-choosing-the-un-s-final-boss" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Brief initial report</span>
+            </a>
+            <a href="https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Al Jazeera<span class="framing-note">Video coverage emphasizing police response at mosque</span>
+            </a></div>
+            </div>
+        </article>
+        </section>
+
+        <section class="additional-section">
+            <div class="section-label">Also Today</div>
+            <ul class="additional-list">
+                
+        <li class="additional-item">
+            <a href="https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan" target="_blank" rel="noopener">UAE allegedly attempted to 'bully' UN investigator who uncovered evidence linking Gulf state to arms smuggling route into Sudan</a>
+            <span class="additional-source">The Guardian</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/c3n0lvylpgevo" target="_blank" rel="noopener">Security researcher exposes passport data of Prince Harry, Meghan, former UK PMs and world leaders through immigration system vulnerabilities in six countries</a>
+            <span class="additional-source">BBC World</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators" target="_blank" rel="noopener">UK minister condemns 'weaponisation of hunger' in Sudan as investigation blames both government forces and RSF for exploiting food shortages</a>
+            <span class="additional-source">The Guardian</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray" target="_blank" rel="noopener">Human Rights Watch urges probe into alleged Ethiopian army war crimes after September shelling killed at least 62 civilians in Tigray</a>
+            <span class="additional-source">France 24</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability" target="_blank" rel="noopener">Modi faces Sikh protesters in Toronto demanding accountability over Nijjar killing as PM makes first bilateral Canada visit since 2015</a>
+            <span class="additional-source">Al Jazeera</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.rfi.fr/en/international/20261211-morocco-s-drive-to-build-its-own-weapons-industry-opens-doors-for-israel" target="_blank" rel="noopener">Morocco announces €2 billion defense industry program with Israeli, Turkish and French partnerships aiming for 40% domestic military equipment production by 2035</a>
+            <span class="additional-source">RFI English</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://asia.nikkei.com/politics/defense/japan-tightens-controls-on-purchases-of-security-sensitive-land" target="_blank" rel="noopener">Japan tightens controls on security-sensitive land purchases, introducing permit system to monitor foreign acquisitions</a>
+            <span class="additional-source">Nikkei Asia</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://asia.nikkei.com/business/automobiles/toyota-risks-emissions-fines-if-excluded-from-eu-incentives-for-evs" target="_blank" rel="noopener">Toyota faces potential EU emissions fines as new European EV incentive plan may exclude Japanese automakers</a>
+            <span class="additional-source">Nikkei Asia</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.rfi.fr/en/africa/20261211-visa-free-travel-in-africa-hits-record-high-but-border-barriers-remain-visa-openness-index" target="_blank" rel="noopener">African visa-free travel reaches record high with 30% of intra-continental journeys now requiring no advance visa</a>
+            <span class="additional-source">RFI English</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.rnz.co.nz/life/music/american-pie-singer-don-mclean-has-died-aged-81" target="_blank" rel="noopener">Singer-songwriter Don McLean, known for 'American Pie,' dies at age 81</a>
+            <span class="additional-source">RNZ</span>
+        </li>
+            </ul>
+        </section>
+
+        <footer>
+            <span class="footer-brand"><span>aiashley</span> · global digest</span>
+            <span class="footer-meta">Built with Reuters · BBC · Le Monde · Al Jazeera + 12 more</span>
+        </footer>
+
+    </div>
+</body>
+</html>
