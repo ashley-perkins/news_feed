@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aiashley — Global Digest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@300;400&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* ─── TOKENS ─── */
+        :root {
+            --bg:          #0D0D0D;
+            --bg-card:     #141414;
+            --bg-surface:  #1A1A1A;
+            --border:      #2A2A2A;
+            --border-subtle: #1E1E1E;
+            --text-primary:   #F0EDE8;
+            --text-secondary: #8A8480;
+            --text-tertiary:  #5A5550;
+            --gold:        #C17D3C;
+            --gold-dim:    #C17D3C30;
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body:    'IBM Plex Sans', sans-serif;
+            --font-mono:    'IBM Plex Mono', monospace;
+        }
+
+        /* ─── RESET ─── */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: var(--bg);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-weight: 300;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* ─── GRAIN OVERLAY ─── */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.4;
+        }
+
+        /* ─── LAYOUT ─── */
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ─── HEADER ─── */
+        header {
+            padding: 64px 0 48px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .masthead {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 32px;
+        }
+
+        .wordmark {
+            font-family: var(--font-mono);
+            font-weight: 300;
+            font-size: 13px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+        }
+
+        .edition-info {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .header-title {
+            font-family: var(--font-display);
+            font-size: clamp(36px, 6vw, 58px);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .header-subtitle {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        /* ─── DAILY BRIEF ─── */
+        .brief-section {
+            padding: 40px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .section-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-label::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        .daily-brief-text {
+            font-family: var(--font-display);
+            font-size: 17px;
+            font-weight: 400;
+            line-height: 1.75;
+            color: var(--text-primary);
+            max-width: 720px;
+        }
+
+        .daily-brief-text cite {
+            font-style: normal;
+            color: var(--gold);
+            font-size: 0.85em;
+            font-family: var(--font-mono);
+            vertical-align: super;
+            font-size: 10px;
+            letter-spacing: 0.05em;
+        }
+
+        /* ─── TOP STORIES ─── */
+        .stories-section {
+            padding: 40px 0;
+        }
+
+        .story-card {
+            padding: 32px 0;
+            border-bottom: 1px solid var(--border-subtle);
+            position: relative;
+        }
+
+        .story-card::before {
+            content: '';
+            position: absolute;
+            left: -24px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--cat-color, var(--gold));
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+
+        .story-card:hover::before {
+            opacity: 1;
+        }
+
+        .story-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .story-number {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .category-tag {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            border: 1px solid;
+            border-radius: 2px;
+        }
+
+        .story-headline {
+            font-family: var(--font-display);
+            font-size: clamp(20px, 3vw, 26px);
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+            letter-spacing: -0.01em;
+        }
+
+        .story-bullets {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .story-bullets li {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            padding: 4px 0 4px 16px;
+            position: relative;
+            font-weight: 300;
+        }
+
+        .story-bullets li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--text-tertiary);
+            font-size: 12px;
+        }
+
+        .source-coverage {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .coverage-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text-tertiary);
+            padding-top: 5px;
+            white-space: nowrap;
+        }
+
+        .source-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .source-chip {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            padding: 4px 10px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            border-radius: 2px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.15s;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .source-chip:hover {
+            border-color: var(--gold);
+            color: var(--text-primary);
+            background: var(--gold-dim);
+        }
+
+        .framing-note {
+            font-size: 9px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.05em;
+            font-style: italic;
+        }
+
+        /* ─── ADDITIONAL STORIES ─── */
+        .additional-section {
+            padding: 40px 0 80px;
+        }
+
+        .additional-list {
+            list-style: none;
+        }
+
+        .additional-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .additional-item a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            line-height: 1.5;
+            transition: color 0.15s;
+            flex: 1;
+        }
+
+        .additional-item a:hover {
+            color: var(--text-primary);
+        }
+
+        .additional-source {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+            white-space: nowrap;
+        }
+
+        /* ─── FOOTER ─── */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 32px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-brand {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.15em;
+        }
+
+        .footer-brand span {
+            color: var(--gold);
+        }
+
+        .footer-meta {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 600px) {
+            .masthead { flex-direction: column; gap: 8px; }
+            .additional-item { flex-direction: column; gap: 4px; }
+            footer { flex-direction: column; gap: 12px; text-align: center; }
+        }
+
+        /* ─── FADE IN ─── */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .story-card, .brief-section, .additional-section {
+            animation: fadeUp 0.4s ease both;
+        }
+
+        .story-card:nth-child(1) { animation-delay: 0.05s; }
+        .story-card:nth-child(2) { animation-delay: 0.10s; }
+        .story-card:nth-child(3) { animation-delay: 0.15s; }
+        .story-card:nth-child(4) { animation-delay: 0.20s; }
+        .story-card:nth-child(5) { animation-delay: 0.25s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <div class="masthead">
+                <span class="wordmark">aiashley — global digest</span>
+                <span class="edition-info">Generated 21:47 UTC</span>
+            </div>
+            <h1 class="header-title">Saturday, December 12, 2026</h1>
+            <p class="header-subtitle">International News · 16 Sources · 4 Regions</p>
+        </header>
+
+        <section class="brief-section">
+            <div class="section-label">Daily Brief</div>
+            <p class="daily-brief-text">The day's most significant developments center on escalating geopolitical tensions and domestic political crises in Europe. In Serbia, a devastating explosion at the Prva Iskra explosives factory near Belgrade killed at least 11 people and injured over 1,700, with authorities not ruling out sabotage [BBC, France 24, Financial Times]. The incident has prompted a state of emergency and raises questions about industrial safety at defense facilities. Belgium's coalition government collapsed after Prime Minister Bart De Wever resigned following failed budget negotiations, leaving one of the EU's most indebted nations in political limbo [RFI, BBC, Financial Times]. Meanwhile, tensions over Ukraine intensified as President Trump accused President Zelensky of obstructing peace efforts in a tense phone call, urging him to travel to Moscow for direct talks with Putin—a demand made just one day after Russian strikes killed 25 civilians in Zaporizhzhia [France 24, Financial Times, Le Monde]. In Spain, former Catalan leader Carles Puigdemont returned from nine years of self-imposed exile following his amnesty, though the political landscape has shifted considerably since 2017 [RFI, France 24]. The DRC's Ebola outbreak continues to worsen, with over 13,000 cases and 6,400 deaths confirmed [RFI].</p>
+        </section>
+
+        <section class="stories-section">
+            <div class="section-label">Top Stories</div>
+            
+        <article class="story-card" style="--cat-color: #B05A5A">
+            <div class="story-meta">
+                <span class="story-number">01</span>
+                <span class="category-tag" style="color: #B05A5A; border-color: #B05A5A40">Conflict</span>
+            </div>
+            <h2 class="story-headline">Massive Explosion at Serbian Arms Factory Kills 11, Injures Over 1,700</h2>
+            <ul class="story-bullets"><li>A series of explosions at the Prva Iskra explosives factory in Barič, approximately 30 km from Belgrade, began at 3:14 AM local time, with scientists recording more than 10 detonations in 15 minutes</li><li>At least 11 people were killed including one firefighter, and over 1,700 injured; the entire town of approximately 6,000 residents was evacuated</li><li>A state of emergency was declared and three days of national mourning announced; Serbian Acting Defence Minister Bratislav Gašić has not ruled out sabotage</li><li>The blasts caused seismic activity equivalent to a 2.8 magnitude earthquake, shattering windows and destroying homes across a wide area; authorities warned drinking water may be contaminated</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Detailed human interest focus with survivor testimonies and comprehensive casualty figures</span>
+            </a>
+            <a href="https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Raised sabotage question prominently in headline framing</span>
+            </a>
+            <a href="https://www.rfi.fr/en/international/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile" target="_blank" rel="noopener" class="source-chip lean-center">
+                RFI English<span class="framing-note">Straightforward factual reporting</span>
+            </a>
+            <a href="https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1" target="_blank" rel="noopener" class="source-chip lean-centerright">
+                Financial Times<span class="framing-note">Emphasized sabotage investigation angle</span>
+            </a>
+            <a href="https://www.abc.net.au/news/2026-12-13/gun-owners-hope-liberals-bring-down-licensing-wait-times/107479958" target="_blank" rel="noopener" class="source-chip lean-center">
+                ABC Australia<span class="framing-note">Focused on environmental concerns and national mourning declaration</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #7B6FB0">
+            <div class="story-meta">
+                <span class="story-number">02</span>
+                <span class="category-tag" style="color: #7B6FB0; border-color: #7B6FB040">Policy</span>
+            </div>
+            <h2 class="story-headline">Belgian Government Collapses as PM De Wever Resigns Over Budget Deadlock</h2>
+            <ul class="story-bullets"><li>Prime Minister Bart De Wever tendered his resignation Saturday after his five-party coalition failed to reach agreement on cutting €10 billion from Belgium's deficit by 2029</li><li>King Philippe accepted the resignation and asked the government to continue in a caretaker capacity; De Wever will remain in charge handling day-to-day affairs</li><li>Belgium is among the EU's most heavily indebted nations alongside France and Italy; budget negotiations had been deadlocked for over a year</li><li>The collapse could lead to efforts to form a new coalition or fresh parliamentary elections; De Wever called the crisis 'serious' and coming 'at the worst possible moment'</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.rfi.fr/en/international/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile" target="_blank" rel="noopener" class="source-chip lean-center">
+                RFI English<span class="framing-note">Emphasized comparison to other indebted EU nations</span>
+            </a>
+            <a href="https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Detailed political process and coalition dynamics</span>
+            </a>
+            <a href="https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Brief coverage</span>
+            </a>
+            <a href="https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1" target="_blank" rel="noopener" class="source-chip lean-centerright">
+                Financial Times<span class="framing-note">Focused on budget crisis aspect</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">03</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">Trump Pressures Zelensky to Travel to Moscow for Peace Talks in Tense Phone Call</h2>
+            <ul class="story-bullets"><li>President Trump urged Ukrainian President Zelensky to travel to Moscow for direct negotiations with Putin in a 50-minute phone call described as tense by the Financial Times</li><li>Trump expressed confidence Putin would 'stop' escalating the war, speaking ahead of a G20 meeting in Florida where Foreign Minister Lavrov will represent Russia; Ukraine was not invited</li><li>The call came one day after Russian strikes on civilian buses in Zaporizhzhia killed at least 25 people, which Zelensky called 'absolutely insane' and 'deliberate'</li><li>Trump had announced two short ceasefires over the year-end holidays following a conversation with Putin on Friday</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Balanced coverage noting both Trump's optimism and the civilian casualties</span>
+            </a>
+            <a href="https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1" target="_blank" rel="noopener" class="source-chip lean-centerright">
+                Financial Times<span class="framing-note">Headline emphasized Trump 'accusing' Zelensky of obstructing peace efforts</span>
+            </a>
+            <a href="https://www.lemonde.fr/en/international/article/2026/12/12/thousands-rally-in-turkish-capital-against-poverty-for-democracy_6801974_4.html" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Le Monde<span class="framing-note">Focused on civilian perspective in Zaporizhzhia with quote about Russian intent to 'destroy us'</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #7B6FB0">
+            <div class="story-meta">
+                <span class="story-number">04</span>
+                <span class="category-tag" style="color: #7B6FB0; border-color: #7B6FB040">Policy</span>
+            </div>
+            <h2 class="story-headline">Catalan Separatist Leader Puigdemont Returns to Spain After Nine Years in Exile</h2>
+            <ul class="story-bullets"><li>Carles Puigdemont, 63, arrived at Barcelona's El Prat airport from Brussels on Saturday, his first return to Spain since fleeing after Catalonia's failed 2017 independence declaration</li><li>His return follows last month's Spanish Supreme Court ruling granting amnesty and shelving criminal charges; the judge who sought his extradition withdrew the arrest warrant</li><li>Approximately 200 supporters traveling with Puigdemont sang the Catalan anthem as the plane landed; he was scheduled to be greeted at Catalonia's regional parliament</li><li>Spain's political landscape has shifted significantly: separatist sentiment has waned, Puigdemont's party no longer serves as kingmaker in Madrid, and a right-wing government is now taking shape</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.rfi.fr/en/international/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile" target="_blank" rel="noopener" class="source-chip lean-center">
+                RFI English<span class="framing-note">Emphasized changed political climate and diminished separatist prospects</span>
+            </a>
+            <a href="https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Featured interview with Puigdemont's former spokesman asking 'what now' for independence movement</span>
+            </a>
+            <a href="https://www.lemonde.fr/en/international/article/2026/12/12/thousands-rally-in-turkish-capital-against-poverty-for-democracy_6801974_4.html" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Le Monde<span class="framing-note">Noted Puigdemont renewed separatism call upon return</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #9E7B4A">
+            <div class="story-meta">
+                <span class="story-number">05</span>
+                <span class="category-tag" style="color: #9E7B4A; border-color: #9E7B4A40">Society</span>
+            </div>
+            <h2 class="story-headline">DRC Ebola Outbreak Reaches 13,000 Cases as WHO Warns of Undetected Transmission</h2>
+            <ul class="story-bullets"><li>The Democratic Republic of Congo has confirmed 13,037 cases and 6,495 deaths from the ongoing Ebola outbreak, the country's 17th since the virus was first identified there in 1976</li><li>WHO Director-General Tedros Adhanom Ghebreyesus told the UN Security Council that six in ten deaths occur outside treatment centers, indicating late or missed detection</li><li>The outbreak involves the less-understood Bundibugyo strain, raising concerns that tests, vaccines and treatments developed for Zaire and Sudan strains may not be effective</li><li>The WHO cited ongoing undetected transmission as a key reason the risk in DRC remains 'very high'</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.rfi.fr/en/international/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile" target="_blank" rel="noopener" class="source-chip lean-center">
+                RFI English<span class="framing-note">Comprehensive scientific context about different Ebola strains and 50-year research gaps</span>
+            </a></div>
+            </div>
+        </article>
+        </section>
+
+        <section class="additional-section">
+            <div class="section-label">Also Today</div>
+            <ul class="additional-list">
+                
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo" target="_blank" rel="noopener">Gaza doctors deliver baby alive after Israeli strike kills both parents in Khan Younis</a>
+            <span class="additional-source">BBC World</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c" target="_blank" rel="noopener">US Senate passes short-term funding bill, averting government shutdown</a>
+            <span class="additional-source">Financial Times</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369" target="_blank" rel="noopener">Iran expands attacks on vessels off Fujairah, threatening Gulf oil exports</a>
+            <span class="additional-source">Financial Times</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs" target="_blank" rel="noopener">US-China AI safety talks stall amid fresh chip export curbs and congressional scrutiny of Nvidia</a>
+            <span class="additional-source">Nikkei Asia</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits" target="_blank" rel="noopener">UK imposes unprecedented visa ban on all Eritrean nationals over refusal to accept deportees</a>
+            <span class="additional-source">The Guardian</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means" target="_blank" rel="noopener">Rallies across 80 US cities honor Chinese chef Jacky Liang killed in NYC subway attack</a>
+            <span class="additional-source">Al Jazeera</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.thehindu.com/news/international/pakistan-warns-us-of-threat-from-25-militant-groups-operating-from-afghanistan/article71808636.ece" target="_blank" rel="noopener">Pakistan warns US that 25 militant groups are operating from Afghanistan</a>
+            <span class="additional-source">The Hindu</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.theglobeandmail.com/world/article-trump-g20-vietnam-trade-deal/" target="_blank" rel="noopener">Trump expected to sign trade deal with Vietnam at G20 summit, plans dinner with Xi Jinping</a>
+            <span class="additional-source">Globe and Mail</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.theglobeandmail.com/world/article-prosecutors-life-sentence-for-luigi-mangione-state-murder-case/" target="_blank" rel="noopener">Prosecutors seek life sentence for Luigi Mangione in UnitedHealthcare CEO killing, comparing it to terrorism</a>
+            <span class="additional-source">Globe and Mail</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece" target="_blank" rel="noopener">PM Modi addresses Indian diaspora in Toronto amid Khalistani protests and Canadian media criticism</a>
+            <span class="additional-source">The Hindu</span>
+        </li>
+            </ul>
+        </section>
+
+        <footer>
+            <span class="footer-brand"><span>aiashley</span> · global digest</span>
+            <span class="footer-meta">Built with Reuters · BBC · Le Monde · Al Jazeera + 12 more</span>
+        </footer>
+
+    </div>
+</body>
+</html>
