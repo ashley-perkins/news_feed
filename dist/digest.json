@@ -1,214 +1,178 @@
 {
-  "date": "Saturday, December 12, 2026",
-  "daily_brief": "The day's most significant developments center on escalating geopolitical tensions and domestic political crises in Europe. In Serbia, a devastating explosion at the Prva Iskra explosives factory near Belgrade killed at least 11 people and injured over 1,700, with authorities not ruling out sabotage [BBC, France 24, Financial Times]. The incident has prompted a state of emergency and raises questions about industrial safety at defense facilities. Belgium's coalition government collapsed after Prime Minister Bart De Wever resigned following failed budget negotiations, leaving one of the EU's most indebted nations in political limbo [RFI, BBC, Financial Times]. Meanwhile, tensions over Ukraine intensified as President Trump accused President Zelensky of obstructing peace efforts in a tense phone call, urging him to travel to Moscow for direct talks with Putin\u2014a demand made just one day after Russian strikes killed 25 civilians in Zaporizhzhia [France 24, Financial Times, Le Monde]. In Spain, former Catalan leader Carles Puigdemont returned from nine years of self-imposed exile following his amnesty, though the political landscape has shifted considerably since 2017 [RFI, France 24]. The DRC's Ebola outbreak continues to worsen, with over 13,000 cases and 6,400 deaths confirmed [RFI].",
+  "date": "Sunday, December 13, 2026",
+  "daily_brief": "The G20 summit opens Monday in Miami with world leaders converging on President Trump's Doral resort, where US-China trade negotiations and defense spending commitments from allies will dominate discussions [The Hindu, Nikkei Asia, Financial Times]. In Europe, a deadly explosion at Serbia's Prva Iskra munitions factory has killed 14 and displaced over 6,000, with authorities investigating possible sabotage while fires continue to smolder [BBC, Al Jazeera, France 24]. The blast has drawn attention to Serbia's expansive arms export industry. Meanwhile, Canada and India announced a landmark trade agreement eliminating tariffs on 95% of bilateral goods, a significant pivot for Ottawa as its relationship with Washington deteriorates under Trump administration pressure [BBC, The Hindu]. In US politics, Louisiana runoffs finalized the midterm results, confirming a historic Democratic majority of 260-175 in the House [BBC]. Belgium's government collapsed after Prime Minister Bart De Wever resigned following months of budget impasse, leaving the country facing potential snap elections [BBC]. Tensions in the Strait of Hormuz escalated as Iran reported five tankers struck naval mines, raising concerns about maritime security in the critical waterway [The Hindu].",
   "top_stories": [
     {
-      "headline": "Massive Explosion at Serbian Arms Factory Kills 11, Injures Over 1,700",
-      "category": "Conflict",
-      "bullets": [
-        "A series of explosions at the Prva Iskra explosives factory in Bari\u010d, approximately 30 km from Belgrade, began at 3:14 AM local time, with scientists recording more than 10 detonations in 15 minutes",
-        "At least 11 people were killed including one firefighter, and over 1,700 injured; the entire town of approximately 6,000 residents was evacuated",
-        "A state of emergency was declared and three days of national mourning announced; Serbian Acting Defence Minister Bratislav Ga\u0161i\u0107 has not ruled out sabotage",
-        "The blasts caused seismic activity equivalent to a 2.8 magnitude earthquake, shattering windows and destroying homes across a wide area; authorities warned drinking water may be contaminated"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Detailed human interest focus with survivor testimonies and comprehensive casualty figures",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "France 24",
-          "lean": "Center",
-          "framing_note": "Raised sabotage question prominently in headline framing",
-          "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail"
-        },
-        {
-          "name": "RFI English",
-          "lean": "Center",
-          "framing_note": "Straightforward factual reporting",
-          "url": "https://www.rfi.fr/en/international/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
-        },
-        {
-          "name": "Financial Times",
-          "lean": "Center-Right",
-          "framing_note": "Emphasized sabotage investigation angle",
-          "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1"
-        },
-        {
-          "name": "ABC Australia",
-          "lean": "Center",
-          "framing_note": "Focused on environmental concerns and national mourning declaration",
-          "url": "https://www.abc.net.au/news/2026-12-13/gun-owners-hope-liberals-bring-down-licensing-wait-times/107479958"
-        }
-      ]
-    },
-    {
-      "headline": "Belgian Government Collapses as PM De Wever Resigns Over Budget Deadlock",
-      "category": "Policy",
-      "bullets": [
-        "Prime Minister Bart De Wever tendered his resignation Saturday after his five-party coalition failed to reach agreement on cutting \u20ac10 billion from Belgium's deficit by 2029",
-        "King Philippe accepted the resignation and asked the government to continue in a caretaker capacity; De Wever will remain in charge handling day-to-day affairs",
-        "Belgium is among the EU's most heavily indebted nations alongside France and Italy; budget negotiations had been deadlocked for over a year",
-        "The collapse could lead to efforts to form a new coalition or fresh parliamentary elections; De Wever called the crisis 'serious' and coming 'at the worst possible moment'"
-      ],
-      "sources": [
-        {
-          "name": "RFI English",
-          "lean": "Center",
-          "framing_note": "Emphasized comparison to other indebted EU nations",
-          "url": "https://www.rfi.fr/en/international/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
-        },
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Detailed political process and coalition dynamics",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "France 24",
-          "lean": "Center",
-          "framing_note": "Brief coverage",
-          "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail"
-        },
-        {
-          "name": "Financial Times",
-          "lean": "Center-Right",
-          "framing_note": "Focused on budget crisis aspect",
-          "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "headline": "Trump Pressures Zelensky to Travel to Moscow for Peace Talks in Tense Phone Call",
+      "headline": "G20 Summit Opens in Miami with US-China Trade Truce, Defense Spending in Focus",
       "category": "Geopolitics",
       "bullets": [
-        "President Trump urged Ukrainian President Zelensky to travel to Moscow for direct negotiations with Putin in a 50-minute phone call described as tense by the Financial Times",
-        "Trump expressed confidence Putin would 'stop' escalating the war, speaking ahead of a G20 meeting in Florida where Foreign Minister Lavrov will represent Russia; Ukraine was not invited",
-        "The call came one day after Russian strikes on civilian buses in Zaporizhzhia killed at least 25 people, which Zelensky called 'absolutely insane' and 'deliberate'",
-        "Trump had announced two short ceasefires over the year-end holidays following a conversation with Putin on Friday"
+        "World leaders including Xi Jinping, Modi, Takaichi, and European leaders arrive in Miami for the G20 summit hosted at Trump National Doral, beginning Monday December 14",
+        "US-China trade negotiations center on extending a tariff truce set to expire January 10, amid ongoing tensions over chip exports and the Nvidia scandal",
+        "Japanese PM Takaichi seeks to discuss increased defense spending commitments with Trump; UK lobbies NATO to broaden the definition of defense spending to include state-backed military investments",
+        "UK PM Burnham and European Council President Costa confirm they will not boycott Putin's video call appearance, planning instead to 'call out' Russia's invasion of Ukraine"
       ],
       "sources": [
-        {
-          "name": "France 24",
-          "lean": "Center",
-          "framing_note": "Balanced coverage noting both Trump's optimism and the civilian casualties",
-          "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail"
-        },
         {
           "name": "Financial Times",
           "lean": "Center-Right",
-          "framing_note": "Headline emphasized Trump 'accusing' Zelensky of obstructing peace efforts",
-          "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1"
+          "framing_note": "Focuses on UK diplomatic positioning and NATO defense spending debates",
+          "url": "https://www.ft.com/content/2604e18c-4fb1-45b5-b458-b74fc6fea305?syn-25a6b1a6=1"
         },
         {
-          "name": "Le Monde",
+          "name": "Nikkei Asia",
+          "lean": "Center",
+          "framing_note": "Emphasizes Japan's defense spending pressures and Asia-Pacific monetary policy context",
+          "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/asia-s-policy-rate-decisions-g20-in-miami-sara-duterte-s-verdict"
+        },
+        {
+          "name": "The Hindu",
           "lean": "Center-Left",
-          "framing_note": "Focused on civilian perspective in Zaporizhzhia with quote about Russian intent to 'destroy us'",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/12/thousands-rally-in-turkish-capital-against-poverty-for-democracy_6801974_4.html"
+          "framing_note": "Highlights Modi's agenda on developing country priorities and India-US trade progress",
+          "url": "https://www.thehindu.com/news/international/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/article71811522.ece"
         }
       ]
     },
     {
-      "headline": "Catalan Separatist Leader Puigdemont Returns to Spain After Nine Years in Exile",
-      "category": "Policy",
+      "headline": "Serbia Factory Explosion Kills 14, Displaces Thousands as Sabotage Investigated",
+      "category": "Conflict",
       "bullets": [
-        "Carles Puigdemont, 63, arrived at Barcelona's El Prat airport from Brussels on Saturday, his first return to Spain since fleeing after Catalonia's failed 2017 independence declaration",
-        "His return follows last month's Spanish Supreme Court ruling granting amnesty and shelving criminal charges; the judge who sought his extradition withdrew the arrest warrant",
-        "Approximately 200 supporters traveling with Puigdemont sang the Catalan anthem as the plane landed; he was scheduled to be greeted at Catalonia's regional parliament",
-        "Spain's political landscape has shifted significantly: separatist sentiment has waned, Puigdemont's party no longer serves as kingmaker in Madrid, and a right-wing government is now taking shape"
+        "A series of explosions at the state-owned Prva Iskra munitions factory near Belgrade killed 14 people and injured over 1,700, with more than 6,000 residents evacuated",
+        "Serbian authorities have not determined the cause; special prosecutors for organized crime joined the investigation and sabotage has not been ruled out",
+        "The country's seismological institute recorded more than 10 detonations in 15 minutes, registering as a 2.8-magnitude tremor; fires continued through Sunday",
+        "Serbia began three days of national mourning; the incident has drawn attention to the country's large arms export industry"
       ],
       "sources": [
         {
-          "name": "RFI English",
+          "name": "BBC",
           "lean": "Center",
-          "framing_note": "Emphasized changed political climate and diminished separatist prospects",
-          "url": "https://www.rfi.fr/en/international/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
+          "framing_note": "Straightforward factual coverage with survivor testimonies and official statements",
+          "url": "#"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Provides broader context on Serbia's arms trade industry and export practices",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss"
         },
         {
           "name": "France 24",
           "lean": "Center",
-          "framing_note": "Featured interview with Puigdemont's former spokesman asking 'what now' for independence movement",
-          "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail"
-        },
-        {
-          "name": "Le Monde",
-          "lean": "Center-Left",
-          "framing_note": "Noted Puigdemont renewed separatism call upon return",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/12/thousands-rally-in-turkish-capital-against-poverty-for-democracy_6801974_4.html"
+          "framing_note": "Brief coverage focusing on investigation and community response",
+          "url": "https://www.france24.com/en/replay-david-lisnard-launches-presidential-campaign"
         }
       ]
     },
     {
-      "headline": "DRC Ebola Outbreak Reaches 13,000 Cases as WHO Warns of Undetected Transmission",
-      "category": "Society",
+      "headline": "Canada and India Conclude Historic Trade Agreement Eliminating Most Tariffs",
+      "category": "Economics",
       "bullets": [
-        "The Democratic Republic of Congo has confirmed 13,037 cases and 6,495 deaths from the ongoing Ebola outbreak, the country's 17th since the virus was first identified there in 1976",
-        "WHO Director-General Tedros Adhanom Ghebreyesus told the UN Security Council that six in ten deaths occur outside treatment centers, indicating late or missed detection",
-        "The outbreak involves the less-understood Bundibugyo strain, raising concerns that tests, vaccines and treatments developed for Zaire and Sudan strains may not be effective",
-        "The WHO cited ongoing undetected transmission as a key reason the risk in DRC remains 'very high'"
+        "Canadian PM Mark Carney and Indian PM Narendra Modi announced conclusion of negotiations on a Comprehensive Economic Partnership Agreement (CEPA)",
+        "The deal would reduce or eliminate tariffs on 95% of goods and services traded between the two countries, targeting C$70 billion in bilateral trade by 2030",
+        "Carney framed the agreement as a signal of 'openness, diversity, and democracy' as Canada seeks to diversify trade relationships amid deteriorating US relations",
+        "The agreement has yet to be formally signed but represents a significant diplomatic reset after years of strained Canada-India relations"
       ],
       "sources": [
         {
-          "name": "RFI English",
+          "name": "BBC",
           "lean": "Center",
-          "framing_note": "Comprehensive scientific context about different Ebola strains and 50-year research gaps",
-          "url": "https://www.rfi.fr/en/international/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
+          "framing_note": "Neutral coverage emphasizing the trade diversification angle away from US dependence",
+          "url": "#"
+        },
+        {
+          "name": "The Hindu",
+          "lean": "Center-Left",
+          "framing_note": "Emphasizes Modi's diplomatic success and frames it within his broader four-nation tour",
+          "url": "https://www.thehindu.com/news/international/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/article71811522.ece"
+        }
+      ]
+    },
+    {
+      "headline": "Democrats Secure Final House Seats, Confirming Historic 260-175 Midterm Majority",
+      "category": "Policy",
+      "bullets": [
+        "Republicans won Louisiana's two remaining House runoff seats, with Gabe Firment and Blake Miguez elected to Congress",
+        "Despite the Louisiana wins, Democrats hold a 260-175 House majority, the largest since 1992",
+        "Democrats also control the Senate 56-44 after flipping seats in Republican strongholds including Texas, Ohio, and Kansas",
+        "President Trump congratulated the Republican winners while facing a divided government for the remainder of his term"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "Center",
+          "framing_note": "Factual reporting on results with historical context on majority size",
+          "url": "#"
+        }
+      ]
+    },
+    {
+      "headline": "Iran Reports Five Tankers Struck Naval Mines in Strait of Hormuz",
+      "category": "Conflict",
+      "bullets": [
+        "Iran's Revolutionary Guards reported five tankers struck naval mines and caught fire in the Strait of Hormuz since early Sunday",
+        "The incidents occurred despite US military aircraft escorting some vessels; Iran claims the tankers used unauthorized routes",
+        "Revolutionary Guards also claimed the US lost another MQ-9 drone overnight and warned vessels ignoring their instructions would face action",
+        "Reuters could not independently verify the reports; the incidents raise concerns about escalating tensions in the critical oil shipping lane"
+      ],
+      "sources": [
+        {
+          "name": "The Hindu",
+          "lean": "Center-Left",
+          "framing_note": "Straightforward reporting noting claims could not be independently verified",
+          "url": "https://www.thehindu.com/news/international/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/article71811522.ece"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "Gaza doctors deliver baby alive after Israeli strike kills both parents in Khan Younis",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo"
+      "headline": "Belgium's Prime Minister Bart De Wever resigns after months of budget deadlock, leaving country facing potential snap elections",
+      "source": "BBC Europe",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
     },
     {
-      "headline": "US Senate passes short-term funding bill, averting government shutdown",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c"
-    },
-    {
-      "headline": "Iran expands attacks on vessels off Fujairah, threatening Gulf oil exports",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369"
-    },
-    {
-      "headline": "US-China AI safety talks stall amid fresh chip export curbs and congressional scrutiny of Nvidia",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs"
-    },
-    {
-      "headline": "UK imposes unprecedented visa ban on all Eritrean nationals over refusal to accept deportees",
+      "headline": "UK imposes unprecedented visa ban on all Eritrean nationals after government refuses to accept deported asylum seekers",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
     },
     {
-      "headline": "Rallies across 80 US cities honor Chinese chef Jacky Liang killed in NYC subway attack",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means"
+      "headline": "Former Catalan president Carles Puigdemont returns to Spain after nine years in exile, renews independence call before regional parliament",
+      "source": "BBC Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko"
     },
     {
-      "headline": "Pakistan warns US that 25 militant groups are operating from Afghanistan",
+      "headline": "France's Green Party members vote 67% to approve alliance with M\u00e9lenchon's far-left France Unbowed for 2027 presidential election",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon"
+    },
+    {
+      "headline": "Pope Leo XIV announces first seven cardinals including archbishops of Paris, New York, and Westminster",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/international/20261213-pope-leo-xiv-names-his-first-7-cardinals-including-the-archbishop-of-paris"
+    },
+    {
+      "headline": "Israel's new Foreign Minister Yair Lapid pledges to crack down on settler violence and address Gaza humanitarian crisis while ruling out Palestinian state",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/pakistan-warns-us-of-threat-from-25-militant-groups-operating-from-afghanistan/article71808636.ece"
+      "url": "https://www.thehindu.com/news/international/new-israel-fm-vows-to-address-palestinian-suffering-pm-eisenkot-launches-probe-on-october-7-attacks/article71810850.ece"
     },
     {
-      "headline": "Trump expected to sign trade deal with Vietnam at G20 summit, plans dinner with Xi Jinping",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/article-trump-g20-vietnam-trade-deal/"
+      "headline": "UK minister condemns deliberate use of starvation as weapon of war in Sudan after investigative report details tactics by both warring parties",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
     },
     {
-      "headline": "Prosecutors seek life sentence for Luigi Mangione in UnitedHealthcare CEO killing, comparing it to terrorism",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/article-prosecutors-life-sentence-for-luigi-mangione-state-murder-case/"
+      "headline": "UAE accused of attempting to 'bully' UN investigator who uncovered evidence linking Gulf state to arms smuggling route into Sudan",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
     },
     {
-      "headline": "PM Modi addresses Indian diaspora in Toronto amid Khalistani protests and Canadian media criticism",
+      "headline": "Zelenskyy warns Western partners against welcoming Russia back to international stage while it continues attacks on Ukraine's power grid",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece"
+      "url": "https://www.thehindu.com/news/international/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/article71811684.ece"
+    },
+    {
+      "headline": "US and European cybersecurity authorities push for rapid overhaul of encryption standards as AI becomes increasingly capable of finding security flaws",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/international/20261213-ai-security-fears-drive-a-push-to-overhaul-how-personal-data-is-protected-cryptography"
     }
   ]
 }
