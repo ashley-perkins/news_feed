@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aiashley — Global Digest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@300;400&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* ─── TOKENS ─── */
+        :root {
+            --bg:          #0D0D0D;
+            --bg-card:     #141414;
+            --bg-surface:  #1A1A1A;
+            --border:      #2A2A2A;
+            --border-subtle: #1E1E1E;
+            --text-primary:   #F0EDE8;
+            --text-secondary: #8A8480;
+            --text-tertiary:  #5A5550;
+            --gold:        #C17D3C;
+            --gold-dim:    #C17D3C30;
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body:    'IBM Plex Sans', sans-serif;
+            --font-mono:    'IBM Plex Mono', monospace;
+        }
+
+        /* ─── RESET ─── */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: var(--bg);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-weight: 300;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* ─── GRAIN OVERLAY ─── */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.4;
+        }
+
+        /* ─── LAYOUT ─── */
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ─── HEADER ─── */
+        header {
+            padding: 64px 0 48px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .masthead {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 32px;
+        }
+
+        .wordmark {
+            font-family: var(--font-mono);
+            font-weight: 300;
+            font-size: 13px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+        }
+
+        .edition-info {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .header-title {
+            font-family: var(--font-display);
+            font-size: clamp(36px, 6vw, 58px);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .header-subtitle {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        /* ─── DAILY BRIEF ─── */
+        .brief-section {
+            padding: 40px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .section-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-label::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        .daily-brief-text {
+            font-family: var(--font-display);
+            font-size: 17px;
+            font-weight: 400;
+            line-height: 1.75;
+            color: var(--text-primary);
+            max-width: 720px;
+        }
+
+        .daily-brief-text cite {
+            font-style: normal;
+            color: var(--gold);
+            font-size: 0.85em;
+            font-family: var(--font-mono);
+            vertical-align: super;
+            font-size: 10px;
+            letter-spacing: 0.05em;
+        }
+
+        /* ─── TOP STORIES ─── */
+        .stories-section {
+            padding: 40px 0;
+        }
+
+        .story-card {
+            padding: 32px 0;
+            border-bottom: 1px solid var(--border-subtle);
+            position: relative;
+        }
+
+        .story-card::before {
+            content: '';
+            position: absolute;
+            left: -24px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--cat-color, var(--gold));
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+
+        .story-card:hover::before {
+            opacity: 1;
+        }
+
+        .story-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .story-number {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .category-tag {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            border: 1px solid;
+            border-radius: 2px;
+        }
+
+        .story-headline {
+            font-family: var(--font-display);
+            font-size: clamp(20px, 3vw, 26px);
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+            letter-spacing: -0.01em;
+        }
+
+        .story-bullets {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .story-bullets li {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            padding: 4px 0 4px 16px;
+            position: relative;
+            font-weight: 300;
+        }
+
+        .story-bullets li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--text-tertiary);
+            font-size: 12px;
+        }
+
+        .source-coverage {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .coverage-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text-tertiary);
+            padding-top: 5px;
+            white-space: nowrap;
+        }
+
+        .source-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .source-chip {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            padding: 4px 10px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            border-radius: 2px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.15s;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .source-chip:hover {
+            border-color: var(--gold);
+            color: var(--text-primary);
+            background: var(--gold-dim);
+        }
+
+        .framing-note {
+            font-size: 9px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.05em;
+            font-style: italic;
+        }
+
+        /* ─── ADDITIONAL STORIES ─── */
+        .additional-section {
+            padding: 40px 0 80px;
+        }
+
+        .additional-list {
+            list-style: none;
+        }
+
+        .additional-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .additional-item a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            line-height: 1.5;
+            transition: color 0.15s;
+            flex: 1;
+        }
+
+        .additional-item a:hover {
+            color: var(--text-primary);
+        }
+
+        .additional-source {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+            white-space: nowrap;
+        }
+
+        /* ─── FOOTER ─── */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 32px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-brand {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.15em;
+        }
+
+        .footer-brand span {
+            color: var(--gold);
+        }
+
+        .footer-meta {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 600px) {
+            .masthead { flex-direction: column; gap: 8px; }
+            .additional-item { flex-direction: column; gap: 4px; }
+            footer { flex-direction: column; gap: 12px; text-align: center; }
+        }
+
+        /* ─── FADE IN ─── */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .story-card, .brief-section, .additional-section {
+            animation: fadeUp 0.4s ease both;
+        }
+
+        .story-card:nth-child(1) { animation-delay: 0.05s; }
+        .story-card:nth-child(2) { animation-delay: 0.10s; }
+        .story-card:nth-child(3) { animation-delay: 0.15s; }
+        .story-card:nth-child(4) { animation-delay: 0.20s; }
+        .story-card:nth-child(5) { animation-delay: 0.25s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <div class="masthead">
+                <span class="wordmark">aiashley — global digest</span>
+                <span class="edition-info">Generated 23:59 UTC</span>
+            </div>
+            <h1 class="header-title">Monday, December 14, 2026</h1>
+            <p class="header-subtitle">International News · 16 Sources · 4 Regions</p>
+        </header>
+
+        <section class="brief-section">
+            <div class="section-label">Daily Brief</div>
+            <p class="daily-brief-text">The G20 summit in Miami dominated global headlines Monday, with President Trump hosting world leaders at his Florida resort amid sharp divisions over Ukraine. Putin addressed the gathering via video link, denying Russia had invaded Ukraine, while UK Prime Minister Andy Burnham urged him to 'end the killing now' [BBC, RNZ]. On the economic front, the US signed significant trade agreements with both India and Vietnam, with the India deal hailed by PM Modi as opening 'a new chapter' in bilateral relations [The Hindu, Nikkei Asia]. Moscow confirmed it would observe Christmas and New Year ceasefires in Ukraine following a Trump-Putin phone call [BBC]. In the Middle East, Morocco appointed its first-ever ambassador to Israel, deepening normalization ties welcomed by new Israeli PM Gadi Eisenkot [The Guardian, France 24]. The EU signaled readiness to reset relations with Israel under its new leadership [RFI]. Meanwhile, a magnitude 5.8 earthquake in China's Gansu province killed at least 61 people, with rescue operations hampered by freezing conditions [BBC]. In France, PM Lecornu survived four no-confidence votes while forcing through his budget with far-right support [RFI].</p>
+        </section>
+
+        <section class="stories-section">
+            <div class="section-label">Top Stories</div>
+            
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">01</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">G20 Summit Opens in Miami with Sharp Divisions Over Ukraine as Putin Addresses Leaders Remotely</h2>
+            <ul class="story-bullets"><li>UK PM Andy Burnham condemned Russia's 'illegal invasion' and said Putin could 'end the killing now,' while Putin denied via video link that Russia had invaded Ukraine</li><li>Trump invited Putin but excluded Ukrainian President Zelensky, drawing criticism from European leaders; Trump called the war 'ridiculous' and predicted it would end soon</li><li>Russia confirmed it will observe 48-hour ceasefires over Catholic Christmas, New Year, and Orthodox Christmas following a Trump-Putin phone call</li><li>British PM Burnham also warned the world may be 'weeks away' from a dangerous AI incident and pledged to make AI safety a G20 priority under UK presidency in 2027</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Detailed coverage of Putin's denial and Burnham's response; emphasized Russia's defiance</span>
+            </a>
+            <a href="https://www.rnz.co.nz/news/crime-and-justice/3209937/new-zealand-woman-reportedly-killed-in-us-hostage-standoff" target="_blank" rel="noopener" class="source-chip lean-center">
+                RNZ<span class="framing-note">Focused on Trump's hosting role and European criticism of Zelensky's exclusion</span>
+            </a>
+            <a href="https://www.thehindu.com/news/international/uae-to-support-un-ocha-work-in-nepal-and-colombia/article71815569.ece" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                The Hindu<span class="framing-note">Highlighted Burnham's AI safety warnings alongside Ukraine coverage</span>
+            </a>
+            <a href="https://www.ft.com/content/5d04c8ae-5ebe-4433-8257-1c1e774503b2?syn-25a6b1a6=1" target="_blank" rel="noopener" class="source-chip lean-centerright">
+                Financial Times<span class="framing-note">Emphasized Burnham's AI safety concerns from tech industry meetings</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #4A9E8E">
+            <div class="story-meta">
+                <span class="story-number">02</span>
+                <span class="category-tag" style="color: #4A9E8E; border-color: #4A9E8E40">Economics</span>
+            </div>
+            <h2 class="story-headline">US Signs Trade Deals with India and Vietnam at G20, Easing Tariff Tensions</h2>
+            <ul class="story-bullets"><li>India and the US signed an interim bilateral trade agreement aimed at expanding market access and reaching $500 billion in bilateral trade by 2030</li><li>PM Modi called the deal 'a new chapter' that would benefit Indian farmers, MSMEs, youth, and startups while boosting 'Made in India' competitiveness</li><li>Vietnam also signed a deal with the US involving Boeing aircraft purchases and tariff reductions</li><li>Commerce Minister Piyush Goyal said labor-intensive sectors including textiles, leather, footwear, toys, and gems would benefit from improved US market access</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.thehindu.com/news/international/uae-to-support-un-ocha-work-in-nepal-and-colombia/article71815569.ece" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                The Hindu<span class="framing-note">Extensive coverage emphasizing benefits for Indian economy and workers; framed as historic achievement</span>
+            </a>
+            <a href="https://asia.nikkei.com/spotlight/asean-money/philippine-drinks-giants-stirred-to-action-as-youth-shifts-to-moderation" target="_blank" rel="noopener" class="source-chip lean-center">
+                Nikkei Asia<span class="framing-note">Covered both India and Vietnam deals together; focused on tariff mechanics and investment commitments</span>
+            </a>
+            <a href="https://www.abc.net.au/news/2026-12-15/blue-mountains-mount-wilson-road-reopening/107488168" target="_blank" rel="noopener" class="source-chip lean-center">
+                ABC Australia<span class="framing-note">Brief mention in context of Albanese-Trump meeting at G20</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">03</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">Morocco Appoints First Ambassador to Israel, Deepening Normalization</h2>
+            <ul class="story-bullets"><li>King Mohammed VI appointed Zineb Bentahila as Morocco's first-ever ambassador to Israel, upgrading from previous liaison office representation</li><li>Israeli PM Gadi Eisenkot, who has Moroccan roots and is the first Israeli leader with Middle Eastern or North African background, called it 'a moving moment'</li><li>Morocco was one of four Arab countries to normalize relations with Israel under the 2020 US-brokered Abraham Accords, alongside UAE, Bahrain, and Sudan</li><li>The appointment comes days after Israel's new government took office, with the EU also signaling readiness to improve relations with Israel under new leadership</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                The Guardian<span class="framing-note">Included context about Palestinian concerns regarding Arab normalization deals</span>
+            </a>
+            <a href="https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Emphasized Israeli welcome and Eisenkot's Moroccan heritage</span>
+            </a>
+            <a href="https://www.lemonde.fr/en/obituaries/article/2026/12/14/raoni-indigenous-leader-who-fought-to-save-the-amazon-dies_6803854_15.html" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Le Monde<span class="framing-note">Article title visible but content unavailable</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="source-chip lean-center">
+                RFI<span class="framing-note">Linked to broader EU-Israel diplomatic reset under new Israeli government</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #9E7B4A">
+            <div class="story-meta">
+                <span class="story-number">04</span>
+                <span class="category-tag" style="color: #9E7B4A; border-color: #9E7B4A40">Society</span>
+            </div>
+            <h2 class="story-headline">Deadly Earthquake Strikes China's Gansu Province, Killing at Least 61</h2>
+            <ul class="story-bullets"><li>A magnitude 5.8 earthquake hit Huining county in Gansu province at 05:13 local time Monday at a depth of 10km</li><li>At least 61 people died (59 in Gansu, 2 in Ningxia) and 121 were injured; 44 people remain trapped in rubble</li><li>More than 6,300 houses were damaged or destroyed; rescue operations are complicated by snow and icy road conditions</li><li>Hundreds of emergency responders have been dispatched as survivors shelter in temporary structures amid freezing temperatures</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Comprehensive coverage including survivor quotes and operational challenges</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #7B6FB0">
+            <div class="story-meta">
+                <span class="story-number">05</span>
+                <span class="category-tag" style="color: #7B6FB0; border-color: #7B6FB040">Policy</span>
+            </div>
+            <h2 class="story-headline">French PM Lecornu Survives Multiple No-Confidence Votes with Far-Right Support</h2>
+            <ul class="story-bullets"><li>PM Sébastien Lecornu survived four no-confidence votes Monday while forcing budget segments through parliament using Article 49.3 constitutional powers</li><li>Marine Le Pen's National Rally abstained from opposing the government in exchange for a tax exemption on pensions</li><li>Lecornu is under pressure to pass the 2027 budget before Christmas recess ahead of presidential elections next year</li><li>Le Pen stated her party preferred 'a bad budget that we can change as soon as we take office' over 'no budget at all'</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="#" target="_blank" rel="noopener" class="source-chip lean-center">
+                RFI<span class="framing-note">Detailed procedural coverage; noted Le Pen's strategic calculation ahead of presidential race</span>
+            </a>
+            <a href="https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Mentioned expert criticism that candidates are 'promising some kind of magic' on debt reduction</span>
+            </a></div>
+            </div>
+        </article>
+        </section>
+
+        <section class="additional-section">
+            <div class="section-label">Also Today</div>
+            <ul class="additional-list">
+                
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/cm930evq1nv1o" target="_blank" rel="noopener">Israel's new cabinet unanimously approves state commission of inquiry into October 7, 2023 attack failures</a>
+            <span class="additional-source">BBC World</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o" target="_blank" rel="noopener">Russia confirms Christmas and New Year ceasefires in Ukraine following Trump-Putin phone call</a>
+            <span class="additional-source">BBC World</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o" target="_blank" rel="noopener">Serbia explosion death toll rises to 14 with over 6,000 residents displaced; cause remains unclear amid political transition</a>
+            <span class="additional-source">BBC Europe</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-first-ever-japan-chip-fab" target="_blank" rel="noopener">South Korea's SK Hynix plans to build its first-ever chip fabrication facility in Japan's Miyagi prefecture</a>
+            <span class="additional-source">Nikkei Asia</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04" target="_blank" rel="noopener">US in talks to sell F-35 jets to Turkey after Erdogan pledges to give up Russian S-400 missiles, Trump says</a>
+            <span class="additional-source">Financial Times</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.thehindu.com/news/international/north-koreas-kim-visits-nuclear-base-eyes-weapons-push/article71815686.ece" target="_blank" rel="noopener">North Korea's Kim Jong Un visits nuclear weapons base, vows to accelerate nuclear program despite US-South Korea pressure</a>
+            <span class="additional-source">The Hindu</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey" target="_blank" rel="noopener">Judge dismisses second criminal case against former FBI Director James Comey over statute of limitations procedural error</a>
+            <span class="additional-source">Al Jazeera</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo" target="_blank" rel="noopener">UK military chief warns some defense capabilities will reach 'lowest point' in coming year as Russia likely to escalate hybrid warfare</a>
+            <span class="additional-source">BBC Europe</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking" target="_blank" rel="noopener">EU sanctions top Rwandan mining CEO over trafficking of minerals from rebel-occupied areas of DRC</a>
+            <span class="additional-source">France 24</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu" target="_blank" rel="noopener">Somali Airlines takes to the skies for first time in 35 years after national carrier relaunch ceremony in Mogadishu</a>
+            <span class="additional-source">The Guardian</span>
+        </li>
+            </ul>
+        </section>
+
+        <footer>
+            <span class="footer-brand"><span>aiashley</span> · global digest</span>
+            <span class="footer-meta">Built with Reuters · BBC · Le Monde · Al Jazeera + 12 more</span>
+        </footer>
+
+    </div>
+</body>
+</html>

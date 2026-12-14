@@ -1,178 +1,202 @@
 {
-  "date": "Sunday, December 13, 2026",
-  "daily_brief": "The G20 summit opens Monday in Miami with world leaders converging on President Trump's Doral resort, where US-China trade negotiations and defense spending commitments from allies will dominate discussions [The Hindu, Nikkei Asia, Financial Times]. In Europe, a deadly explosion at Serbia's Prva Iskra munitions factory has killed 14 and displaced over 6,000, with authorities investigating possible sabotage while fires continue to smolder [BBC, Al Jazeera, France 24]. The blast has drawn attention to Serbia's expansive arms export industry. Meanwhile, Canada and India announced a landmark trade agreement eliminating tariffs on 95% of bilateral goods, a significant pivot for Ottawa as its relationship with Washington deteriorates under Trump administration pressure [BBC, The Hindu]. In US politics, Louisiana runoffs finalized the midterm results, confirming a historic Democratic majority of 260-175 in the House [BBC]. Belgium's government collapsed after Prime Minister Bart De Wever resigned following months of budget impasse, leaving the country facing potential snap elections [BBC]. Tensions in the Strait of Hormuz escalated as Iran reported five tankers struck naval mines, raising concerns about maritime security in the critical waterway [The Hindu].",
+  "date": "Monday, December 14, 2026",
+  "daily_brief": "The G20 summit in Miami dominated global headlines Monday, with President Trump hosting world leaders at his Florida resort amid sharp divisions over Ukraine. Putin addressed the gathering via video link, denying Russia had invaded Ukraine, while UK Prime Minister Andy Burnham urged him to 'end the killing now' [BBC, RNZ]. On the economic front, the US signed significant trade agreements with both India and Vietnam, with the India deal hailed by PM Modi as opening 'a new chapter' in bilateral relations [The Hindu, Nikkei Asia]. Moscow confirmed it would observe Christmas and New Year ceasefires in Ukraine following a Trump-Putin phone call [BBC]. In the Middle East, Morocco appointed its first-ever ambassador to Israel, deepening normalization ties welcomed by new Israeli PM Gadi Eisenkot [The Guardian, France 24]. The EU signaled readiness to reset relations with Israel under its new leadership [RFI]. Meanwhile, a magnitude 5.8 earthquake in China's Gansu province killed at least 61 people, with rescue operations hampered by freezing conditions [BBC]. In France, PM Lecornu survived four no-confidence votes while forcing through his budget with far-right support [RFI].",
   "top_stories": [
     {
-      "headline": "G20 Summit Opens in Miami with US-China Trade Truce, Defense Spending in Focus",
+      "headline": "G20 Summit Opens in Miami with Sharp Divisions Over Ukraine as Putin Addresses Leaders Remotely",
       "category": "Geopolitics",
       "bullets": [
-        "World leaders including Xi Jinping, Modi, Takaichi, and European leaders arrive in Miami for the G20 summit hosted at Trump National Doral, beginning Monday December 14",
-        "US-China trade negotiations center on extending a tariff truce set to expire January 10, amid ongoing tensions over chip exports and the Nvidia scandal",
-        "Japanese PM Takaichi seeks to discuss increased defense spending commitments with Trump; UK lobbies NATO to broaden the definition of defense spending to include state-backed military investments",
-        "UK PM Burnham and European Council President Costa confirm they will not boycott Putin's video call appearance, planning instead to 'call out' Russia's invasion of Ukraine"
+        "UK PM Andy Burnham condemned Russia's 'illegal invasion' and said Putin could 'end the killing now,' while Putin denied via video link that Russia had invaded Ukraine",
+        "Trump invited Putin but excluded Ukrainian President Zelensky, drawing criticism from European leaders; Trump called the war 'ridiculous' and predicted it would end soon",
+        "Russia confirmed it will observe 48-hour ceasefires over Catholic Christmas, New Year, and Orthodox Christmas following a Trump-Putin phone call",
+        "British PM Burnham also warned the world may be 'weeks away' from a dangerous AI incident and pledged to make AI safety a G20 priority under UK presidency in 2027"
       ],
       "sources": [
         {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Detailed coverage of Putin's denial and Burnham's response; emphasized Russia's defiance",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "RNZ",
+          "lean": "Center",
+          "framing_note": "Focused on Trump's hosting role and European criticism of Zelensky's exclusion",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/3209937/new-zealand-woman-reportedly-killed-in-us-hostage-standoff"
+        },
+        {
+          "name": "The Hindu",
+          "lean": "Center-Left",
+          "framing_note": "Highlighted Burnham's AI safety warnings alongside Ukraine coverage",
+          "url": "https://www.thehindu.com/news/international/uae-to-support-un-ocha-work-in-nepal-and-colombia/article71815569.ece"
+        },
+        {
           "name": "Financial Times",
           "lean": "Center-Right",
-          "framing_note": "Focuses on UK diplomatic positioning and NATO defense spending debates",
-          "url": "https://www.ft.com/content/2604e18c-4fb1-45b5-b458-b74fc6fea305?syn-25a6b1a6=1"
+          "framing_note": "Emphasized Burnham's AI safety concerns from tech industry meetings",
+          "url": "https://www.ft.com/content/5d04c8ae-5ebe-4433-8257-1c1e774503b2?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "headline": "US Signs Trade Deals with India and Vietnam at G20, Easing Tariff Tensions",
+      "category": "Economics",
+      "bullets": [
+        "India and the US signed an interim bilateral trade agreement aimed at expanding market access and reaching $500 billion in bilateral trade by 2030",
+        "PM Modi called the deal 'a new chapter' that would benefit Indian farmers, MSMEs, youth, and startups while boosting 'Made in India' competitiveness",
+        "Vietnam also signed a deal with the US involving Boeing aircraft purchases and tariff reductions",
+        "Commerce Minister Piyush Goyal said labor-intensive sectors including textiles, leather, footwear, toys, and gems would benefit from improved US market access"
+      ],
+      "sources": [
+        {
+          "name": "The Hindu",
+          "lean": "Center-Left",
+          "framing_note": "Extensive coverage emphasizing benefits for Indian economy and workers; framed as historic achievement",
+          "url": "https://www.thehindu.com/news/international/uae-to-support-un-ocha-work-in-nepal-and-colombia/article71815569.ece"
         },
         {
           "name": "Nikkei Asia",
           "lean": "Center",
-          "framing_note": "Emphasizes Japan's defense spending pressures and Asia-Pacific monetary policy context",
-          "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/asia-s-policy-rate-decisions-g20-in-miami-sara-duterte-s-verdict"
+          "framing_note": "Covered both India and Vietnam deals together; focused on tariff mechanics and investment commitments",
+          "url": "https://asia.nikkei.com/spotlight/asean-money/philippine-drinks-giants-stirred-to-action-as-youth-shifts-to-moderation"
         },
         {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Highlights Modi's agenda on developing country priorities and India-US trade progress",
-          "url": "https://www.thehindu.com/news/international/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/article71811522.ece"
+          "name": "ABC Australia",
+          "lean": "Center",
+          "framing_note": "Brief mention in context of Albanese-Trump meeting at G20",
+          "url": "https://www.abc.net.au/news/2026-12-15/blue-mountains-mount-wilson-road-reopening/107488168"
         }
       ]
     },
     {
-      "headline": "Serbia Factory Explosion Kills 14, Displaces Thousands as Sabotage Investigated",
-      "category": "Conflict",
+      "headline": "Morocco Appoints First Ambassador to Israel, Deepening Normalization",
+      "category": "Geopolitics",
       "bullets": [
-        "A series of explosions at the state-owned Prva Iskra munitions factory near Belgrade killed 14 people and injured over 1,700, with more than 6,000 residents evacuated",
-        "Serbian authorities have not determined the cause; special prosecutors for organized crime joined the investigation and sabotage has not been ruled out",
-        "The country's seismological institute recorded more than 10 detonations in 15 minutes, registering as a 2.8-magnitude tremor; fires continued through Sunday",
-        "Serbia began three days of national mourning; the incident has drawn attention to the country's large arms export industry"
+        "King Mohammed VI appointed Zineb Bentahila as Morocco's first-ever ambassador to Israel, upgrading from previous liaison office representation",
+        "Israeli PM Gadi Eisenkot, who has Moroccan roots and is the first Israeli leader with Middle Eastern or North African background, called it 'a moving moment'",
+        "Morocco was one of four Arab countries to normalize relations with Israel under the 2020 US-brokered Abraham Accords, alongside UAE, Bahrain, and Sudan",
+        "The appointment comes days after Israel's new government took office, with the EU also signaling readiness to improve relations with Israel under new leadership"
       ],
       "sources": [
         {
-          "name": "BBC",
-          "lean": "Center",
-          "framing_note": "Straightforward factual coverage with survivor testimonies and official statements",
-          "url": "#"
-        },
-        {
-          "name": "Al Jazeera",
+          "name": "The Guardian",
           "lean": "Center-Left",
-          "framing_note": "Provides broader context on Serbia's arms trade industry and export practices",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss"
+          "framing_note": "Included context about Palestinian concerns regarding Arab normalization deals",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
         },
         {
           "name": "France 24",
           "lean": "Center",
-          "framing_note": "Brief coverage focusing on investigation and community response",
-          "url": "https://www.france24.com/en/replay-david-lisnard-launches-presidential-campaign"
+          "framing_note": "Emphasized Israeli welcome and Eisenkot's Moroccan heritage",
+          "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel"
+        },
+        {
+          "name": "Le Monde",
+          "lean": "Center-Left",
+          "framing_note": "Article title visible but content unavailable",
+          "url": "https://www.lemonde.fr/en/obituaries/article/2026/12/14/raoni-indigenous-leader-who-fought-to-save-the-amazon-dies_6803854_15.html"
+        },
+        {
+          "name": "RFI",
+          "lean": "Center",
+          "framing_note": "Linked to broader EU-Israel diplomatic reset under new Israeli government",
+          "url": "#"
         }
       ]
     },
     {
-      "headline": "Canada and India Conclude Historic Trade Agreement Eliminating Most Tariffs",
-      "category": "Economics",
+      "headline": "Deadly Earthquake Strikes China's Gansu Province, Killing at Least 61",
+      "category": "Society",
       "bullets": [
-        "Canadian PM Mark Carney and Indian PM Narendra Modi announced conclusion of negotiations on a Comprehensive Economic Partnership Agreement (CEPA)",
-        "The deal would reduce or eliminate tariffs on 95% of goods and services traded between the two countries, targeting C$70 billion in bilateral trade by 2030",
-        "Carney framed the agreement as a signal of 'openness, diversity, and democracy' as Canada seeks to diversify trade relationships amid deteriorating US relations",
-        "The agreement has yet to be formally signed but represents a significant diplomatic reset after years of strained Canada-India relations"
+        "A magnitude 5.8 earthquake hit Huining county in Gansu province at 05:13 local time Monday at a depth of 10km",
+        "At least 61 people died (59 in Gansu, 2 in Ningxia) and 121 were injured; 44 people remain trapped in rubble",
+        "More than 6,300 houses were damaged or destroyed; rescue operations are complicated by snow and icy road conditions",
+        "Hundreds of emergency responders have been dispatched as survivors shelter in temporary structures amid freezing temperatures"
       ],
       "sources": [
         {
-          "name": "BBC",
+          "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Neutral coverage emphasizing the trade diversification angle away from US dependence",
+          "framing_note": "Comprehensive coverage including survivor quotes and operational challenges",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "French PM Lecornu Survives Multiple No-Confidence Votes with Far-Right Support",
+      "category": "Policy",
+      "bullets": [
+        "PM S\u00e9bastien Lecornu survived four no-confidence votes Monday while forcing budget segments through parliament using Article 49.3 constitutional powers",
+        "Marine Le Pen's National Rally abstained from opposing the government in exchange for a tax exemption on pensions",
+        "Lecornu is under pressure to pass the 2027 budget before Christmas recess ahead of presidential elections next year",
+        "Le Pen stated her party preferred 'a bad budget that we can change as soon as we take office' over 'no budget at all'"
+      ],
+      "sources": [
+        {
+          "name": "RFI",
+          "lean": "Center",
+          "framing_note": "Detailed procedural coverage; noted Le Pen's strategic calculation ahead of presidential race",
           "url": "#"
         },
         {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Emphasizes Modi's diplomatic success and frames it within his broader four-nation tour",
-          "url": "https://www.thehindu.com/news/international/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/article71811522.ece"
-        }
-      ]
-    },
-    {
-      "headline": "Democrats Secure Final House Seats, Confirming Historic 260-175 Midterm Majority",
-      "category": "Policy",
-      "bullets": [
-        "Republicans won Louisiana's two remaining House runoff seats, with Gabe Firment and Blake Miguez elected to Congress",
-        "Despite the Louisiana wins, Democrats hold a 260-175 House majority, the largest since 1992",
-        "Democrats also control the Senate 56-44 after flipping seats in Republican strongholds including Texas, Ohio, and Kansas",
-        "President Trump congratulated the Republican winners while facing a divided government for the remainder of his term"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
+          "name": "France 24",
           "lean": "Center",
-          "framing_note": "Factual reporting on results with historical context on majority size",
-          "url": "#"
-        }
-      ]
-    },
-    {
-      "headline": "Iran Reports Five Tankers Struck Naval Mines in Strait of Hormuz",
-      "category": "Conflict",
-      "bullets": [
-        "Iran's Revolutionary Guards reported five tankers struck naval mines and caught fire in the Strait of Hormuz since early Sunday",
-        "The incidents occurred despite US military aircraft escorting some vessels; Iran claims the tankers used unauthorized routes",
-        "Revolutionary Guards also claimed the US lost another MQ-9 drone overnight and warned vessels ignoring their instructions would face action",
-        "Reuters could not independently verify the reports; the incidents raise concerns about escalating tensions in the critical oil shipping lane"
-      ],
-      "sources": [
-        {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Straightforward reporting noting claims could not be independently verified",
-          "url": "https://www.thehindu.com/news/international/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/article71811522.ece"
+          "framing_note": "Mentioned expert criticism that candidates are 'promising some kind of magic' on debt reduction",
+          "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "Belgium's Prime Minister Bart De Wever resigns after months of budget deadlock, leaving country facing potential snap elections",
+      "headline": "Israel's new cabinet unanimously approves state commission of inquiry into October 7, 2023 attack failures",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
+    },
+    {
+      "headline": "Russia confirms Christmas and New Year ceasefires in Ukraine following Trump-Putin phone call",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o"
+    },
+    {
+      "headline": "Serbia explosion death toll rises to 14 with over 6,000 residents displaced; cause remains unclear amid political transition",
       "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
     },
     {
-      "headline": "UK imposes unprecedented visa ban on all Eritrean nationals after government refuses to accept deported asylum seekers",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+      "headline": "South Korea's SK Hynix plans to build its first-ever chip fabrication facility in Japan's Miyagi prefecture",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-first-ever-japan-chip-fab"
     },
     {
-      "headline": "Former Catalan president Carles Puigdemont returns to Spain after nine years in exile, renews independence call before regional parliament",
+      "headline": "US in talks to sell F-35 jets to Turkey after Erdogan pledges to give up Russian S-400 missiles, Trump says",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04"
+    },
+    {
+      "headline": "North Korea's Kim Jong Un visits nuclear weapons base, vows to accelerate nuclear program despite US-South Korea pressure",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/north-koreas-kim-visits-nuclear-base-eyes-weapons-push/article71815686.ece"
+    },
+    {
+      "headline": "Judge dismisses second criminal case against former FBI Director James Comey over statute of limitations procedural error",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey"
+    },
+    {
+      "headline": "UK military chief warns some defense capabilities will reach 'lowest point' in coming year as Russia likely to escalate hybrid warfare",
       "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko"
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo"
     },
     {
-      "headline": "France's Green Party members vote 67% to approve alliance with M\u00e9lenchon's far-left France Unbowed for 2027 presidential election",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon"
+      "headline": "EU sanctions top Rwandan mining CEO over trafficking of minerals from rebel-occupied areas of DRC",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking"
     },
     {
-      "headline": "Pope Leo XIV announces first seven cardinals including archbishops of Paris, New York, and Westminster",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/international/20261213-pope-leo-xiv-names-his-first-7-cardinals-including-the-archbishop-of-paris"
-    },
-    {
-      "headline": "Israel's new Foreign Minister Yair Lapid pledges to crack down on settler violence and address Gaza humanitarian crisis while ruling out Palestinian state",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/new-israel-fm-vows-to-address-palestinian-suffering-pm-eisenkot-launches-probe-on-october-7-attacks/article71810850.ece"
-    },
-    {
-      "headline": "UK minister condemns deliberate use of starvation as weapon of war in Sudan after investigative report details tactics by both warring parties",
+      "headline": "Somali Airlines takes to the skies for first time in 35 years after national carrier relaunch ceremony in Mogadishu",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
-    },
-    {
-      "headline": "UAE accused of attempting to 'bully' UN investigator who uncovered evidence linking Gulf state to arms smuggling route into Sudan",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
-    },
-    {
-      "headline": "Zelenskyy warns Western partners against welcoming Russia back to international stage while it continues attacks on Ukraine's power grid",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/article71811684.ece"
-    },
-    {
-      "headline": "US and European cybersecurity authorities push for rapid overhaul of encryption standards as AI becomes increasingly capable of finding security flaws",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/international/20261213-ai-security-fears-drive-a-push-to-overhaul-how-personal-data-is-protected-cryptography"
+      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu"
     }
   ]
 }
