@@ -1,178 +1,178 @@
 {
-  "date": "Friday, December 18, 2026",
-  "daily_brief": "The day's most consequential development was the US Congress overwhelming override of President Trump's veto on the Epstein files bill, with 415-5 in the House and 98-1 in the Senate, marking a rare bipartisan rebuke of the president [BBC, Le Monde, Globe and Mail]. In the ongoing Russia-Ukraine conflict, Kyiv struck the strategically vital Kerch Bridge connecting Russia to occupied Crimea for a second time in a month, temporarily halting train services ahead of a planned temporary ceasefire [BBC, Al Jazeera]. Japan announced a major defense overhaul under Prime Minister Sanae Takaichi, citing China as its 'greatest strategic challenge' and pledging to study nuclear-powered submarines [The Hindu, Nikkei Asia]. Luigi Mangione faces sentencing Friday in federal court for the killing of UnitedHealthcare CEO Brian Thompson, with prosecutors seeking life imprisonment [BBC, France 24]. Meanwhile, a surge in global cyber-attacks attributed to a new AI hacking tool called Artex has overwhelmed security experts, affecting government agencies, major brands, and even cybersecurity firms [BBC]. In migration news, Rwanda confirmed it expects to receive the first EU-rejected asylum seekers by mid-2027 under a deportation deal with five European nations [RFI].",
+  "date": "Saturday, December 19, 2026",
+  "daily_brief": "The United Nations faces an unprecedented leadership crisis after the Security Council failed for the first time since 1961 to elect a new secretary-general, agreeing instead to appoint Catherine Pollard as caretaker when Ant\u00f3nio Guterres's term ends December 31 [The Hindu]. In the ongoing Russia-Ukraine conflict, Kyiv launched another drone strike on the strategically vital Crimean Bridge, though Russia claimed no critical damage [BBC]. President Trump's summit with South Korean President Lee Jae Myung produced dramatic tensions, with Trump threatening to withdraw US troops from the peninsula unless Seoul addresses trade deficits and military cost-sharing [Al Jazeera, Nikkei Asia]. In European politics, Germany's Bundesrat voted to establish a commission examining a potential ban on the far-right AfD party after it took control of Saxony-Anhalt, while Spain's Vox party faces an EU fraud investigation days before potential coalition talks [BBC]. France deployed 70,000 security personnel and banned city-center demonstrations ahead of Saturday protests, with officials citing 'insurrectionary' rhetoric on social media [RFI]. The Trump administration approved $6 billion in arms sales to Israel while ordering potential deportations of over 4,400 Somali refugees [The Hindu, BBC].",
   "top_stories": [
     {
-      "headline": "US Congress Overrides Trump Veto, Forces Release of Epstein Files",
-      "category": "Policy",
-      "bullets": [
-        "The House voted 415-5 and Senate 98-1 to override President Trump's veto of a bill mandating release of additional Jeffrey Epstein files",
-        "Trump argued the bill risked victim privacy and exposed officials to legal challenges; Attorney General Todd Blanche signaled potential legal challenges to block implementation",
-        "Only six Republicans total opposed the override: five in the House and Senator Tommy Tuberville in the Senate",
-        "Within hours of the bill becoming law, Epstein abuse survivors filed lawsuits pressing the DOJ for more disclosures while protecting victim identities"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Emphasized the bipartisan rebuke and Trump's response",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Le Monde",
-          "lean": "Center-Left",
-          "framing_note": "Focused on transparency implications",
-          "url": "https://www.lemonde.fr/en/m-le-mag/article/2026/12/18/in-italy-s-po-delta-the-invasion-of-the-clam-killing-crab-without-vongole-there-is-no-economy-the-whole-region-dies_6806824_117.html"
-        },
-        {
-          "name": "Globe and Mail",
-          "lean": "Center",
-          "framing_note": "Highlighted political ramifications for Trump heading into 2027",
-          "url": "https://www.theglobeandmail.com/world/article-trump-epstein-veto-congress-override-vote/"
-        }
-      ]
-    },
-    {
-      "headline": "Ukraine Strikes Kerch Bridge Again, Disrupting Russian Supply Lines to Crimea",
-      "category": "Conflict",
-      "bullets": [
-        "Ukraine attacked the Kerch Bridge overnight, temporarily suspending train services according to Crimea's Russian-installed head Sergei Aksyonov",
-        "The strike follows November attacks that destroyed the road section of the 12-mile structure built after Russia's 2014 annexation",
-        "Russia's defense ministry claimed to have intercepted 341 Ukrainian drones overnight",
-        "The attack comes one week before a planned temporary ceasefire between Russia and Ukraine"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Provided operational details and context on previous attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "lean": "Center-Left",
-          "framing_note": "Emphasized the bridge's symbolic importance and military significance",
-          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "headline": "Japan Announces Major Defense Overhaul, Eyes Nuclear-Powered Submarines",
+      "headline": "UN Security Council Deadlocked, Names Caretaker Leader After Failing to Elect Secretary-General",
       "category": "Geopolitics",
       "bullets": [
-        "Prime Minister Sanae Takaichi's cabinet approved revised national security documents representing Japan's most significant defense overhaul in decades",
-        "The strategy designates China as 'the greatest strategic challenge Japan has ever faced' and notes China possesses more naval and air assets than Japanese and US forces in the region",
-        "Japan will decide by March 2028 whether to acquire nuclear-powered submarines",
-        "The documents outline plans to boost Japan's ability to fight in prolonged conflicts amid intensifying geopolitical competition"
+        "The Security Council failed across 11 votes since July to agree on a successor to Ant\u00f3nio Guterres, with none of seven candidates securing support from all five permanent members",
+        "Council agreed Friday to appoint Catherine Pollard, current undersecretary-general, as caretaker when Guterres's 10-year term ends December 31",
+        "This marks the first time since 1961 the UN has failed to choose a new secretary-general; the General Assembly will make the final decision after council consultation",
+        "Four of seven candidates were from Latin America, whose regional turn it was by tradition, including frontrunner Rebeca Grynspan"
       ],
       "sources": [
         {
           "name": "The Hindu",
           "lean": "Center-Left",
-          "framing_note": "Detailed the China-focused threat assessment",
-          "url": "https://www.thehindu.com/news/international/14-migrants-drown-in-shipwreck-off-italys-lampedusa-32-rescued/article71830578.ece"
+          "framing_note": "Factual reporting focused on procedural details and diplomatic mechanics",
+          "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "Center-Left",
+          "framing_note": "Article focused on UK push to release UN report on UAE-Sudan as leverage in selection process",
+          "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report"
+        }
+      ]
+    },
+    {
+      "headline": "Trump Threatens to Withdraw US Troops from South Korea Over Trade Deficit",
+      "category": "Geopolitics",
+      "bullets": [
+        "President Trump told South Korean President Lee Jae Myung at Mar-a-Lago he could pull US troops unless Seoul reaches a deal on trade and military costs",
+        "Trump cited a $90 billion US trade deficit with South Korea, saying 'we can't do business with a country that's going to have deficits and we take care of their military'",
+        "Approximately 28,500 US troops are currently stationed in South Korea under arrangements dating to the Korean War",
+        "Trump also indicated he expects to meet North Korean leader Kim Jong Un 'sometime next year'"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Emphasized the threat's impact on regional security alliance",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
         },
         {
           "name": "Nikkei Asia",
           "lean": "Center",
-          "framing_note": "Emphasized the domestic policy context and comprehensive nature of reforms",
-          "url": "https://asia.nikkei.com/opinion/eurasia-moves-to-center-of-us-strategic-competition-with-china"
+          "framing_note": "Focused on diplomatic context and Kim meeting prospect",
+          "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations"
+        },
+        {
+          "name": "The Hindu",
+          "lean": "Center-Left",
+          "framing_note": "Included South Korean official response noting agreement to maintain close coordination",
+          "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece"
         }
       ]
     },
     {
-      "headline": "Luigi Mangione Faces Life Sentence in UnitedHealthcare CEO Killing",
-      "category": "Society",
+      "headline": "Ukraine Strikes Crimean Bridge Again as Strategic Attacks Continue",
+      "category": "Conflict",
       "bullets": [
-        "Luigi Mangione to be sentenced Friday in federal court for the December 2024 killing of UnitedHealthcare CEO Brian Thompson",
-        "Prosecutors seek life imprisonment; defense attorneys proposed 25 years, citing Mangione's chronic physical pain",
-        "Mangione pleaded guilty in August to interstate stalking and cyberstalking charges resulting in death",
-        "Separate state murder charges are scheduled for trial next year, though defense is seeking dismissal"
+        "Ukraine attacked the 19km bridge connecting Russia to occupied Crimea with drones overnight, temporarily halting train services",
+        "Russia's Deputy Prime Minister said 'no critical damage was caused' and the bridge would continue to function; train services have resumed",
+        "The attack comes one month after Ukraine destroyed a road section and one of two arches of the structure",
+        "Ukrainian authorities have not directly commented on the attack; demolishing the bridge remains a strategic objective for Kyiv"
       ],
       "sources": [
         {
+          "name": "BBC Europe",
+          "lean": "Center",
+          "framing_note": "Noted Ukraine's silence may indicate operation was less successful than hoped",
+          "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Provided comprehensive legal context and sentencing guidelines",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Duplicate coverage with identical framing",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Germany Moves Toward Potential Ban on Far-Right AfD After Party Takes State Government",
+      "category": "Policy",
+      "bullets": [
+        "Germany's Bundesrat voted to establish a commission examining whether a ban on the Alternative for Germany (AfD) party would be legally possible",
+        "Twelve of 16 German states backed the measure after AfD took control of Saxony-Anhalt's government under Premier Ulrich Siegmund",
+        "The AfD branch in Saxony-Anhalt is classified by domestic intelligence as right-wing extremist",
+        "Siegmund called the vote an 'attack on our democracy'; the commission will report by November 1, 2027, with any ban requiring constitutional court approval"
+      ],
+      "sources": [
+        {
+          "name": "BBC Europe",
+          "lean": "Center",
+          "framing_note": "Balanced presentation including both supporter and AfD perspectives; noted high legal bar for party bans",
+          "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "France Deploys 70,000 Officers, Bans City-Center Protests Ahead of Saturday Demonstrations",
+      "category": "Society",
+      "bullets": [
+        "French government is deploying 70,000 police and gendarmes and banning demonstrations in city centers ahead of nationwide protests",
+        "Interior Minister Laurent Nu\u00f1ez cited 'insurrectionary tone' calls on social media, particularly TikTok, including threats against police and public buildings",
+        "Yellow Vests movement, youth organizations and some trade unions called protests over cost of living and school conditions",
+        "Parliament passed the 2027 budget Friday using constitutional provision to bypass a vote; no-confidence motions from far-left parties fell 100 votes short"
+      ],
+      "sources": [
+        {
+          "name": "RFI English",
+          "lean": "Center",
+          "framing_note": "Detailed security preparations and government rhetoric about far-left threats",
+          "url": "https://www.rfi.fr/en/sports/20261218-french-football-chiefs-dock-marseille-one-point-over-missed-financial-targets"
         },
         {
           "name": "France 24",
           "lean": "Center",
-          "framing_note": "Brief video coverage of the sentencing",
-          "url": "https://www.france24.com/en/tv-shows/press-review/20261218-can-british-prime-minister-andy-burnham-bring-growth-if-he-can-t-spell-it"
-        }
-      ]
-    },
-    {
-      "headline": "Unprecedented Global Cyber-Attack Surge Attributed to New AI Hacking Tool",
-      "category": "Technology",
-      "bullets": [
-        "Security experts report an unprecedented surge in cyber-attacks since November 2026, affecting government services, major brands, financial and medical organizations",
-        "The attacks are linked to Artex, a new AI tool first shared online in July 2026 that enables low-skilled users to conduct automated cyber-attacks with minimal oversight",
-        "Victims include the UK Department for Work and Pensions and multiple cybersecurity companies",
-        "Veteran security journalist Patrick Gray stated he has 'never seen anything like this' in 25 years of reporting"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Sole detailed source; provided technical explanation of Artex and expert commentary",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Limited detail available; focused on student grievances",
+          "url": "https://www.france24.com/en/tv-shows/sports/20261219-france-pull-off-stunning-upset-by-eliminating-norway-in-the-euro-semi-finals"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "Rwanda expects first EU-rejected asylum seekers by mid-2027 under deportation deal with Germany, Denmark, Austria, Greece and Netherlands",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/africa/20261218-rwanda-says-first-migrants-rejected-by-group-of-eu-countries-to-arrive-mid-2027"
+      "headline": "Luigi Mangione sentenced to more than 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson in 2024",
+      "source": "BBC World, Le Monde",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
     },
     {
-      "headline": "Australia's royal commission on antisemitism releases 74 recommendations following Bondi Beach attack that killed 15 people",
+      "headline": "At least 15 migrants including eight women and seven children died when their dinghy hit rocks off Lampedusa, Italy",
+      "source": "BBC Europe",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo"
+    },
+    {
+      "headline": "US State Department orders potential deportation of over 4,400 Somali refugees citing 'persistent terrorist threat'",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno"
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
     },
     {
-      "headline": "Egypt signs agreement with Trump's Board of Peace to train new civilian police force for Gaza",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
-    },
-    {
-      "headline": "France abolishes legal 'marital duty' requiring spouses to have sex, ending grounds for fault-based divorce",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/france/20261218-france-abolishes-legal-obligation-for-married-couples-to-have-sex-marital-duty"
-    },
-    {
-      "headline": "WHO chief visits Congo to push for rebel truce as Ebola outbreak kills over 6,500 of 13,000 infected",
+      "headline": "White House approves $6 billion in arms sales to Israel, bypassing congressional approval",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/who-chief-arrives-in-congo-to-push-for-truce-among-rebels-disrupting-ebola-response/article71830497.ece"
+      "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece"
     },
     {
-      "headline": "UK Prime Minister Andy Burnham proposes replacing House of Lords with elected Senate of nations and regions",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec"
-    },
-    {
-      "headline": "Bundesbank forecasts Germany emerging from multi-year slump with 1% growth projected for four consecutive years",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/372abac8-5cb2-4814-a9b8-ae8981321689"
-    },
-    {
-      "headline": "Netflix confirms $3.5-4 billion deal for US broadcasting rights to 2030 and 2034 FIFA World Cups",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/international/20261217-netflix-confirms-deal-for-world-cup-us-broadcasting-rights"
-    },
-    {
-      "headline": "Spanish police enter Vox party headquarters in Madrid as EU prosecutors investigate possible budget fraud",
+      "headline": "Spanish police entered Vox party headquarters in Madrid as EU prosecutors investigate possible budget fraud",
       "source": "BBC Europe",
       "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo"
     },
     {
-      "headline": "At least 14 migrants, including six children, drown after dinghy hits rocks off Italy's Lampedusa island",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/14-migrants-drown-in-shipwreck-off-italys-lampedusa-32-rescued/article71830578.ece"
+      "headline": "US soldier convicted of wire fraud for placing $30,000 in Polymarket bets on Maduro capture operation he helped execute",
+      "source": "France 24, Le Monde",
+      "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster"
+    },
+    {
+      "headline": "Chinese premiere of Dune: Part Three cancelled following costume designer's comments linking outfit to Dalai Lama",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no"
+    },
+    {
+      "headline": "Iran stand-off threatens to derail US defense authorization bill for first time in 65 years over Democratic push to limit Trump military action",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b"
+    },
+    {
+      "headline": "At least 11 dead and 12 missing after intense flooding hit western Ecuador towns of San Vicente and Manta",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
+    },
+    {
+      "headline": "Egypt to train new civilian police force for Gaza under agreement with Trump's Board of Peace and US-backed Palestinian administration",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
     }
   ]
 }
