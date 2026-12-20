@@ -1,178 +1,172 @@
 {
-  "date": "Saturday, December 19, 2026",
-  "daily_brief": "The United Nations faces an unprecedented leadership crisis after the Security Council failed for the first time since 1961 to elect a new secretary-general, agreeing instead to appoint Catherine Pollard as caretaker when Ant\u00f3nio Guterres's term ends December 31 [The Hindu]. In the ongoing Russia-Ukraine conflict, Kyiv launched another drone strike on the strategically vital Crimean Bridge, though Russia claimed no critical damage [BBC]. President Trump's summit with South Korean President Lee Jae Myung produced dramatic tensions, with Trump threatening to withdraw US troops from the peninsula unless Seoul addresses trade deficits and military cost-sharing [Al Jazeera, Nikkei Asia]. In European politics, Germany's Bundesrat voted to establish a commission examining a potential ban on the far-right AfD party after it took control of Saxony-Anhalt, while Spain's Vox party faces an EU fraud investigation days before potential coalition talks [BBC]. France deployed 70,000 security personnel and banned city-center demonstrations ahead of Saturday protests, with officials citing 'insurrectionary' rhetoric on social media [RFI]. The Trump administration approved $6 billion in arms sales to Israel while ordering potential deportations of over 4,400 Somali refugees [The Hindu, BBC].",
+  "date": "Sunday, December 20, 2026",
+  "daily_brief": "Violent anti-government protests rocked Tel Aviv overnight as supporters of former Prime Minister Benjamin Netanyahu clashed with police, leaving dozens injured and prompting PM Gadi Eisenkot to declare his government would 'not surrender to violence' [BBC, RFI, Financial Times]. The unrest comes amid broader regional tensions, with Romania accusing Russia of launching drone attacks on three cargo ships in NATO waters near the Ukrainian border, marking an escalation in Black Sea hostilities [BBC]. In Europe, France deployed 70,000 police to contain cost-of-living protests that defied bans on Christmas shopping weekend, arresting over 660 people though avoiding major violence [RFI, ABC Australia]. Germany's upper house moved to establish a commission examining a potential ban on the far-right AfD party after it took control of Saxony-Anhalt's government [BBC]. Meanwhile, Serbia is seeking international assistance to investigate last week's factory explosion that killed 16, amid US intelligence reports suggesting Russian military intelligence may have been responsible\u2014a claim Moscow has denied [BBC].",
   "top_stories": [
     {
-      "headline": "UN Security Council Deadlocked, Names Caretaker Leader After Failing to Elect Secretary-General",
-      "category": "Geopolitics",
-      "bullets": [
-        "The Security Council failed across 11 votes since July to agree on a successor to Ant\u00f3nio Guterres, with none of seven candidates securing support from all five permanent members",
-        "Council agreed Friday to appoint Catherine Pollard, current undersecretary-general, as caretaker when Guterres's 10-year term ends December 31",
-        "This marks the first time since 1961 the UN has failed to choose a new secretary-general; the General Assembly will make the final decision after council consultation",
-        "Four of seven candidates were from Latin America, whose regional turn it was by tradition, including frontrunner Rebeca Grynspan"
-      ],
-      "sources": [
-        {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Factual reporting focused on procedural details and diplomatic mechanics",
-          "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece"
-        },
-        {
-          "name": "The Guardian",
-          "lean": "Center-Left",
-          "framing_note": "Article focused on UK push to release UN report on UAE-Sudan as leverage in selection process",
-          "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report"
-        }
-      ]
-    },
-    {
-      "headline": "Trump Threatens to Withdraw US Troops from South Korea Over Trade Deficit",
-      "category": "Geopolitics",
-      "bullets": [
-        "President Trump told South Korean President Lee Jae Myung at Mar-a-Lago he could pull US troops unless Seoul reaches a deal on trade and military costs",
-        "Trump cited a $90 billion US trade deficit with South Korea, saying 'we can't do business with a country that's going to have deficits and we take care of their military'",
-        "Approximately 28,500 US troops are currently stationed in South Korea under arrangements dating to the Korean War",
-        "Trump also indicated he expects to meet North Korean leader Kim Jong Un 'sometime next year'"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "lean": "Center-Left",
-          "framing_note": "Emphasized the threat's impact on regional security alliance",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
-        },
-        {
-          "name": "Nikkei Asia",
-          "lean": "Center",
-          "framing_note": "Focused on diplomatic context and Kim meeting prospect",
-          "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations"
-        },
-        {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Included South Korean official response noting agreement to maintain close coordination",
-          "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece"
-        }
-      ]
-    },
-    {
-      "headline": "Ukraine Strikes Crimean Bridge Again as Strategic Attacks Continue",
+      "headline": "Violent Protests Erupt in Tel Aviv as Netanyahu Supporters Clash with Police Over New Government",
       "category": "Conflict",
       "bullets": [
-        "Ukraine attacked the 19km bridge connecting Russia to occupied Crimea with drones overnight, temporarily halting train services",
-        "Russia's Deputy Prime Minister said 'no critical damage was caused' and the bridge would continue to function; train services have resumed",
-        "The attack comes one month after Ukraine destroyed a road section and one of two arches of the structure",
-        "Ukrainian authorities have not directly commented on the attack; demolishing the bridge remains a strategic objective for Kyiv"
+        "Thousands of right-wing protesters took to Tel Aviv streets overnight, with 43 police officers injured (13 hospitalized) and 45 people arrested",
+        "Former PM Benjamin Netanyahu addressed crowds, calling the Eisenkot government 'leftists and terrorism supporters' and vowing to fight 'in the Knesset, in the streets, and everywhere'",
+        "PM Gadi Eisenkot told cabinet 'we will not surrender to violence' and called on opposition to 'act responsibly'",
+        "Police used water cannon and tear gas to disperse crowds; Security Minister Yair Golan directly blamed Netanyahu for inciting the violence"
       ],
       "sources": [
-        {
-          "name": "BBC Europe",
-          "lean": "Center",
-          "framing_note": "Noted Ukraine's silence may indicate operation was less successful than hoped",
-          "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss"
-        },
         {
           "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Duplicate coverage with identical framing",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Focused on factual reporting of injuries and government response",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "RFI English",
+          "lean": "Center",
+          "framing_note": "Emphasized Netanyahu's direct role in drumming up protests",
+          "url": "https://www.rfi.fr/en/international/20261219-crewed-spaceflight-is-well-within-europe-s-reach-says-space-chief"
+        },
+        {
+          "name": "Financial Times",
+          "lean": "Center-Right",
+          "framing_note": "Headline emphasized violence and Netanyahu supporters blocking highways",
+          "url": "https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1"
+        },
+        {
+          "name": "Le Monde",
+          "lean": "Center-Left",
+          "framing_note": "Content unavailable but multiple articles on the story",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/19/netanyahu-vows-to-fight-new-israeli-government-everywhere_6808507_4.html"
         }
       ]
     },
     {
-      "headline": "Germany Moves Toward Potential Ban on Far-Right AfD After Party Takes State Government",
-      "category": "Policy",
+      "headline": "Romania Accuses Russia of Drone Attacks on Cargo Ships in NATO Waters",
+      "category": "Geopolitics",
       "bullets": [
-        "Germany's Bundesrat voted to establish a commission examining whether a ban on the Alternative for Germany (AfD) party would be legally possible",
-        "Twelve of 16 German states backed the measure after AfD took control of Saxony-Anhalt's government under Premier Ulrich Siegmund",
-        "The AfD branch in Saxony-Anhalt is classified by domestic intelligence as right-wing extremist",
-        "Siegmund called the vote an 'attack on our democracy'; the commission will report by November 1, 2027, with any ban requiring constitutional court approval"
+        "Romanian President Nicu\u0219or Dan said drones that struck three cargo ships Friday were launched from Russian-occupied Crimea, based on flight path analysis",
+        "Attacks came in three waves; Turkish captain of one vessel remains missing after reportedly jumping overboard to escape fire",
+        "Eighteen commercial ships have been struck in the region recently; Black Sea now reportedly world's deadliest shipping route",
+        "Russia denies targeting merchant shipping in corridor Ukraine uses to export grain from Danube ports"
       ],
       "sources": [
         {
           "name": "BBC Europe",
           "lean": "Center",
-          "framing_note": "Balanced presentation including both supporter and AfD perspectives; noted high legal bar for party bans",
-          "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Provided detailed context on broader Black Sea shipping dangers and casualty comparisons",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "headline": "France Deploys 70,000 Officers, Bans City-Center Protests Ahead of Saturday Demonstrations",
+      "headline": "France Deploys 70,000 Police as Cost-of-Living Protests Defy Christmas Weekend Bans",
       "category": "Society",
       "bullets": [
-        "French government is deploying 70,000 police and gendarmes and banning demonstrations in city centers ahead of nationwide protests",
-        "Interior Minister Laurent Nu\u00f1ez cited 'insurrectionary tone' calls on social media, particularly TikTok, including threats against police and public buildings",
-        "Yellow Vests movement, youth organizations and some trade unions called protests over cost of living and school conditions",
-        "Parliament passed the 2027 budget Friday using constitutional provision to bypass a vote; no-confidence motions from far-left parties fell 100 votes short"
+        "An estimated 73,000 protesters demonstrated nationwide despite bans on marches in central areas of Paris and other major cities",
+        "Police arrested 662 people and used tear gas to disperse crowds in Paris, Marseille, Lyon, Bordeaux, Rennes and Montpellier",
+        "No serious violence or looting reported, unlike previous protest weekends",
+        "Interior Ministry declared security measures 'worked perfectly' while protesters complained of heavy-handed tactics and retailers reported business losses"
       ],
       "sources": [
         {
           "name": "RFI English",
           "lean": "Center",
-          "framing_note": "Detailed security preparations and government rhetoric about far-left threats",
-          "url": "https://www.rfi.fr/en/sports/20261218-french-football-chiefs-dock-marseille-one-point-over-missed-financial-targets"
+          "framing_note": "Balanced coverage noting both successful containment and protester complaints",
+          "url": "https://www.rfi.fr/en/international/20261219-crewed-spaceflight-is-well-within-europe-s-reach-says-space-chief"
         },
         {
-          "name": "France 24",
+          "name": "ABC Australia",
           "lean": "Center",
-          "framing_note": "Limited detail available; focused on student grievances",
-          "url": "https://www.france24.com/en/tv-shows/sports/20261219-france-pull-off-stunning-upset-by-eliminating-norway-in-the-euro-semi-finals"
+          "framing_note": "Emphasized arrest numbers and tear gas deployment",
+          "url": "https://www.abc.net.au/news/2026-12-20/two-girls-mauled-by-dog-killarney-vale-nsw-central-coast/107521862"
+        }
+      ]
+    },
+    {
+      "headline": "Germany's Upper House Backs Commission to Assess Possible Ban on Far-Right AfD",
+      "category": "Policy",
+      "bullets": [
+        "Twelve of Germany's 16 states voted in the Bundesrat to establish a working group examining legal grounds for banning the Alternative for Germany party",
+        "Decision followed AfD taking control of Saxony-Anhalt government under premier Ulrich Siegmund, who called the move an 'attack on our democracy'",
+        "Commission will report by November 2027; any ban would require federal constitutional court approval with a very high legal bar",
+        "Only twice since World War Two have parties been banned in Germany"
+      ],
+      "sources": [
+        {
+          "name": "BBC Europe",
+          "lean": "Center",
+          "framing_note": "Provided historical context on party bans and legal requirements",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Serbia Seeks International Help Investigating Factory Explosion Amid Reports of Possible Russian Involvement",
+      "category": "Geopolitics",
+      "bullets": [
+        "Interim President Aleksandar \u010cupi\u0107 announced decision to 'internationalise' investigation into December 12 blast at Prva Iskra factory that killed 16 and injured over 1,700",
+        "US media reports suggest American intelligence believes Russia's GRU military intelligence was responsible",
+        "Russian spokeswoman said Moscow was 'outraged' by suggestions of Russian connection to the deadly blast",
+        "Explosion devastated town of Bari\u010d, displacing 6,000 people; fire was only extinguished Wednesday"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Presented US intelligence reports alongside Russian denial without editorializing",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "Luigi Mangione sentenced to more than 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson in 2024",
-      "source": "BBC World, Le Monde",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+      "headline": "JD Vance booed and heckled at conservative AmericaFest conference over Iran war policy divisions",
+      "source": "BBC World, Al Jazeera",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o"
     },
     {
-      "headline": "At least 15 migrants including eight women and seven children died when their dinghy hit rocks off Lampedusa, Italy",
+      "headline": "Jordan executes nine men including three convicted of deadly church shooting that killed 10 in October",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo"
+    },
+    {
+      "headline": "Australia's Home Affairs department responds to cyber-incident amid wave of AI-powered attacks on major retailers and government agencies",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o"
+    },
+    {
+      "headline": "Ukraine identifies 66-year-old Russian native as suspect in Kyiv car bomb that killed senior general and two other military officials",
+      "source": "BBC Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo"
+    },
+    {
+      "headline": "At least 15 migrants including eight women and seven children die as dinghy hits rocks off Lampedusa",
       "source": "BBC Europe",
       "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo"
     },
     {
-      "headline": "US State Department orders potential deportation of over 4,400 Somali refugees citing 'persistent terrorist threat'",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
+      "headline": "Pakistan and India summon each other's diplomats over border incident that killed Pakistani civilian",
+      "source": "Al Jazeera, The Hindu",
+      "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident"
     },
     {
-      "headline": "White House approves $6 billion in arms sales to Israel, bypassing congressional approval",
+      "headline": "US Senate unanimously approves rule banning sexual relations between senators and staff",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece"
+      "url": "https://www.thehindu.com/news/international/a-new-rule-bans-sexual-relations-between-us-senators-and-staff/article71837864.ece"
     },
     {
-      "headline": "Spanish police entered Vox party headquarters in Madrid as EU prosecutors investigate possible budget fraud",
-      "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo"
+      "headline": "UK PM Burnham condemns unauthorized briefings against King Charles over House of Lords abolition plan",
+      "source": "The Hindu, Financial Times",
+      "url": "https://www.ft.com/content/5fbc4104-a691-45ed-ae7e-5d66e549d841"
     },
     {
-      "headline": "US soldier convicted of wire fraud for placing $30,000 in Polymarket bets on Maduro capture operation he helped execute",
-      "source": "France 24, Le Monde",
-      "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster"
+      "headline": "Thai police investigate human trafficking after finding 122 Rohingya and Bangladeshi migrants on uninhabited island",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island"
     },
     {
-      "headline": "Chinese premiere of Dune: Part Three cancelled following costume designer's comments linking outfit to Dalai Lama",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no"
-    },
-    {
-      "headline": "Iran stand-off threatens to derail US defense authorization bill for first time in 65 years over Democratic push to limit Trump military action",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b"
-    },
-    {
-      "headline": "At least 11 dead and 12 missing after intense flooding hit western Ecuador towns of San Vicente and Manta",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
-    },
-    {
-      "headline": "Egypt to train new civilian police force for Gaza under agreement with Trump's Board of Peace and US-backed Palestinian administration",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+      "headline": "Sudanese army drone strike kills at least 9-13 people including children at displacement camp near Nyala",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece"
     }
   ]
 }
