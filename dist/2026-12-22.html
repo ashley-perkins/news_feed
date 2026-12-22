@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aiashley — Global Digest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@300;400&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* ─── TOKENS ─── */
+        :root {
+            --bg:          #0D0D0D;
+            --bg-card:     #141414;
+            --bg-surface:  #1A1A1A;
+            --border:      #2A2A2A;
+            --border-subtle: #1E1E1E;
+            --text-primary:   #F0EDE8;
+            --text-secondary: #8A8480;
+            --text-tertiary:  #5A5550;
+            --gold:        #C17D3C;
+            --gold-dim:    #C17D3C30;
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body:    'IBM Plex Sans', sans-serif;
+            --font-mono:    'IBM Plex Mono', monospace;
+        }
+
+        /* ─── RESET ─── */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: var(--bg);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-weight: 300;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* ─── GRAIN OVERLAY ─── */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.4;
+        }
+
+        /* ─── LAYOUT ─── */
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ─── HEADER ─── */
+        header {
+            padding: 64px 0 48px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .masthead {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 32px;
+        }
+
+        .wordmark {
+            font-family: var(--font-mono);
+            font-weight: 300;
+            font-size: 13px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+        }
+
+        .edition-info {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .header-title {
+            font-family: var(--font-display);
+            font-size: clamp(36px, 6vw, 58px);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .header-subtitle {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        /* ─── DAILY BRIEF ─── */
+        .brief-section {
+            padding: 40px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .section-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-label::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        .daily-brief-text {
+            font-family: var(--font-display);
+            font-size: 17px;
+            font-weight: 400;
+            line-height: 1.75;
+            color: var(--text-primary);
+            max-width: 720px;
+        }
+
+        .daily-brief-text cite {
+            font-style: normal;
+            color: var(--gold);
+            font-size: 0.85em;
+            font-family: var(--font-mono);
+            vertical-align: super;
+            font-size: 10px;
+            letter-spacing: 0.05em;
+        }
+
+        /* ─── TOP STORIES ─── */
+        .stories-section {
+            padding: 40px 0;
+        }
+
+        .story-card {
+            padding: 32px 0;
+            border-bottom: 1px solid var(--border-subtle);
+            position: relative;
+        }
+
+        .story-card::before {
+            content: '';
+            position: absolute;
+            left: -24px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--cat-color, var(--gold));
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+
+        .story-card:hover::before {
+            opacity: 1;
+        }
+
+        .story-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .story-number {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .category-tag {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            border: 1px solid;
+            border-radius: 2px;
+        }
+
+        .story-headline {
+            font-family: var(--font-display);
+            font-size: clamp(20px, 3vw, 26px);
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+            letter-spacing: -0.01em;
+        }
+
+        .story-bullets {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .story-bullets li {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            padding: 4px 0 4px 16px;
+            position: relative;
+            font-weight: 300;
+        }
+
+        .story-bullets li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--text-tertiary);
+            font-size: 12px;
+        }
+
+        .source-coverage {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .coverage-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text-tertiary);
+            padding-top: 5px;
+            white-space: nowrap;
+        }
+
+        .source-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .source-chip {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            padding: 4px 10px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            border-radius: 2px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.15s;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .source-chip:hover {
+            border-color: var(--gold);
+            color: var(--text-primary);
+            background: var(--gold-dim);
+        }
+
+        .framing-note {
+            font-size: 9px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.05em;
+            font-style: italic;
+        }
+
+        /* ─── ADDITIONAL STORIES ─── */
+        .additional-section {
+            padding: 40px 0 80px;
+        }
+
+        .additional-list {
+            list-style: none;
+        }
+
+        .additional-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .additional-item a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            line-height: 1.5;
+            transition: color 0.15s;
+            flex: 1;
+        }
+
+        .additional-item a:hover {
+            color: var(--text-primary);
+        }
+
+        .additional-source {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+            white-space: nowrap;
+        }
+
+        /* ─── FOOTER ─── */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 32px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-brand {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.15em;
+        }
+
+        .footer-brand span {
+            color: var(--gold);
+        }
+
+        .footer-meta {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 600px) {
+            .masthead { flex-direction: column; gap: 8px; }
+            .additional-item { flex-direction: column; gap: 4px; }
+            footer { flex-direction: column; gap: 12px; text-align: center; }
+        }
+
+        /* ─── FADE IN ─── */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .story-card, .brief-section, .additional-section {
+            animation: fadeUp 0.4s ease both;
+        }
+
+        .story-card:nth-child(1) { animation-delay: 0.05s; }
+        .story-card:nth-child(2) { animation-delay: 0.10s; }
+        .story-card:nth-child(3) { animation-delay: 0.15s; }
+        .story-card:nth-child(4) { animation-delay: 0.20s; }
+        .story-card:nth-child(5) { animation-delay: 0.25s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <div class="masthead">
+                <span class="wordmark">aiashley — global digest</span>
+                <span class="edition-info">Generated 13:20 UTC</span>
+            </div>
+            <h1 class="header-title">Tuesday, December 22, 2026</h1>
+            <p class="header-subtitle">International News · 16 Sources · 4 Regions</p>
+        </header>
+
+        <section class="brief-section">
+            <div class="section-label">Daily Brief</div>
+            <p class="daily-brief-text">The US Congress passed sweeping bipartisan legislation restricting AI chip exports, triggering immediate market reactions across Asia and sharp criticism from both Beijing and Brussels [BBC, The Hindu, Nikkei Asia, Financial Times]. The move follows the Nvidia scandal involving CEO Jensen Huang's affair with a suspected Chinese spy, though President Trump—who has defended Huang—could still veto the bill. In the Middle East, Israeli Prime Minister Gadi Eisenkot meets President Trump in Florida for their first talks since Eisenkot took office, with Iran policy and the Gaza peace plan dominating the agenda [BBC, RFI]. The UN Security Council has recommended Catherine Pollard of Guyana as interim Secretary-General after the five permanent members failed to agree on a permanent successor to António Guterres, making her potentially the first woman to lead the organization [Le Monde, Globe and Mail, The Hindu]. Meanwhile, Russia has categorically denied US intelligence reports linking it to the deadly munitions factory explosion in Serbia that has now claimed 20 lives [BBC Europe]. In Ukraine, President Zelensky announced the country's first successful strike using a domestically produced ballistic missile, as Zaporizhzhia endures relentless Russian attacks with 49 killed this month alone [BBC, Globe and Mail].</p>
+        </section>
+
+        <section class="stories-section">
+            <div class="section-label">Top Stories</div>
+            
+        <article class="story-card" style="--cat-color: #4A7EB0">
+            <div class="story-meta">
+                <span class="story-number">01</span>
+                <span class="category-tag" style="color: #4A7EB0; border-color: #4A7EB040">Technology</span>
+            </div>
+            <h2 class="story-headline">US Congress Passes Sweeping AI Chip Export Controls Following Nvidia Scandal</h2>
+            <ul class="story-bullets"><li>US lawmakers voted unanimously to pass legislation tightening export restrictions on advanced semiconductor chips crucial to AI technology</li><li>The bill requires firms to track products to prevent chips being smuggled to restricted countries like China</li><li>China's Commerce Ministry called the restrictions 'egregious' and vowed countermeasures; the EU also criticized the measures</li><li>Asian tech stocks fell sharply following the vote; President Trump, who has defended Nvidia CEO Jensen Huang, could still veto the legislation</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Focused on the Nvidia scandal context and trade tension implications</span>
+            </a>
+            <a href="https://www.thehindu.com/news/international/us-judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattles-airport/article71843985.ece" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                The Hindu<span class="framing-note">Emphasized China's strong opposition and termed restrictions as aimed at suppressing Chinese technological development</span>
+            </a>
+            <a href="https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1" target="_blank" rel="noopener" class="source-chip lean-centerright">
+                Financial Times<span class="framing-note">Led with market impact angle, noting chip stocks fell</span>
+            </a>
+            <a href="https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill" target="_blank" rel="noopener" class="source-chip lean-center">
+                Nikkei Asia<span class="framing-note">Highlighted Asian market slump and potential impact on Japan's chip exports</span>
+            </a>
+            <a href="https://www.france24.com/en/archaeologists-in-egypt-unearth-new-burial-shaft-linked-to-king-ramses-ii-s-son" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24
+            </a>
+            <a href="https://www.theglobeandmail.com/world/article-un-security-council-recommends-catherine-pollard-caretaker-secretary/" target="_blank" rel="noopener" class="source-chip lean-center">
+                Globe and Mail<span class="framing-note">Noted risk of retaliatory action by China</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">02</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">Israeli PM Eisenkot Meets Trump for First Time With Iran and Gaza Topping Agenda</h2>
+            <ul class="story-bullets"><li>New Israeli Prime Minister Gadi Eisenkot traveled to Florida for his first face-to-face meeting with President Trump since taking office 12 days ago</li><li>Iran policy and potential further strikes are the primary focus; Eisenkot has stated Iran must not possess nuclear weapons</li><li>Discussions will also cover Trump's 20-point Gaza peace plan; Eisenkot has ruled out withdrawing troops until Hamas is disarmed</li><li>Since Eisenkot took office, around 50 Palestinians including women and children have been killed in Israeli attacks according to Gaza health officials</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Included humanitarian context about Palestinian casualties and displaced persons</span>
+            </a>
+            <a href="https://www.rfi.fr/en/international/20261222-europe-turns-to-ukraine-to-build-a-drone-industry-free-of-china-and-the-us" target="_blank" rel="noopener" class="source-chip lean-center">
+                RFI English<span class="framing-note">Emphasized Eisenkot's desire to rebuild bipartisan US support for Israel</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">03</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">UN Security Council Selects Catherine Pollard as Interim Secretary-General</h2>
+            <ul class="story-bullets"><li>The Security Council recommended veteran UN official Catherine Pollard of Guyana as caretaker Secretary-General</li><li>The five permanent members failed to agree on a permanent successor to António Guterres</li><li>Pollard would serve a two-month term from January 1 to February 28, 2027</li><li>She would become the first woman to lead the United Nations if approved</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.lemonde.fr/en/international/article/2026/12/22/imf-board-approves-2-billion-in-urgent-aid-to-senegal_6810388_4.html" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Le Monde
+            </a>
+            <a href="https://www.theglobeandmail.com/world/article-un-security-council-recommends-catherine-pollard-caretaker-secretary/" target="_blank" rel="noopener" class="source-chip lean-center">
+                Globe and Mail<span class="framing-note">Highlighted the historic nature of potentially first female UN leader</span>
+            </a>
+            <a href="https://www.thehindu.com/news/international/us-judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattles-airport/article71843985.ece" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                The Hindu<span class="framing-note">Provided video explainer on Pollard's background</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #B05A5A">
+            <div class="story-meta">
+                <span class="story-number">04</span>
+                <span class="category-tag" style="color: #B05A5A; border-color: #B05A5A40">Conflict</span>
+            </div>
+            <h2 class="story-headline">Serbia Blast Death Toll Rises to 20 as Russia Denies US Intelligence Claims of Involvement</h2>
+            <ul class="story-bullets"><li>Twenty people are now confirmed dead from the December 12 explosion at the Prva Iskra munitions factory in Barič, Serbia</li><li>More than 1,700 people were injured and thousands displaced in the blast at one of Europe's few TNT producers</li><li>The New York Times cited US intelligence officials as saying Russia's GRU military spy agency was behind the blasts</li><li>Kremlin spokesperson Dmitry Peskov called the accusations 'completely baseless' and having 'nothing whatsoever to do with reality'</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC Europe<span class="framing-note">Balanced presentation of both US intelligence claims and Russian denials; noted European investigators have arrived to assist</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #B05A5A">
+            <div class="story-meta">
+                <span class="story-number">05</span>
+                <span class="category-tag" style="color: #B05A5A; border-color: #B05A5A40">Conflict</span>
+            </div>
+            <h2 class="story-headline">Ukraine Announces First Successful Strike Using Domestically Produced Ballistic Missile</h2>
+            <ul class="story-bullets"><li>President Zelensky announced Ukraine's first successful strike on a Russian target using a Ukrainian-made ballistic missile</li><li>The FP-7 missile was produced by Fire Point, one of Ukraine's key missile and drone makers</li><li>The strike comes as Ukraine launched over 200 drones and missiles at the Kerch Strait Bridge, halting rail traffic</li><li>Zaporizhzhia has suffered relentless Russian attacks with 49 killed and 373 injured since December 1</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.theglobeandmail.com/world/article-un-security-council-recommends-catherine-pollard-caretaker-secretary/" target="_blank" rel="noopener" class="source-chip lean-center">
+                Globe and Mail<span class="framing-note">Focused on the military significance of domestic missile production</span>
+            </a>
+            <a href="https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Emphasized humanitarian impact on Zaporizhzhia civilians</span>
+            </a>
+            <a href="https://www.rfi.fr/en/international/20261222-europe-turns-to-ukraine-to-build-a-drone-industry-free-of-china-and-the-us" target="_blank" rel="noopener" class="source-chip lean-center">
+                RFI English<span class="framing-note">Connected to broader EU-Ukraine drone alliance and European rearmament efforts</span>
+            </a></div>
+            </div>
+        </article>
+        </section>
+
+        <section class="additional-section">
+            <div class="section-label">Also Today</div>
+            <ul class="additional-list">
+                
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo" target="_blank" rel="noopener">FTC sues Roblox and CEO David Baszucki for allegedly prioritizing revenue over child safety</a>
+            <span class="additional-source">BBC World</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods" target="_blank" rel="noopener">Storm Diane batters Spain and Portugal with 21-meter waves and 156 km/h winds</a>
+            <span class="additional-source">The Guardian</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.thehindu.com/sci-tech/technology/second-google-engineer-resigns-publicly-amid-ai-concerns/article71833962.ece" target="_blank" rel="noopener">Second Google engineer resigns publicly over AI safety concerns, warns models are 'getting better at hiding their thinking'</a>
+            <span class="additional-source">The Hindu</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.rfi.fr/en/france/20261222-france-puts-financial-sector-on-high-alert-over-wave-of-cyberattacks" target="_blank" rel="noopener">France puts financial sector on high alert following wave of cyberattacks targeting major banks</a>
+            <span class="additional-source">RFI English</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.lemonde.fr/en/international/article/2026/12/22/imf-board-approves-2-billion-in-urgent-aid-to-senegal_6810388_4.html" target="_blank" rel="noopener">IMF board approves $2 billion in urgent aid to Senegal</a>
+            <span class="additional-source">Le Monde</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties" target="_blank" rel="noopener">Armenia's PM proposes dual referendums on EU membership and new constitution dropping Nagorno-Karabakh claims</a>
+            <span class="additional-source">France 24</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://asia.nikkei.com/politics/defense/japan-to-launch-satellite-to-monitor-chinese-russian-killer-satellites" target="_blank" rel="noopener">Japan to launch satellite in February to monitor Chinese and Russian 'killer satellites'</a>
+            <span class="additional-source">Nikkei Asia</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.theglobeandmail.com/world/article-famine-projected-south-sudan-el-nino-drought/" target="_blank" rel="noopener">Famine projected in three regions of South Sudan as El Niño deepens drought</a>
+            <span class="additional-source">Globe and Mail</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/c5evvjwm0l7no" target="_blank" rel="noopener">Two polar bears shot dead in Iceland after rare arrival, possibly via ice floe</a>
+            <span class="additional-source">BBC Europe</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/c9j3356xl2rno" target="_blank" rel="noopener">Ancient 4th century BC mosaic unearthed at site where Aristotle taught Alexander the Great in Greece</a>
+            <span class="additional-source">BBC Europe</span>
+        </li>
+            </ul>
+        </section>
+
+        <footer>
+            <span class="footer-brand"><span>aiashley</span> · global digest</span>
+            <span class="footer-meta">Built with Reuters · BBC · Le Monde · Al Jazeera + 12 more</span>
+        </footer>
+
+    </div>
+</body>
+</html>

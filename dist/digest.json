@@ -1,178 +1,208 @@
 {
-  "date": "Monday, December 21, 2026",
-  "daily_brief": "The day's most significant developments center on escalating tensions across multiple fronts. Ukraine claims to have halted rail traffic on the Crimean Bridge following a major drone and missile operation involving over 200 munitions [BBC], while European investigators arrive in Serbia to probe a deadly munitions factory explosion that US intelligence has linked to Russian sabotage [BBC, Al Jazeera]. In a potential blow to regional stability, Malaysia's governing coalition Barisan Nasional has withdrawn support from Prime Minister Anwar Ibrahim, raising the prospect of snap elections [ABC Australia, Nikkei Asia]. US-China technology tensions intensified as Beijing threatened 'resolute measures' against new export control legislation targeting AI chips, passed by the Senate amid the Nvidia-Jensen Huang affair [BBC, Globe and Mail]. On the diplomatic front, France's Foreign Minister Jean-No\u00ebl Barrot became the first foreign minister to enter Gaza since the war began, symbolically accompanying aid trucks through the Kerem Shalom crossing as the new Eisenkot government faces violent protests at home [RFI, France 24, The Hindu]. Germany's upper house voted to establish a commission examining a potential ban on the far-right AfD, following the party's takeover of Saxony-Anhalt's government [BBC Europe].",
+  "date": "Tuesday, December 22, 2026",
+  "daily_brief": "The US Congress passed sweeping bipartisan legislation restricting AI chip exports, triggering immediate market reactions across Asia and sharp criticism from both Beijing and Brussels [BBC, The Hindu, Nikkei Asia, Financial Times]. The move follows the Nvidia scandal involving CEO Jensen Huang's affair with a suspected Chinese spy, though President Trump\u2014who has defended Huang\u2014could still veto the bill. In the Middle East, Israeli Prime Minister Gadi Eisenkot meets President Trump in Florida for their first talks since Eisenkot took office, with Iran policy and the Gaza peace plan dominating the agenda [BBC, RFI]. The UN Security Council has recommended Catherine Pollard of Guyana as interim Secretary-General after the five permanent members failed to agree on a permanent successor to Ant\u00f3nio Guterres, making her potentially the first woman to lead the organization [Le Monde, Globe and Mail, The Hindu]. Meanwhile, Russia has categorically denied US intelligence reports linking it to the deadly munitions factory explosion in Serbia that has now claimed 20 lives [BBC Europe]. In Ukraine, President Zelensky announced the country's first successful strike using a domestically produced ballistic missile, as Zaporizhzhia endures relentless Russian attacks with 49 killed this month alone [BBC, Globe and Mail].",
   "top_stories": [
     {
-      "headline": "Ukraine Claims Major Strike on Crimean Bridge Halts Rail Traffic to Peninsula",
-      "category": "Conflict",
-      "bullets": [
-        "Ukrainian forces conducted a 'multi-stage' operation on the Crimean Bridge using over 200 drones and missiles, according to Russia's installed regional head Sergei Aksyonov",
-        "Ukraine's General Staff reported more than 20 hits on the railway section, claiming rail traffic to occupied Crimea was 'completely halted'",
-        "Short-distance trains have resumed but longer-distance heavy rail services remain suspended, with passengers being ferried across the Kerch Strait",
-        "Russia separately released images claiming a successful strike on a main bridge over the Dnipro river in Zaporizhzhia; Ukraine has not commented"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Factual reporting with balanced presentation of both Ukrainian and Russian claims",
-          "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC Europe",
-          "lean": "Center",
-          "framing_note": "Duplicate coverage, same framing",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "headline": "China Threatens Retaliation as US Senate Passes AI Chip Export Controls Amid Nvidia Scandal",
+      "headline": "US Congress Passes Sweeping AI Chip Export Controls Following Nvidia Scandal",
       "category": "Technology",
       "bullets": [
-        "US Senate passed legislation imposing controls on countries using equipment with US AI chips and requiring firms to track semiconductors to prevent smuggling",
-        "China's Foreign Ministry accused the US of 'overstretching national security' and threatened 'resolute measures' to protect Chinese enterprises",
-        "Legislation follows revelations that Nvidia CEO Jensen Huang had an affair with Alice Huang, former head of Singapore's Megaspeed, suspected of ties to Chinese intelligence",
-        "Singapore has appointed an inspector to investigate Megaspeed over alleged chip diversion to China"
+        "US lawmakers voted unanimously to pass legislation tightening export restrictions on advanced semiconductor chips crucial to AI technology",
+        "The bill requires firms to track products to prevent chips being smuggled to restricted countries like China",
+        "China's Commerce Ministry called the restrictions 'egregious' and vowed countermeasures; the EU also criticized the measures",
+        "Asian tech stocks fell sharply following the vote; President Trump, who has defended Nvidia CEO Jensen Huang, could still veto the legislation"
       ],
       "sources": [
         {
           "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Focused on diplomatic tensions and the Huang affair as catalyst",
-          "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Globe and Mail",
-          "lean": "Center",
-          "framing_note": "Brief mention focusing on legislative passage",
-          "url": "https://www.theglobeandmail.com/world/article-united-nations-secretary-general-caretaker-catherine-pollard/"
+          "framing_note": "Focused on the Nvidia scandal context and trade tension implications",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Hindu",
           "lean": "Center-Left",
-          "framing_note": "Emphasized Singapore's regulatory response and investigation details",
-          "url": "https://www.thehindu.com/news/international/singapore-appoints-inspector-to-investigate-megaspeed-amid-alleged-chip-diversion-to-china/article71840250.ece"
-        }
-      ]
-    },
-    {
-      "headline": "Malaysia's Governing Coalition Withdraws Support from PM Anwar Ibrahim, Snap Election Looms",
-      "category": "Geopolitics",
-      "bullets": [
-        "Barisan Nasional, including the once-dominant UMNO party, announced withdrawal of support for Prime Minister Anwar Ibrahim",
-        "Coalition chairman and Deputy Premier Ahmad Zahid Hamidi alleged breach of cooperation agreement; ministers will resign from cabinet",
-        "Anwar maintains his government retains a 'comfortable majority' with support from Sabah and Sarawak states on Borneo",
-        "Malaysia's next general election must be held by February 2028, but political uncertainty has deepened speculation of an early poll"
-      ],
-      "sources": [
+          "framing_note": "Emphasized China's strong opposition and termed restrictions as aimed at suppressing Chinese technological development",
+          "url": "https://www.thehindu.com/news/international/us-judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattles-airport/article71843985.ece"
+        },
         {
-          "name": "ABC Australia",
-          "lean": "Center",
-          "framing_note": "Detailed coverage emphasizing political crisis framing",
-          "url": "https://www.abc.net.au/news/2026-12-21/quick-hits-australia-new-zealand-day-five-green-clayton-collapse/107523534"
+          "name": "Financial Times",
+          "lean": "Center-Right",
+          "framing_note": "Led with market impact angle, noting chip stocks fell",
+          "url": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1"
         },
         {
           "name": "Nikkei Asia",
           "lean": "Center",
-          "framing_note": "More measured, focused on stability and economic implications",
-          "url": "https://asia.nikkei.com/business/biotechnology/japan-state-funded-body-seeks-civil-rehabilitation-of-biotech-firm-chitose2"
+          "framing_note": "Highlighted Asian market slump and potential impact on Japan's chip exports",
+          "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill"
+        },
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": null,
+          "url": "https://www.france24.com/en/archaeologists-in-egypt-unearth-new-burial-shaft-linked-to-king-ramses-ii-s-son"
+        },
+        {
+          "name": "Globe and Mail",
+          "lean": "Center",
+          "framing_note": "Noted risk of retaliatory action by China",
+          "url": "https://www.theglobeandmail.com/world/article-un-security-council-recommends-catherine-pollard-caretaker-secretary/"
         }
       ]
     },
     {
-      "headline": "European Investigators Arrive in Serbia to Probe Deadly Munitions Factory Explosion Linked to Russia",
-      "category": "Conflict",
+      "headline": "Israeli PM Eisenkot Meets Trump for First Time With Iran and Gaza Topping Agenda",
+      "category": "Geopolitics",
       "bullets": [
-        "Eurojust team arrives Monday to assist Serbian investigation into December 12 explosions at Prva Iskra factory that killed 16 and injured over 1,700",
-        "US intelligence reportedly believes Russia's military spy agency (GRU) was behind the blast; Moscow denies involvement as 'entirely groundless'",
-        "Factory was one of only two in Europe capable of complete production cycle for certain military explosives; destruction could impact European defense industry",
-        "Russia has requested participation in the investigation; Serbian prosecutors say 'all options remain open'"
+        "New Israeli Prime Minister Gadi Eisenkot traveled to Florida for his first face-to-face meeting with President Trump since taking office 12 days ago",
+        "Iran policy and potential further strikes are the primary focus; Eisenkot has stated Iran must not possess nuclear weapons",
+        "Discussions will also cover Trump's 20-point Gaza peace plan; Eisenkot has ruled out withdrawing troops until Hamas is disarmed",
+        "Since Eisenkot took office, around 50 Palestinians including women and children have been killed in Israeli attacks according to Gaza health officials"
       ],
       "sources": [
         {
           "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Balanced presentation noting Russian denial and request for involvement",
-          "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Included humanitarian context about Palestinian casualties and displaced persons",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Al Jazeera",
-          "lean": "Center-Left",
-          "framing_note": "Emphasized pattern of alleged Russian sabotage across Europe and defense industry implications",
-          "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss"
+          "name": "RFI English",
+          "lean": "Center",
+          "framing_note": "Emphasized Eisenkot's desire to rebuild bipartisan US support for Israel",
+          "url": "https://www.rfi.fr/en/international/20261222-europe-turns-to-ukraine-to-build-a-drone-industry-free-of-china-and-the-us"
         }
       ]
     },
     {
-      "headline": "Germany's Upper House Votes to Establish Commission on Potential AfD Ban",
-      "category": "Policy",
+      "headline": "UN Security Council Selects Catherine Pollard as Interim Secretary-General",
+      "category": "Geopolitics",
       "bullets": [
-        "Bundesrat voted 12-4 among states to create working group examining whether legal grounds exist to ban the far-right Alternative for Germany party",
-        "Decision followed AfD taking control of Saxony-Anhalt government under Premier Ulrich Siegmund, who called the move an 'attack on our democracy'",
-        "Commission will report by November 1, 2027; ultimate decision on any ban would rest with federal constitutional court in Karlsruhe",
-        "Constitutional court has only banned two parties since World War II; bar requires proof party aims to act on anti-constitutional attitude 'in a militant and aggressive way'"
+        "The Security Council recommended veteran UN official Catherine Pollard of Guyana as caretaker Secretary-General",
+        "The five permanent members failed to agree on a permanent successor to Ant\u00f3nio Guterres",
+        "Pollard would serve a two-month term from January 1 to February 28, 2027",
+        "She would become the first woman to lead the United Nations if approved"
+      ],
+      "sources": [
+        {
+          "name": "Le Monde",
+          "lean": "Center-Left",
+          "framing_note": null,
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/22/imf-board-approves-2-billion-in-urgent-aid-to-senegal_6810388_4.html"
+        },
+        {
+          "name": "Globe and Mail",
+          "lean": "Center",
+          "framing_note": "Highlighted the historic nature of potentially first female UN leader",
+          "url": "https://www.theglobeandmail.com/world/article-un-security-council-recommends-catherine-pollard-caretaker-secretary/"
+        },
+        {
+          "name": "The Hindu",
+          "lean": "Center-Left",
+          "framing_note": "Provided video explainer on Pollard's background",
+          "url": "https://www.thehindu.com/news/international/us-judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattles-airport/article71843985.ece"
+        }
+      ]
+    },
+    {
+      "headline": "Serbia Blast Death Toll Rises to 20 as Russia Denies US Intelligence Claims of Involvement",
+      "category": "Conflict",
+      "bullets": [
+        "Twenty people are now confirmed dead from the December 12 explosion at the Prva Iskra munitions factory in Bari\u010d, Serbia",
+        "More than 1,700 people were injured and thousands displaced in the blast at one of Europe's few TNT producers",
+        "The New York Times cited US intelligence officials as saying Russia's GRU military spy agency was behind the blasts",
+        "Kremlin spokesperson Dmitry Peskov called the accusations 'completely baseless' and having 'nothing whatsoever to do with reality'"
       ],
       "sources": [
         {
           "name": "BBC Europe",
           "lean": "Center",
-          "framing_note": "Factual coverage with historical context on difficulty of party bans in Germany",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Balanced presentation of both US intelligence claims and Russian denials; noted European investigators have arrived to assist",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Ukraine Announces First Successful Strike Using Domestically Produced Ballistic Missile",
+      "category": "Conflict",
+      "bullets": [
+        "President Zelensky announced Ukraine's first successful strike on a Russian target using a Ukrainian-made ballistic missile",
+        "The FP-7 missile was produced by Fire Point, one of Ukraine's key missile and drone makers",
+        "The strike comes as Ukraine launched over 200 drones and missiles at the Kerch Strait Bridge, halting rail traffic",
+        "Zaporizhzhia has suffered relentless Russian attacks with 49 killed and 373 injured since December 1"
+      ],
+      "sources": [
+        {
+          "name": "Globe and Mail",
+          "lean": "Center",
+          "framing_note": "Focused on the military significance of domestic missile production",
+          "url": "https://www.theglobeandmail.com/world/article-un-security-council-recommends-catherine-pollard-caretaker-secretary/"
+        },
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Emphasized humanitarian impact on Zaporizhzhia civilians",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "RFI English",
+          "lean": "Center",
+          "framing_note": "Connected to broader EU-Ukraine drone alliance and European rearmament efforts",
+          "url": "https://www.rfi.fr/en/international/20261222-europe-turns-to-ukraine-to-build-a-drone-industry-free-of-china-and-the-us"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "France's Foreign Minister Barrot becomes first foreign minister to enter Gaza since war began, accompanying aid convoy",
-      "source": "RFI English, France 24, Le Monde",
-      "url": "https://www.rfi.fr/en/international/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war"
+      "headline": "FTC sues Roblox and CEO David Baszucki for allegedly prioritizing revenue over child safety",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"
     },
     {
-      "headline": "Israeli President Herzog meets separately with Eisenkot and Netanyahu to condemn violence at right-wing protests",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/israeli-president-meets-eisenkot-netanyahu-to-condemn-protest-violence/article71841118.ece"
-    },
-    {
-      "headline": "Romania accuses Russia of drone attacks on three cargo ships in NATO waters near Ukraine border",
-      "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
-    },
-    {
-      "headline": "Poland arrests four nationals suspected of carrying out sabotage attacks on behalf of Russia in Latvia and Poland",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia"
-    },
-    {
-      "headline": "Serbia's former Prime Minister Milos Vucevic arrested in corruption investigation involving alleged money laundering",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/serbias-former-pm-vucevic-arrested-in-corruption-investigation/article71840961.ece"
-    },
-    {
-      "headline": "Israel names Meir Cohen as first-ever ambassador to Morocco, reciprocating kingdom's appointment last week",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move"
-    },
-    {
-      "headline": "At least 15 migrants including eight women and seven children die as dinghy hits rocks off Lampedusa, Italy",
-      "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo"
-    },
-    {
-      "headline": "Storm Diane batters Spain and Portugal with 21-metre waves and 156 km/h winds; heavy flooding kills eight in Tanzania",
+      "headline": "Storm Diane batters Spain and Portugal with 21-meter waves and 156 km/h winds",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods"
     },
     {
-      "headline": "Egyptian pop icon Mohamed Mounir, known as 'The King,' dies at age 72",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies"
+      "headline": "Second Google engineer resigns publicly over AI safety concerns, warns models are 'getting better at hiding their thinking'",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/technology/second-google-engineer-resigns-publicly-amid-ai-concerns/article71833962.ece"
     },
     {
-      "headline": "Four Seasons singer Frankie Valli, voice behind 'Sherry' and 'Grease,' dies at 92",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo"
+      "headline": "France puts financial sector on high alert following wave of cyberattacks targeting major banks",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/france/20261222-france-puts-financial-sector-on-high-alert-over-wave-of-cyberattacks"
+    },
+    {
+      "headline": "IMF board approves $2 billion in urgent aid to Senegal",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/22/imf-board-approves-2-billion-in-urgent-aid-to-senegal_6810388_4.html"
+    },
+    {
+      "headline": "Armenia's PM proposes dual referendums on EU membership and new constitution dropping Nagorno-Karabakh claims",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties"
+    },
+    {
+      "headline": "Japan to launch satellite in February to monitor Chinese and Russian 'killer satellites'",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/defense/japan-to-launch-satellite-to-monitor-chinese-russian-killer-satellites"
+    },
+    {
+      "headline": "Famine projected in three regions of South Sudan as El Ni\u00f1o deepens drought",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-famine-projected-south-sudan-el-nino-drought/"
+    },
+    {
+      "headline": "Two polar bears shot dead in Iceland after rare arrival, possibly via ice floe",
+      "source": "BBC Europe",
+      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no"
+    },
+    {
+      "headline": "Ancient 4th century BC mosaic unearthed at site where Aristotle taught Alexander the Great in Greece",
+      "source": "BBC Europe",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno"
     }
   ]
 }
