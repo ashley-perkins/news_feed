@@ -1,214 +1,190 @@
 {
-  "date": "Wednesday, December 23, 2026",
-  "daily_brief": "The day before the first scheduled Christmas ceasefire in Ukraine, Russian missile and drone strikes killed at least 10 civilians across Kyiv, Zaporizhzhia, and Dnipro, with Ukrainian President Zelensky condemning the attacks as deliberate targeting of civilians [BBC, The Hindu, Globe and Mail]. In Florida, US President Donald Trump and Israeli Prime Minister Gadi Eisenkot held their first face-to-face meeting at Mar-a-Lago, with Trump stating there are 'no immediate plans' for further military action against Iran, while Eisenkot warned Tehran of consequences should it pursue non-conventional weapons [BBC, RFI, Al Jazeera]. The Trump administration's decision to sell the historic American Red Cross headquarters to the Trump Presidential Library Foundation for $25 million has drawn sharp criticism from Democrats who call it 'corrupt self-dealing,' though Trump now says more talks are needed [BBC, Al Jazeera]. Hollywood mourned the death of Clint Eastwood at 96, with tributes pouring in from Cannes Film Festival leadership and industry figures celebrating his seven-decade career [France 24, RFI, The Hindu]. Meanwhile, the US Department of Homeland Security ordered Somali refugees without permanent residence to leave by February 15 or face deportation, affecting approximately 4,400 individuals [The Guardian].",
+  "date": "Thursday, December 24, 2026",
+  "daily_brief": "Christmas Eve brings a fragile 48-hour ceasefire between Ukraine and Russia, following a devastating Russian aerial bombardment that killed at least 16 people [BBC, Financial Times, Globe and Mail]. Ukraine and six European allies are calling for the truce to extend continuously through Orthodox Christmas on January 8, though the Kremlin has not committed to prolonging it. In a significant development for global trade, the US and China agreed to extend their tariff truce by six months, with Treasury Secretary Bessent describing relations as 'the strongest' ever following four meetings with President Xi [BBC]. SpaceX confirmed it had imposed speed restrictions on Starlink services in Ukraine since October, alleging Kyiv violated contract terms by using the satellite network for drone warfare\u2014a move that coincided with escalating Russian attacks [BBC]. In technology and privacy news, a Dutch court banned Meta from selling its AI-powered smart glasses in the Netherlands over insufficient privacy protections, ordering potential fines of \u20ac100,000 per day for non-compliance [BBC]. Meanwhile, severe winter weather continues to disrupt US holiday travel, with over 10,000 flights delayed and hundreds cancelled as blizzards, flooding, and high winds affect dozens of states [BBC, France 24, Globe and Mail].",
   "top_stories": [
     {
-      "headline": "Russian Strikes Kill At Least 10 Civilians Hours Before Christmas Ceasefire in Ukraine",
+      "headline": "Ukraine and European Allies Push for Extended Christmas Ceasefire as 48-Hour Truce Takes Hold",
       "category": "Conflict",
       "bullets": [
-        "Russian missile and drone attacks struck Kyiv, Zaporizhzhia, and Dnipro overnight, killing at least 10 people and injuring more than two dozen",
-        "In Zaporizhzhia, seven people died including a mother and her two daughters aged 11 and 13 when a drone hit an apartment building",
-        "The attacks came hours before the first of three planned 48-hour ceasefires set to begin Wednesday night",
-        "Ukrainian President Zelensky condemned the strikes as deliberate targeting of civilians ahead of Christmas, while Russia's Defense Ministry claimed to have shot down over 850 Ukrainian drones"
+        "A 48-hour Christmas ceasefire between Ukraine and Russia began at 23:00 local time on December 24, following heavy Russian bombardment that killed at least 16 people in Kyiv, Zaporizhzhia, and Dnipro",
+        "Ukraine, the UK, France, Germany, Italy, Poland, and the European Commission jointly called for the three planned 48-hour truces to become one continuous ceasefire through Orthodox Christmas on January 8",
+        "The Kremlin has not agreed to extend the truce beyond the originally brokered periods; this is the first of three ceasefires arranged by the US earlier this month",
+        "Both sides have reported minor violations, though the ceasefire appears to be largely holding"
       ],
       "sources": [
         {
           "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Detailed factual reporting with direct quotes from Ukrainian officials",
-          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Emphasized civilian impact and Ukrainian perspectives on the truce",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Similar factual coverage, emphasized ceasefire timing",
-          "url": "https://www.thehindu.com/news/international/who-chief-says-violence-could-prolong-congos-ebola-outbreak-until-vaccines-treatments-are-ready/article71841006.ece"
+          "name": "BBC Europe",
+          "lean": "Center",
+          "framing_note": "Focused on the preceding bombardment and civilian reactions",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Financial Times",
+          "lean": "Center-Right",
+          "framing_note": "Noted both sides reporting violations, credited Trump for brokering the truce",
+          "url": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1"
         },
         {
           "name": "Globe and Mail",
           "lean": "Center",
-          "framing_note": "Focused on civilian casualties, particularly the family killed in Zaporizhzhia",
-          "url": "https://www.theglobeandmail.com/world/video-trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new/"
-        },
-        {
-          "name": "France 24",
-          "lean": "Center",
-          "framing_note": "Video coverage, limited text details available",
-          "url": "https://www.france24.com/en/video/20261223-spain-s-el-gordo-lottery-awards-%E2%82%AC2-9-billion"
-        }
-      ]
-    },
-    {
-      "headline": "Trump and Eisenkot Signal No Immediate Plans for Further Iran Military Action After Mar-a-Lago Talks",
-      "category": "Geopolitics",
-      "bullets": [
-        "US President Trump hosted Israeli PM Gadi Eisenkot for their first face-to-face meeting at Mar-a-Lago, Florida",
-        "Trump stated there are 'no immediate plans' for further military action against Iran, claiming Tehran is running out of oil",
-        "Eisenkot warned Iran would 'pay a very heavy price' if it resorts to chemical or other non-conventional weapons",
-        "The meeting marks a shift in US-Israel dynamics following Benjamin Netanyahu's departure, with Eisenkot calling Trump 'the best friend of Israel'"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Balanced coverage noting both leaders' statements and context of previous Iran conflict",
-          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "RFI English",
-          "lean": "Center",
-          "framing_note": "Emphasized Eisenkot's warnings to Iran and Netanyahu's last-days allegations about Iranian weapons",
-          "url": "https://www.rfi.fr/en/international/20261222-macron-meets-lebanon-s-aoun-to-chart-a-course-beyond-un-peacekeeping-mission"
-        },
-        {
-          "name": "Al Jazeera",
-          "lean": "Center-Left",
-          "framing_note": "Highlighted potential shift toward sanctions and sabotage strategy, included Iranian government denials",
-          "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss"
-        },
-        {
-          "name": "Globe and Mail",
-          "lean": "Center",
-          "framing_note": "Brief factual summary of the meeting",
-          "url": "https://www.theglobeandmail.com/world/video-trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new/"
-        }
-      ]
-    },
-    {
-      "headline": "Trump Administration Orders Somali Refugees to Self-Deport by February or Face Removal",
-      "category": "Policy",
-      "bullets": [
-        "Department of Homeland Security ordered Somali refugees without permanent residence status to leave the US by February 15, 2026",
-        "Those who comply will receive $3,000 and a free flight; those who refuse face immediate deportation",
-        "Secretary of State Marco Rubio determined approximately 4,400 Somalis admitted as refugees who lack green cards pose 'serious adverse foreign policy consequences'",
-        "The administration cited a Trump proclamation claiming 'a persistent terrorist threat emanates from Somalia's territory'"
-      ],
-      "sources": [
-        {
-          "name": "The Guardian",
-          "lean": "Center-Left",
-          "framing_note": "Noted Trump's disparaging remarks about Somali refugees, including calling them 'garbage,' and referenced earlier anti-Somali rhetoric",
-          "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods"
-        }
-      ]
-    },
-    {
-      "headline": "Sale of Red Cross Headquarters to Trump Foundation Sparks Corruption Allegations",
-      "category": "Policy",
-      "bullets": [
-        "The Trump administration's GSA agreed to sell the historic American Red Cross headquarters near the White House to the Trump Presidential Library Foundation for $25 million",
-        "The foundation is led by Eric Trump, the president's son",
-        "Democrats have vowed to block the deal, calling it 'the classic definition of corrupt self-dealing'",
-        "The Red Cross stated it was never consulted and sees no legal basis for a sale; Trump later said more talks with the organization are needed"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Detailed coverage of legal and ethical questions, included GSA statement that it followed applicable laws",
-          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "lean": "Center-Left",
-          "framing_note": "Emphasized backlash and characterized it as attempt to transfer federal property to private hands",
-          "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "headline": "Hollywood Legend Clint Eastwood Dies at 96",
-      "category": "Society",
-      "bullets": [
-        "Oscar-winning actor and director Clint Eastwood died peacefully at his ranch in Carmel, California on December 22, 2026",
-        "Cannes Film Festival chief Thierry Fr\u00e9maux praised Eastwood as 'a bridge between classic Hollywood cinema and modern cinema'",
-        "Eastwood's career spanned more than seven decades, from Westerns to acclaimed dramas, winning multiple Academy Awards",
-        "Tributes poured in from directors and actors including Steven Spielberg and Arnold Schwarzenegger"
-      ],
-      "sources": [
-        {
-          "name": "France 24",
-          "lean": "Center",
-          "framing_note": "Brief announcement of death",
-          "url": "https://www.france24.com/en/video/20261223-spain-s-el-gordo-lottery-awards-%E2%82%AC2-9-billion"
-        },
-        {
-          "name": "RFI English",
-          "lean": "Center",
-          "framing_note": "Emphasized Cannes Film Festival tributes and Fr\u00e9maux's detailed appreciation",
-          "url": "https://www.rfi.fr/en/international/20261222-macron-meets-lebanon-s-aoun-to-chart-a-course-beyond-un-peacekeeping-mission"
-        },
-        {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Personal reflection on generational impact, particularly for Gen X viewers",
-          "url": "https://www.thehindu.com/news/international/who-chief-says-violence-could-prolong-congos-ebola-outbreak-until-vaccines-treatments-are-ready/article71841006.ece"
-        },
-        {
-          "name": "Globe and Mail",
-          "lean": "Center",
-          "framing_note": "Brief factual announcement",
-          "url": "https://www.theglobeandmail.com/world/video-trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new/"
+          "framing_note": "Highlighted European leaders' call for continuous ceasefire",
+          "url": "https://www.theglobeandmail.com/world/article-us-weather-christmas-travel-flight-delays-rain-snow/"
         },
         {
           "name": "Le Monde",
           "lean": "Center-Left",
-          "framing_note": "Article title referenced but content unavailable due to technical issues",
-          "url": "https://www.lemonde.fr/en/opinion/article/2026/12/23/vladimir-putin-a-dialogue-of-deception-with-russians-and-g20-counterparts_6810791_23.html"
+          "framing_note": "Article title focused on Russian bombardment preceding the truce",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/24/mark-carney-2026-the-year-canada-s-prime-minister-earned-international-recognition_6811708_4.html"
+        }
+      ]
+    },
+    {
+      "headline": "US and China Extend Trade Truce by Six Months, Averting January Tariff Escalation",
+      "category": "Economics",
+      "bullets": [
+        "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the six-month extension, citing efforts to 'restore critical industries' while avoiding economic disruption",
+        "The extension follows consensus reached between Trump and Xi Jinping at their recent Miami meeting; the original truce was set to expire January 10",
+        "Bessent described the US-China relationship as 'the strongest it has ever been' following four meetings with President Xi",
+        "The decision comes as Trump weighs approval of a bipartisan law to tighten restrictions on US semiconductor exports to China"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Balanced coverage noting both US and Chinese statements on the agreement",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "SpaceX Confirms It Restricted Starlink Speeds in Ukraine Over Alleged Drone Warfare Violations",
+      "category": "Technology",
+      "bullets": [
+        "SpaceX confirmed it imposed speed limits on its satellite internet services in Ukraine beginning in October, alleging 'extensive' and 'unauthorized' drone use violated contract terms",
+        "Restrictions affected both civilian Starlink and military-grade Starshield services overseen by the US military; limitations remain in place in Russian-occupied Ukrainian territories",
+        "Ukraine states the restrictions came without warning and coincided with significant escalation in Russian aerial attacks; SpaceX and the White House have made conflicting statements about responsibility",
+        "President Zelensky said restrictions were imposed systematically; Ukraine has requested clarity from both SpaceX and the US military"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Presented both SpaceX justification and Ukrainian concerns about timing",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC Europe",
+          "lean": "Center",
+          "framing_note": "Same coverage as BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Dutch Court Bans Sale of Meta Smart Glasses Over Privacy Violations",
+      "category": "Technology",
+      "bullets": [
+        "Amsterdam District Court ordered Meta to immediately stop selling its AI-powered smart glasses in the Netherlands, citing insufficient privacy safeguards for protecting others' privacy",
+        "Starting January 18, Meta faces potential fines of \u20ac100,000 per day for non-compliance, up to a cap of \u20ac10 million",
+        "The ruling also bans Meta from using videos of Dutch residents to train AI; Meta announced it would appeal the interim decision",
+        "The case was brought by consumer association Consumentenbond and rights groups Offlimits and The Firewall; this represents one of the toughest restrictions on the product globally"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Balanced presentation of court ruling and Meta's response claiming compliance with GDPR",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Severe Winter Weather Disrupts US Holiday Travel with Thousands of Flight Delays",
+      "category": "Society",
+      "bullets": [
+        "Over 10,000 flights were delayed and more than 400 cancelled by Wednesday night as storms affected dozens of US states",
+        "Blizzards hit central US states including Minnesota, Wisconsin, and Iowa; a tornado struck Texas; flash flooding affected the Deep South",
+        "Heavy rain and flooding warnings are in place for the Northeast and Pacific Northwest through Christmas Day",
+        "Major airlines including American, Southwest, Delta, and JetBlue offered passengers options to change or cancel flights"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Comprehensive coverage of regional weather impacts and traveler experiences",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": "Brief video coverage of national disruption",
+          "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence"
+        },
+        {
+          "name": "Globe and Mail",
+          "lean": "Center",
+          "framing_note": "Focused on flight delay statistics",
+          "url": "https://www.theglobeandmail.com/world/article-us-weather-christmas-travel-flight-delays-rain-snow/"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "Pakistan launches airstrikes in Afghanistan killing at least 19, Taliban claims mostly women and children among dead",
-      "source": "The Hindu, Al Jazeera",
-      "url": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece"
+      "headline": "US federal judge temporarily blocks Trump administration from deporting over 4,400 Somali refugees admitted to the US",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
     },
     {
-      "headline": "Serbia's student movement selects economist Dejan \u0160o\u0161ki\u0107 as PM-designate eight weeks after ousting Vu\u010di\u0107",
-      "source": "BBC World",
+      "headline": "Finland shoots down unidentified aerial object that crossed its eastern border with Russia, first such incident since World War Two",
+      "source": "BBC Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+    },
+    {
+      "headline": "Suicide bomber kills at least 27 people at funeral in Pakistan's Khyber district",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022"
+    },
+    {
+      "headline": "Imperial Brands board backs $38 billion takeover proposal from Japan Tobacco and Altria Group",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria"
+    },
+    {
+      "headline": "Turkiye begins transferring ownership of Russian S-400 missile systems as it seeks to remove obstacle to US F-35 purchase",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems"
+    },
+    {
+      "headline": "Former UK Defence Secretary Ben Wallace charged with terrorism by Russian military court in absentia",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0"
+    },
+    {
+      "headline": "Serbia's student movement selects economist Dejan \u0160o\u0161ki\u0107 as prime minister-designate eight weeks after ousting Vu\u010di\u0107",
+      "source": "BBC Europe",
       "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o"
     },
     {
-      "headline": "Deadly mudslides in Peru kill at least 31 as country faces record El Ni\u00f1o conditions",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo"
-    },
-    {
-      "headline": "France extends winter sales by one week to help retailers impacted by cost-of-living protests",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/france/20261223-france-extends-winter-sales-to-offset-losses-disruption-caused-by-protests"
-    },
-    {
-      "headline": "Georgia's sudden surrogacy ban leaves international couples scrambling to save embryos",
-      "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o"
-    },
-    {
-      "headline": "WHO chief warns violence in eastern Congo could prolong record Ebola outbreak until vaccines ready",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/who-chief-says-violence-could-prolong-congos-ebola-outbreak-until-vaccines-treatments-are-ready/article71841006.ece"
-    },
-    {
-      "headline": "Three unlinked MERS cases in China's Xinjiang region raise questions about undetected virus circulation",
+      "headline": "Three unlinked MERS cases in China's Urumqi raise concerns about possible undetected virus circulation",
       "source": "RNZ",
       "url": "https://www.rnz.co.nz/news/world/3325621/china-s-mers-cases-everything-we-know-so-far"
     },
     {
-      "headline": "Hezbollah blocks roads and protests intensify in Beirut as Macron visits Lebanon to discuss post-UNIFIL security",
-      "source": "Financial Times, RFI English",
-      "url": "https://www.ft.com/content/4ce136a0-2c9f-4519-9ffa-b7156afd94d0"
+      "headline": "UN announces $60 million emergency plan for Haiti as 340,000 people need urgent assistance amid anti-gang offensive",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/international/20261224-hundreds-of-thousands-in-haiti-displaced-by-gang-violence-need-urgent-assistance"
     },
     {
-      "headline": "Storm Diane batters Spain and Portugal with 21-meter waves and 156km/h winds",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods"
-    },
-    {
-      "headline": "Ancient 3.7-billion-year-old continental core in Botswana shows signs of cracking, challenging plate tectonics theory",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
+      "headline": "France moves 2027 presidential election dates to April 11 and 25 to avoid May Day complications",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/france/20261223-france-s-2027-presidential-election-date-moved-to-before-may-day-protests"
     }
   ]
 }
