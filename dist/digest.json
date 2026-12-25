@@ -1,190 +1,185 @@
 {
-  "date": "Thursday, December 24, 2026",
-  "daily_brief": "Christmas Eve brings a fragile 48-hour ceasefire between Ukraine and Russia, following a devastating Russian aerial bombardment that killed at least 16 people [BBC, Financial Times, Globe and Mail]. Ukraine and six European allies are calling for the truce to extend continuously through Orthodox Christmas on January 8, though the Kremlin has not committed to prolonging it. In a significant development for global trade, the US and China agreed to extend their tariff truce by six months, with Treasury Secretary Bessent describing relations as 'the strongest' ever following four meetings with President Xi [BBC]. SpaceX confirmed it had imposed speed restrictions on Starlink services in Ukraine since October, alleging Kyiv violated contract terms by using the satellite network for drone warfare\u2014a move that coincided with escalating Russian attacks [BBC]. In technology and privacy news, a Dutch court banned Meta from selling its AI-powered smart glasses in the Netherlands over insufficient privacy protections, ordering potential fines of \u20ac100,000 per day for non-compliance [BBC]. Meanwhile, severe winter weather continues to disrupt US holiday travel, with over 10,000 flights delayed and hundreds cancelled as blizzards, flooding, and high winds affect dozens of states [BBC, France 24, Globe and Mail].",
+  "date": "Friday, December 25, 2026",
+  "daily_brief": "Christmas Day 2026 brings a fragile pause to the Ukraine conflict, as a US-brokered 48-hour ceasefire largely holds despite mutual accusations of violations\u2014Russia claims over 3,000 Ukrainian breaches while Ukraine reports roughly 500 Russian violations [BBC, RFI, France 24]. The Kremlin has rejected European calls to extend the truce into a continuous two-week ceasefire, with spokesman Dmitry Peskov affirming Russia will only honor the three agreed short truces [BBC Europe]. Pope Leo XIV used his traditional Christmas blessing to pray for civilians in Gaza, Sudan, and Ukraine, while warning of AI's 'increasingly complex and urgent' challenges to human dignity [RFI, The Hindu]. In Africa, catastrophic flooding in Kinshasa has killed at least 115 people since Monday, with authorities warning of continued heavy rains through February [France 24]. The Trump administration's directive ordering Somali refugees to self-deport by February 15 or face removal has been temporarily blocked by a federal judge in Boston until January 8 [The Guardian, Al Jazeera]. Meanwhile, China has warned of 'resolute countermeasures' if President Trump signs the Export Controls Modernisation Act further restricting Beijing's access to advanced computing chips [The Hindu].",
   "top_stories": [
     {
-      "headline": "Ukraine and European Allies Push for Extended Christmas Ceasefire as 48-Hour Truce Takes Hold",
+      "headline": "Ukraine-Russia Christmas Ceasefire Largely Holds Despite Mutual Violation Claims; Kremlin Rejects Extension",
       "category": "Conflict",
       "bullets": [
-        "A 48-hour Christmas ceasefire between Ukraine and Russia began at 23:00 local time on December 24, following heavy Russian bombardment that killed at least 16 people in Kyiv, Zaporizhzhia, and Dnipro",
-        "Ukraine, the UK, France, Germany, Italy, Poland, and the European Commission jointly called for the three planned 48-hour truces to become one continuous ceasefire through Orthodox Christmas on January 8",
-        "The Kremlin has not agreed to extend the truce beyond the originally brokered periods; this is the first of three ceasefires arranged by the US earlier this month",
-        "Both sides have reported minor violations, though the ceasefire appears to be largely holding"
+        "The US-brokered 48-hour Christmas ceasefire began at 21:00 GMT on December 23, with both Zelensky and Putin initially confirming it was holding in most sectors",
+        "Russia's Defense Ministry claimed 3,210 Ukrainian violations including drone attacks and artillery fire, while Ukraine's General Staff reported over 500 Russian violations",
+        "European allies including UK, France, Germany, Italy, and Poland called for an extended 'full and continuous ceasefire' until Orthodox Christmas on January 7",
+        "Kremlin spokesman Dmitry Peskov rejected extension calls, stating Russia will only adhere to the three separate two-day truces as originally agreed"
       ],
       "sources": [
         {
           "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Emphasized civilian impact and Ukrainian perspectives on the truce",
-          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Emphasized truce largely holding and focused on diplomatic efforts for extension",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "BBC Europe",
           "lean": "Center",
-          "framing_note": "Focused on the preceding bombardment and civilian reactions",
-          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Highlighted Kremlin's dismissal of extension calls",
+          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Financial Times",
-          "lean": "Center-Right",
-          "framing_note": "Noted both sides reporting violations, credited Trump for brokering the truce",
-          "url": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1"
-        },
-        {
-          "name": "Globe and Mail",
+          "name": "RFI English",
           "lean": "Center",
-          "framing_note": "Highlighted European leaders' call for continuous ceasefire",
-          "url": "https://www.theglobeandmail.com/world/article-us-weather-christmas-travel-flight-delays-rain-snow/"
-        },
-        {
-          "name": "Le Monde",
-          "lean": "Center-Left",
-          "framing_note": "Article title focused on Russian bombardment preceding the truce",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/24/mark-carney-2026-the-year-canada-s-prime-minister-earned-international-recognition_6811708_4.html"
-        }
-      ]
-    },
-    {
-      "headline": "US and China Extend Trade Truce by Six Months, Averting January Tariff Escalation",
-      "category": "Economics",
-      "bullets": [
-        "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the six-month extension, citing efforts to 'restore critical industries' while avoiding economic disruption",
-        "The extension follows consensus reached between Trump and Xi Jinping at their recent Miami meeting; the original truce was set to expire January 10",
-        "Bessent described the US-China relationship as 'the strongest it has ever been' following four meetings with President Xi",
-        "The decision comes as Trump weighs approval of a bipartisan law to tighten restrictions on US semiconductor exports to China"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Balanced coverage noting both US and Chinese statements on the agreement",
-          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "headline": "SpaceX Confirms It Restricted Starlink Speeds in Ukraine Over Alleged Drone Warfare Violations",
-      "category": "Technology",
-      "bullets": [
-        "SpaceX confirmed it imposed speed limits on its satellite internet services in Ukraine beginning in October, alleging 'extensive' and 'unauthorized' drone use violated contract terms",
-        "Restrictions affected both civilian Starlink and military-grade Starshield services overseen by the US military; limitations remain in place in Russian-occupied Ukrainian territories",
-        "Ukraine states the restrictions came without warning and coincided with significant escalation in Russian aerial attacks; SpaceX and the White House have made conflicting statements about responsibility",
-        "President Zelensky said restrictions were imposed systematically; Ukraine has requested clarity from both SpaceX and the US military"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Presented both SpaceX justification and Ukrainian concerns about timing",
-          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC Europe",
-          "lean": "Center",
-          "framing_note": "Same coverage as BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "headline": "Dutch Court Bans Sale of Meta Smart Glasses Over Privacy Violations",
-      "category": "Technology",
-      "bullets": [
-        "Amsterdam District Court ordered Meta to immediately stop selling its AI-powered smart glasses in the Netherlands, citing insufficient privacy safeguards for protecting others' privacy",
-        "Starting January 18, Meta faces potential fines of \u20ac100,000 per day for non-compliance, up to a cap of \u20ac10 million",
-        "The ruling also bans Meta from using videos of Dutch residents to train AI; Meta announced it would appeal the interim decision",
-        "The case was brought by consumer association Consumentenbond and rights groups Offlimits and The Firewall; this represents one of the toughest restrictions on the product globally"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Balanced presentation of court ruling and Meta's response claiming compliance with GDPR",
-          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "headline": "Severe Winter Weather Disrupts US Holiday Travel with Thousands of Flight Delays",
-      "category": "Society",
-      "bullets": [
-        "Over 10,000 flights were delayed and more than 400 cancelled by Wednesday night as storms affected dozens of US states",
-        "Blizzards hit central US states including Minnesota, Wisconsin, and Iowa; a tornado struck Texas; flash flooding affected the Deep South",
-        "Heavy rain and flooding warnings are in place for the Northeast and Pacific Northwest through Christmas Day",
-        "Major airlines including American, Southwest, Delta, and JetBlue offered passengers options to change or cancel flights"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Comprehensive coverage of regional weather impacts and traveler experiences",
-          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Focused on mutual accusations and breakdown of trust",
+          "url": "https://www.rfi.fr/en/international/20261225-macron-calls-on-iranian-president-to-stop-hostile-actions-against-france"
         },
         {
           "name": "France 24",
           "lean": "Center",
-          "framing_note": "Brief video coverage of national disruption",
-          "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence"
+          "framing_note": "Brief video coverage of blame trading",
+          "url": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities"
+        }
+      ]
+    },
+    {
+      "headline": "Federal Judge Temporarily Blocks Trump Administration's Somali Refugee Deportation Order",
+      "category": "Policy",
+      "bullets": [
+        "US District Judge Myong Joun in Boston halted the deportation directive until January 8 while considering a legal challenge",
+        "The Department of Homeland Security had ordered approximately 4,400 Somali refugees without green cards to self-deport by February 15 or face removal, offering $3,000 for voluntary departure",
+        "Secretary of State Marco Rubio determined the refugees posed 'serious adverse foreign policy consequences' citing terrorist threats from Somalia",
+        "Three advocacy groups filed suit arguing the directive violates refugees' due process and equal protection rights under the law"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "Center-Left",
+          "framing_note": "Emphasized criticism from immigrant advocacy groups and characterized Trump's rhetoric as 'vitriol'",
+          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies"
         },
         {
-          "name": "Globe and Mail",
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Focused on legal relief options still available to refugees",
+          "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Deadly Flooding in Kinshasa Kills at Least 115, Displaces Thousands",
+      "category": "Climate",
+      "bullets": [
+        "Days of flooding in DR Congo's capital since December 23 have killed at least 115 people, with 81 deaths occurring in the most recent 24-hour period",
+        "At least 5,600 households have been affected and 12 people remain missing",
+        "Kinshasa Governor Daniel Bumba cited collapsing walls, landslides, and overflowing rivers as primary causes",
+        "The national meteorology agency warned heavy rains are expected to continue until at least February"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
           "lean": "Center",
-          "framing_note": "Focused on flight delay statistics",
-          "url": "https://www.theglobeandmail.com/world/article-us-weather-christmas-travel-flight-delays-rain-snow/"
+          "framing_note": "Provided detailed casualty figures and official government statements",
+          "url": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities"
+        },
+        {
+          "name": "Le Monde",
+          "lean": "Center-Left",
+          "framing_note": "Article title referenced but content unavailable",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/25/inside-ukraine-s-tuzly-lagoons-national-park-where-nature-bears-the-scars-of-war_6812401_4.html"
+        }
+      ]
+    },
+    {
+      "headline": "Pope Leo XIV's Christmas Message Addresses Global Conflicts and AI Challenges",
+      "category": "Society",
+      "bullets": [
+        "Pope Leo XIV prayed for civilian victims in Gaza, Sudan, and Ukraine during his traditional Christmas blessing in St. Peter's Square",
+        "The pope described the wars in Ukraine and Sudan as evidence of humanity's 'resistant darkness' and noted 'insufficient humanitarian aid' reaching Gaza",
+        "In his Christmas mass homily, the first American pope warned of 'increasingly complex and urgent' challenges posed by artificial intelligence",
+        "Pope Leo contrasted the vulnerability of the infant Jesus with contemporary culture that 'exalts efficiency and individual success' over human dignity"
+      ],
+      "sources": [
+        {
+          "name": "RFI English",
+          "lean": "Center",
+          "framing_note": "Balanced coverage of both conflict references and AI concerns",
+          "url": "https://www.rfi.fr/en/international/20261225-macron-calls-on-iranian-president-to-stop-hostile-actions-against-france"
+        },
+        {
+          "name": "The Hindu",
+          "lean": "Center-Left",
+          "framing_note": "Emphasized AI challenges and connected to pope's earlier encyclical on the topic",
+          "url": "https://www.thehindu.com/news/international/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/article71856190.ece"
+        },
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": "Brief video summary focused on humanitarian themes",
+          "url": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities"
+        }
+      ]
+    },
+    {
+      "headline": "China Warns of 'Resolute Countermeasures' If Trump Signs Chip Export Controls Bill",
+      "category": "Geopolitics",
+      "bullets": [
+        "Trump confirmed on December 24 he will sign the Export Controls Modernisation Act unanimously passed by Congress to further restrict China's access to advanced computing chips",
+        "Chinese Foreign Ministry spokesperson Guo Jiakun called the legislation a 'serious departure' from understandings reached between Trump and Xi Jinping",
+        "China warned the bill would destabilize global semiconductor supply chains and 'thwart global AI cooperation'",
+        "Beijing urged the US to 'stop politicizing and weaponizing economic, trade and technological issues'"
+      ],
+      "sources": [
+        {
+          "name": "The Hindu",
+          "lean": "Center-Left",
+          "framing_note": "Provided detailed Chinese government response and emphasized bilateral tensions",
+          "url": "https://www.thehindu.com/news/international/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/article71856190.ece"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "US federal judge temporarily blocks Trump administration from deporting over 4,400 Somali refugees admitted to the US",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
-    },
-    {
-      "headline": "Finland shoots down unidentified aerial object that crossed its eastern border with Russia, first such incident since World War Two",
+      "headline": "Netherlands court bans sale of Meta smart glasses over privacy concerns, orders halt to using Dutch residents' videos for AI training",
       "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
     },
     {
-      "headline": "Suicide bomber kills at least 27 people at funeral in Pakistan's Khyber district",
-      "source": "ABC Australia",
-      "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022"
+      "headline": "SpaceX confirms it imposed speed limits on Starlink services in Ukraine since October, alleging Kyiv violated contract terms through drone warfare use",
+      "source": "BBC Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
     },
     {
-      "headline": "Imperial Brands board backs $38 billion takeover proposal from Japan Tobacco and Altria Group",
+      "headline": "Suicide bombing at funeral in Pakistan's Khyber Pakhtunkhwa province kills at least 19 people and wounds more than 50",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"
+    },
+    {
+      "headline": "France accuses Iran of cyberattacks on supermarket refrigeration systems; Macron demands end to 'hostile actions' in call with Iranian president",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/international/20261225-macron-calls-on-iranian-president-to-stop-hostile-actions-against-france"
+    },
+    {
+      "headline": "Bangladesh on high alert as ousted PM Sheikh Hasina's spokesperson confirms plan to return by December 27 remains unchanged",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/bangladesh-on-high-alert-as-hasinas-return-deadline-nears/article71856186.ece"
+    },
+    {
+      "headline": "Canadian central bank confirms surge in cash withdrawals following government warning to keep cash on hand amid cyber-attack concerns",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"
+    },
+    {
+      "headline": "Historic Paris department store BHV announces closure after 170 years as takeover talks fail",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/france/20261225-historic-paris-department-store-bhv-to-close-after-takeover-talks-fail"
+    },
+    {
+      "headline": "Israeli President Herzog signals new government under PM Eisenkot will work to repair ties with European and Arab nations",
       "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria"
+      "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states"
     },
     {
-      "headline": "Turkiye begins transferring ownership of Russian S-400 missile systems as it seeks to remove obstacle to US F-35 purchase",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems"
-    },
-    {
-      "headline": "Former UK Defence Secretary Ben Wallace charged with terrorism by Russian military court in absentia",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0"
-    },
-    {
-      "headline": "Serbia's student movement selects economist Dejan \u0160o\u0161ki\u0107 as prime minister-designate eight weeks after ousting Vu\u010di\u0107",
-      "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o"
-    },
-    {
-      "headline": "Three unlinked MERS cases in China's Urumqi raise concerns about possible undetected virus circulation",
-      "source": "RNZ",
-      "url": "https://www.rnz.co.nz/news/world/3325621/china-s-mers-cases-everything-we-know-so-far"
-    },
-    {
-      "headline": "UN announces $60 million emergency plan for Haiti as 340,000 people need urgent assistance amid anti-gang offensive",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/international/20261224-hundreds-of-thousands-in-haiti-displaced-by-gang-violence-need-urgent-assistance"
-    },
-    {
-      "headline": "France moves 2027 presidential election dates to April 11 and 25 to avoid May Day complications",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/france/20261223-france-s-2027-presidential-election-date-moved-to-before-may-day-protests"
+      "headline": "Christmas Eve storms across eastern US cancel over 1,200 flights and leave 185,000 customers without power",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o"
     }
   ]
 }
