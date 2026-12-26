@@ -1,185 +1,220 @@
 {
-  "date": "Friday, December 25, 2026",
-  "daily_brief": "Christmas Day 2026 brings a fragile pause to the Ukraine conflict, as a US-brokered 48-hour ceasefire largely holds despite mutual accusations of violations\u2014Russia claims over 3,000 Ukrainian breaches while Ukraine reports roughly 500 Russian violations [BBC, RFI, France 24]. The Kremlin has rejected European calls to extend the truce into a continuous two-week ceasefire, with spokesman Dmitry Peskov affirming Russia will only honor the three agreed short truces [BBC Europe]. Pope Leo XIV used his traditional Christmas blessing to pray for civilians in Gaza, Sudan, and Ukraine, while warning of AI's 'increasingly complex and urgent' challenges to human dignity [RFI, The Hindu]. In Africa, catastrophic flooding in Kinshasa has killed at least 115 people since Monday, with authorities warning of continued heavy rains through February [France 24]. The Trump administration's directive ordering Somali refugees to self-deport by February 15 or face removal has been temporarily blocked by a federal judge in Boston until January 8 [The Guardian, Al Jazeera]. Meanwhile, China has warned of 'resolute countermeasures' if President Trump signs the Export Controls Modernisation Act further restricting Beijing's access to advanced computing chips [The Hindu].",
+  "date": "Saturday, December 26, 2026",
+  "daily_brief": "The day after Christmas saw an immediate resumption of hostilities in Ukraine, with Russian ballistic missiles striking Kyiv within minutes of the Christmas ceasefire's expiration, killing at least one person and disrupting water supply to large portions of the capital [BBC, Financial Times, ABC Australia]. In Africa, two crises deepened: Boko Haram militants killed 56 Chadian soldiers in one of the deadliest attacks on the country's military in recent years [BBC, The Guardian, RFI], while the Ebola outbreak in DR Congo surpassed 7,000 deaths with a case fatality rate exceeding 50 percent [France 24, Al Jazeera]. Tensions between the United States and Cuba escalated as a US Navy warship was spotted 12 kilometers off the Cuban coast amid ongoing military exercises and President Trump's statements about potential military action [France 24, Globe and Mail]. Bangladesh braced for potential unrest as supporters of ousted Prime Minister Sheikh Hasina rallied ahead of her announced return on Monday, despite facing a death sentence [BBC, Al Jazeera, The Hindu]. Pope Leo XIV used his Christmas blessing to call for global conscience on conflicts in Gaza, Ukraine, and Sudan while warning about artificial intelligence risks [BBC, ABC Australia].",
   "top_stories": [
     {
-      "headline": "Ukraine-Russia Christmas Ceasefire Largely Holds Despite Mutual Violation Claims; Kremlin Rejects Extension",
+      "headline": "Russia Resumes Strikes on Kyiv Minutes After Christmas Ceasefire Expires",
       "category": "Conflict",
       "bullets": [
-        "The US-brokered 48-hour Christmas ceasefire began at 21:00 GMT on December 23, with both Zelensky and Putin initially confirming it was holding in most sectors",
-        "Russia's Defense Ministry claimed 3,210 Ukrainian violations including drone attacks and artillery fire, while Ukraine's General Staff reported over 500 Russian violations",
-        "European allies including UK, France, Germany, Italy, and Poland called for an extended 'full and continuous ceasefire' until Orthodox Christmas on January 7",
-        "Kremlin spokesman Dmitry Peskov rejected extension calls, stating Russia will only adhere to the three separate two-day truces as originally agreed"
+        "Russian ballistic missiles struck Kyiv within minutes of the 48-hour Christmas ceasefire ending at 23:00 local time on Friday, killing at least one person and injuring 14 others",
+        "The strikes knocked out water supply to residents on Kyiv's east bank of the Dnipro River and damaged infrastructure, a high-rise building, and an educational institution",
+        "Russia's defence ministry reported intercepting 87 Ukrainian drones; Ukraine claimed it downed 56 of 73 incoming Russian drones",
+        "Two additional 48-hour ceasefires are scheduled for New Year (Dec 31-Jan 2) and Orthodox Christmas (Jan 6-8), though Moscow rejected Ukrainian proposals to extend the truces"
       ],
       "sources": [
         {
           "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Emphasized truce largely holding and focused on diplomatic efforts for extension",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+          "framing_note": "Emphasized Ukrainian civilian impact and Moscow's refusal to extend ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "BBC Europe",
-          "lean": "Center",
-          "framing_note": "Highlighted Kremlin's dismissal of extension calls",
-          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
+          "name": "Financial Times",
+          "lean": "Center-Right",
+          "framing_note": "Brief factual coverage focusing on casualties and infrastructure damage",
+          "url": "https://www.ft.com/content/415345c1-1b64-4086-8c7e-31fe4fdd7f81?syn-25a6b1a6=1"
         },
         {
-          "name": "RFI English",
+          "name": "ABC Australia",
           "lean": "Center",
-          "framing_note": "Focused on mutual accusations and breakdown of trust",
-          "url": "https://www.rfi.fr/en/international/20261225-macron-calls-on-iranian-president-to-stop-hostile-actions-against-france"
+          "framing_note": "Highlighted that attacks occurred before and after ceasefire, noting pattern",
+          "url": "https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106"
         },
         {
-          "name": "France 24",
+          "name": "Globe and Mail",
           "lean": "Center",
-          "framing_note": "Brief video coverage of blame trading",
-          "url": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities"
-        }
-      ]
-    },
-    {
-      "headline": "Federal Judge Temporarily Blocks Trump Administration's Somali Refugee Deportation Order",
-      "category": "Policy",
-      "bullets": [
-        "US District Judge Myong Joun in Boston halted the deportation directive until January 8 while considering a legal challenge",
-        "The Department of Homeland Security had ordered approximately 4,400 Somali refugees without green cards to self-deport by February 15 or face removal, offering $3,000 for voluntary departure",
-        "Secretary of State Marco Rubio determined the refugees posed 'serious adverse foreign policy consequences' citing terrorist threats from Somalia",
-        "Three advocacy groups filed suit arguing the directive violates refugees' due process and equal protection rights under the law"
-      ],
-      "sources": [
-        {
-          "name": "The Guardian",
-          "lean": "Center-Left",
-          "framing_note": "Emphasized criticism from immigrant advocacy groups and characterized Trump's rhetoric as 'vitriol'",
-          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies"
-        },
-        {
-          "name": "Al Jazeera",
-          "lean": "Center-Left",
-          "framing_note": "Focused on legal relief options still available to refugees",
-          "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "headline": "Deadly Flooding in Kinshasa Kills at Least 115, Displaces Thousands",
-      "category": "Climate",
-      "bullets": [
-        "Days of flooding in DR Congo's capital since December 23 have killed at least 115 people, with 81 deaths occurring in the most recent 24-hour period",
-        "At least 5,600 households have been affected and 12 people remain missing",
-        "Kinshasa Governor Daniel Bumba cited collapsing walls, landslides, and overflowing rivers as primary causes",
-        "The national meteorology agency warned heavy rains are expected to continue until at least February"
-      ],
-      "sources": [
-        {
-          "name": "France 24",
-          "lean": "Center",
-          "framing_note": "Provided detailed casualty figures and official government statements",
-          "url": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities"
+          "framing_note": "Included context on US-backed peace efforts producing limited results",
+          "url": "https://www.theglobeandmail.com/world/article-ukraine-russia-war-accusations-of-breaking-christmas-ceasefire/"
         },
         {
           "name": "Le Monde",
           "lean": "Center-Left",
-          "framing_note": "Article title referenced but content unavailable",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/25/inside-ukraine-s-tuzly-lagoons-national-park-where-nature-bears-the-scars-of-war_6812401_4.html"
+          "framing_note": "Article referenced but content not fully available",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/26/russian-missiles-target-kyiv-an-hour-after-christmas-truce-ends_6812995_4.html"
         }
       ]
     },
     {
-      "headline": "Pope Leo XIV's Christmas Message Addresses Global Conflicts and AI Challenges",
-      "category": "Society",
+      "headline": "Boko Haram Kills 56 Chadian Soldiers in Deadliest Attack in Months",
+      "category": "Conflict",
       "bullets": [
-        "Pope Leo XIV prayed for civilian victims in Gaza, Sudan, and Ukraine during his traditional Christmas blessing in St. Peter's Square",
-        "The pope described the wars in Ukraine and Sudan as evidence of humanity's 'resistant darkness' and noted 'insufficient humanitarian aid' reaching Gaza",
-        "In his Christmas mass homily, the first American pope warned of 'increasingly complex and urgent' challenges posed by artificial intelligence",
-        "Pope Leo contrasted the vulnerability of the infant Jesus with contemporary culture that 'exalts efficiency and individual success' over human dignity"
+        "Boko Haram militants killed 56 Chadian soldiers and wounded 145 in a five-hour battle near the Niger border on Thursday",
+        "Chad's military claims more than 200 Boko Haram fighters were killed, including four senior leaders, with 79 wounded",
+        "The attack occurred in the Lake Chad region, a jihadist stronghold since 2009 that borders Nigeria, Chad, Niger, and Cameroon",
+        "French President Macron condemned the attack; Chadian President D\u00e9by visited wounded soldiers and stated attackers came from and fled back to Niger"
       ],
       "sources": [
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Factual reporting with historical context on Lake Chad violence",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "Center-Left",
+          "framing_note": "Emphasized resurgence of jihadist attacks and regional instability",
+          "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
+        },
         {
           "name": "RFI English",
           "lean": "Center",
-          "framing_note": "Balanced coverage of both conflict references and AI concerns",
-          "url": "https://www.rfi.fr/en/international/20261225-macron-calls-on-iranian-president-to-stop-hostile-actions-against-france"
-        },
-        {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Emphasized AI challenges and connected to pope's earlier encyclical on the topic",
-          "url": "https://www.thehindu.com/news/international/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/article71856190.ece"
-        },
-        {
-          "name": "France 24",
-          "lean": "Center",
-          "framing_note": "Brief video summary focused on humanitarian themes",
-          "url": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities"
+          "framing_note": "Highlighted French condemnation and D\u00e9by's reassurance to citizens",
+          "url": "https://www.rfi.fr/en/france/20261225-france-suspends-fines-payment-site-after-hackers-leak-millions-of-records"
         }
       ]
     },
     {
-      "headline": "China Warns of 'Resolute Countermeasures' If Trump Signs Chip Export Controls Bill",
-      "category": "Geopolitics",
+      "headline": "Ebola Death Toll Exceeds 7,000 in DR Congo's Worst Outbreak",
+      "category": "Society",
       "bullets": [
-        "Trump confirmed on December 24 he will sign the Export Controls Modernisation Act unanimously passed by Congress to further restrict China's access to advanced computing chips",
-        "Chinese Foreign Ministry spokesperson Guo Jiakun called the legislation a 'serious departure' from understandings reached between Trump and Xi Jinping",
-        "China warned the bill would destabilize global semiconductor supply chains and 'thwart global AI cooperation'",
-        "Beijing urged the US to 'stop politicizing and weaponizing economic, trade and technological issues'"
+        "Government data shows 7,021 deaths from nearly 14,000 confirmed cases across eight provinces since the outbreak was declared on May 15",
+        "The case fatality ratio has surpassed 50 percent nationally and exceeds 60 percent in some areas of North Kivu province",
+        "The outbreak is caused by the Bundibugyo species of Ebola, for which there is no approved vaccine or treatment",
+        "The WHO has warned that ongoing armed conflict in eastern Congo is hampering containment efforts"
       ],
       "sources": [
         {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": "Provided detailed statistics and comparison to 2014-2016 West African outbreak",
+          "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Emphasized WHO warnings about violence hampering containment",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "headline": "US Warship Spotted Off Cuban Coast as Military Tensions Escalate",
+      "category": "Geopolitics",
+      "bullets": [
+        "The USS Hershel 'Woody' Williams was filmed by cruise ship passengers 12 kilometers from Cuba's Playa Covarrubias on December 24",
+        "The sighting follows US military maritime and amphibious drills in the Caribbean, including near Guantanamo Bay",
+        "President Trump stated he would decide 'in the next couple of weeks' whether to launch military operations against Cuba",
+        "Cuba has responded by updating defense plans and stepping up military preparations; China called on the US to 'stop threatening Cuba'"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": "Detailed verification of footage and military context",
+          "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
+        },
+        {
+          "name": "Globe and Mail",
+          "lean": "Center",
+          "framing_note": "Included passenger accounts and ship tracking verification",
+          "url": "https://www.theglobeandmail.com/world/article-ukraine-russia-war-accusations-of-breaking-christmas-ceasefire/"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Highlighted China's condemnation of US threats",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Bangladesh Braces for Unrest as Ousted PM Hasina Announces Return",
+      "category": "Geopolitics",
+      "bullets": [
+        "Sheikh Hasina's Awami League party announced she will cross into Bangladesh via the Benapole-Petrapole land border on Monday despite facing a death sentence",
+        "Approximately 15,000 supporters rallied in Faridpur district, with reports of Molotov cocktails thrown and highways blocked with sandbags and fallen trees",
+        "Hasina fled to India 28 months ago after ordering a crackdown on protests that killed up to 1,400 people according to UN estimates",
+        "Bangladesh authorities have stated they will arrest Hasina upon arrival and carry out her sentence"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Included local citizen reactions expressing concern about return",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Detailed protest activities and party's call for 48-hour lockdown",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss"
+        },
+        {
+          "name": "RFI English",
+          "lean": "Center",
+          "framing_note": "Emphasized fears of violence along the border",
+          "url": "https://www.rfi.fr/en/france/20261225-france-suspends-fines-payment-site-after-hackers-leak-millions-of-records"
+        },
+        {
           "name": "The Hindu",
           "lean": "Center-Left",
-          "framing_note": "Provided detailed Chinese government response and emphasized bilateral tensions",
-          "url": "https://www.thehindu.com/news/international/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/article71856190.ece"
+          "framing_note": "Included Hasina's direct statements about her motivations for returning",
+          "url": "https://www.thehindu.com/news/international/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source/article71858951.ece"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "Netherlands court bans sale of Meta smart glasses over privacy concerns, orders halt to using Dutch residents' videos for AI training",
-      "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+      "headline": "Pope Leo XIV calls for global awakening on conflicts in Gaza, Ukraine, and Sudan in Christmas blessing, warning of AI risks",
+      "source": "BBC Europe, ABC Australia",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo"
     },
     {
-      "headline": "SpaceX confirms it imposed speed limits on Starlink services in Ukraine since October, alleging Kyiv violated contract terms through drone warfare use",
+      "headline": "SpaceX confirms it imposed speed limits on Starlink services in Ukraine over alleged unauthorized drone warfare use",
       "source": "BBC Europe",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
     },
     {
-      "headline": "Suicide bombing at funeral in Pakistan's Khyber Pakhtunkhwa province kills at least 19 people and wounds more than 50",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"
+      "headline": "Netherlands court bans Meta smart glasses sales over privacy concerns, orders halt to using Dutch residents' videos for AI training",
+      "source": "BBC Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
     },
     {
-      "headline": "France accuses Iran of cyberattacks on supermarket refrigeration systems; Macron demands end to 'hostile actions' in call with Iranian president",
+      "headline": "US federal judge temporarily blocks Trump administration from deporting more than 4,400 Somali refugees",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+    },
+    {
+      "headline": "Floods in DR Congo capital Kinshasa kill at least 115 people after four days of torrential rain",
       "source": "RFI English",
-      "url": "https://www.rfi.fr/en/international/20261225-macron-calls-on-iranian-president-to-stop-hostile-actions-against-france"
+      "url": "https://www.rfi.fr/en/africa/20261225-drc-kinshasa-floods-leave-at-least-115-dead"
     },
     {
-      "headline": "Bangladesh on high alert as ousted PM Sheikh Hasina's spokesperson confirms plan to return by December 27 remains unchanged",
+      "headline": "European food producers criticize US law allowing American farmers to use protected regional names like Parmesan and Camembert",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/international/20261226-european-food-producers-slam-us-law-threatening-protected-regional-food-names"
+    },
+    {
+      "headline": "Japan's Defense Minister Koizumi admits failures in handling soldier's death during 'private training session'",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo"
+    },
+    {
+      "headline": "Former Israeli PM Netanyahu calls for new anti-government protest one week after demonstrations turned violent",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/bangladesh-on-high-alert-as-hasinas-return-deadline-nears/article71856186.ece"
+      "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece"
     },
     {
-      "headline": "Canadian central bank confirms surge in cash withdrawals following government warning to keep cash on hand amid cyber-attack concerns",
+      "headline": "Winter storms disrupt US Christmas travel with 150,000 without power and thousands of flights delayed or cancelled",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
     },
     {
-      "headline": "Historic Paris department store BHV announces closure after 170 years as takeover talks fail",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/france/20261225-historic-paris-department-store-bhv-to-close-after-takeover-talks-fail"
-    },
-    {
-      "headline": "Israeli President Herzog signals new government under PM Eisenkot will work to repair ties with European and Arab nations",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states"
-    },
-    {
-      "headline": "Christmas Eve storms across eastern US cancel over 1,200 flights and leave 185,000 customers without power",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o"
+      "headline": "Iraqi delegation visits Tehran for talks on oil tanker attacks and efforts to bring pro-Iran armed groups under state control",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source/article71858951.ece"
     }
   ]
 }
