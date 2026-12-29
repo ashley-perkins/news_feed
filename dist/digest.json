@@ -1,230 +1,194 @@
 {
-  "date": "Monday, December 28, 2026",
-  "daily_brief": "The United States launched its first direct military strike on Cuba since 1961, with F-35 jets dropping 32 bombs on a naval shipyard and military facility in Havana that President Trump claimed housed offensive drone and missile programs [ABC Australia, BBC, Financial Times]. Cuba responded by severing all diplomatic relations with Washington and ordering American diplomats out, while declaring its forces 'fully combat-ready' [The Hindu, RFI]. The strike drew sharp international condemnation, with France's President Macron calling it a violation of international law, though some Cuban exiles in Miami celebrated [Al Jazeera, Le Monde, Globe and Mail]. In Eastern Europe, Serbia's student-led movement completed its political transformation as Radomir Sai\u010di\u0107 won the presidential election with over 80% of the vote, consolidating gains from October's parliamentary victory that ousted longtime leader Aleksandar Vu\u010di\u0107 [BBC, Globe and Mail]. Ukraine marked a milestone by conducting its first strike on Russian territory using exclusively domestically-built ballistic and cruise missiles, targeting an electronics plant in Bryansk [BBC]. Meanwhile, ousted Bangladeshi Prime Minister Sheikh Hasina was blocked from returning home at the Indian border, where she faces a death sentence for her role in a 2024 crackdown [BBC, Nikkei Asia, Financial Times].",
+  "date": "Tuesday, December 29, 2026",
+  "daily_brief": "The United States' military strikes on Cuba dominate global news coverage today, with the UN Security Council set to hold an emergency session following requests from Russia, China, and France [RFI]. Democrats in Congress are pushing a war powers resolution to block further military action after officials expressed dissatisfaction with the Trump administration's justification for the strikes [BBC]. UK Prime Minister Andy Burnham stated Britain 'can't support' the action without evidence [Financial Times, The Hindu]. In a rare diplomatic development, President Putin acknowledged responsibility for a Russian cruise missile that entered Finnish airspace, apologizing to President Stubb and attributing the incursion to a technical malfunction [BBC]. The Ukraine conflict continues with Russian attacks killing civilians in Zaporizhzhia ahead of a planned prisoner exchange of 700 detainees per side [Al Jazeera]. In South Asia, former Bangladesh Prime Minister Sheikh Hasina's failed attempt to cross at Petrapole has complicated India-Bangladesh relations [BBC, The Hindu]. Meanwhile, Serbia's student-led movement declared victory in the presidential election, with their candidate Radomir Sai\u010di\u0107 winning over 80% of the vote [BBC].",
   "top_stories": [
     {
-      "headline": "US Launches First Direct Military Strike on Cuba Since 1961, Havana Severs Diplomatic Ties",
-      "category": "Conflict",
-      "bullets": [
-        "US F-35 jets dropped 32 bombs on a naval shipyard and military facility in Havana at 3am local time, targeting what Trump described as Cuba's 'offensive drone and missile program'",
-        "Cuba confirmed the strike damaged armed forces infrastructure and injured one person, then announced it was severing all diplomatic relations with the United States",
-        "Cuban President D\u00edaz-Canel rejected US justifications as 'completely slanderous and false,' stating Cuba has no offensive weapons intended to strike US territory while declaring armed forces 'fully combat-ready'",
-        "The FAA banned US airlines from Cuban airspace and major carriers including Lufthansa and American Airlines cancelled flights to the island"
-      ],
-      "sources": [
-        {
-          "name": "ABC Australia",
-          "lean": "Center",
-          "framing_note": "Focused on operational details and Cuban military response",
-          "url": "https://www.abc.net.au/news/2026-12-28/australia-new-zealand-boxing-day-test-day-three-analysis/107540452"
-        },
-        {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Emphasized lack of independent verification of US claims and humanitarian impact of prior sanctions",
-          "url": "https://www.thehindu.com/news/international/us-cuba-relations-timeline-from-1950s-revolution-to-2026-strikes/article71864685.ece"
-        },
-        {
-          "name": "Financial Times",
-          "lean": "Center-Right",
-          "framing_note": "Framed as culmination of months-long pressure campaign",
-          "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1"
-        },
-        {
-          "name": "Al Jazeera",
-          "lean": "Center-Left",
-          "framing_note": "Highlighted timeline of US economic pressure preceding strikes",
-          "url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss"
-        },
-        {
-          "name": "RFI",
-          "lean": "Center",
-          "framing_note": "Led with Macron's condemnation and European diplomatic reactions",
-          "url": "#"
-        },
-        {
-          "name": "Globe and Mail",
-          "lean": "Center",
-          "framing_note": "Noted division among US allies in their responses",
-          "url": "https://www.theglobeandmail.com/business/article-megaspeed-charged-in-singapore-over-role-in-alleged-nvidia-chip/"
-        },
-        {
-          "name": "Nikkei Asia",
-          "lean": "Center",
-          "framing_note": "Brief factual report focused on Trump's announcement",
-          "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-s-local-soe-bond-yields-near-two-year-high"
-        }
-      ]
-    },
-    {
-      "headline": "France and International Community Condemn US Strike on Cuba as Violation of International Law",
+      "headline": "US Strikes on Cuba Spark Global Condemnation; UN Security Council to Hold Emergency Session",
       "category": "Geopolitics",
       "bullets": [
-        "French President Macron condemned the strike as 'carried out in breach of international law' and urged Washington to exercise restraint",
-        "Mexico joined France, Russia, and China in condemning the attack, while some US allies remained cautious about publicly criticizing Washington",
-        "France's foreign ministry stressed that all countries, particularly UN Security Council permanent members, must respect international law and sovereignty of other states",
-        "Some Cuban exiles in Miami took to the streets to celebrate the strikes, chanting 'Long live free Cuba'"
+        "The United States launched air strikes on a naval shipyard in Havana on December 28, with President Trump claiming the action targeted Cuban drones and missiles that posed a threat to US security",
+        "Cuba severed diplomatic ties with Washington following the strikes; thousands protested outside the US embassy in Havana",
+        "The UN Security Council will hold an emergency meeting on Tuesday following requests from Russia, China, and France; UN Secretary-General Guterres described the strikes as a 'violation of international law'",
+        "Democratic lawmakers announced plans to introduce a war powers resolution to prohibit further military hostilities against Cuba, with Senate Minority Leader Schumer stating the administration provided no evidence of a direct or imminent threat"
       ],
       "sources": [
         {
-          "name": "RFI",
+          "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Detailed French political reaction across party lines",
-          "url": "#"
+          "framing_note": "Focused on domestic US political response and Democratic opposition",
+          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Globe and Mail",
+          "name": "RFI English",
           "lean": "Center",
-          "framing_note": "Emphasized division among Western allies",
-          "url": "https://www.theglobeandmail.com/business/article-megaspeed-charged-in-singapore-over-role-in-alleged-nvidia-chip/"
+          "framing_note": "Emphasized international condemnation and UN response",
+          "url": "https://www.rfi.fr/en/international/20261228-iranians-caught-between-war-and-repression-one-year-after-mass-protests-grand-bazaar"
+        },
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": "Included eyewitness accounts from Havana residents",
+          "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes"
         },
         {
           "name": "Le Monde",
           "lean": "Center-Left",
-          "framing_note": "Focused on international reaction and historical context",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/28/taiwan-rejects-reported-remarks-from-trump-on-an-inevitable-chinese-invasion_6814645_4.html"
+          "framing_note": "Headlines characterized action as 'unacceptable coup de force' and 'strategic misadventure'",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/29/europe-reacts-carefully-to-cuba-strikes-as-russia-and-china-seize-the-moment_6815305_4.html"
         },
         {
-          "name": "Al Jazeera",
+          "name": "The Hindu",
           "lean": "Center-Left",
-          "framing_note": "Contrasted international condemnation with Miami celebrations",
-          "url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "headline": "Serbia's Student Movement Wins Presidency in Landslide as Sai\u010di\u0107 Takes Over 80% of Vote",
-      "category": "Society",
-      "bullets": [
-        "Radomir Sai\u010di\u0107, backed by the Student List movement, won between 83.7% and 86.6% of the vote according to preliminary results",
-        "The election followed October's parliamentary vote in which the student movement ousted longtime nationalist leader Aleksandar Vu\u010di\u0107",
-        "Turnout was 33.2%, considerably lower than in the October parliamentary elections",
-        "EU President von der Leyen congratulated Sai\u010di\u0107, praising the mandate for 'strong democratic institutions, free media, the fight against corruption and the rule of law'"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lean": "Center",
-          "framing_note": "Noted campaigning was overshadowed by recent factory explosion that killed 20",
-          "url": "#"
-        },
-        {
-          "name": "Globe and Mail",
-          "lean": "Center",
-          "framing_note": "Emphasized continuation of student movement's momentum from October",
-          "url": "https://www.theglobeandmail.com/business/article-megaspeed-charged-in-singapore-over-role-in-alleged-nvidia-chip/"
-        }
-      ]
-    },
-    {
-      "headline": "Ukraine Conducts First Strike on Russia Using Only Domestically-Built Missiles",
-      "category": "Conflict",
-      "bullets": [
-        "President Zelensky announced Ukraine struck the Elektrodetal plant in Bryansk, which supplies electronics for Russian missiles, 75 miles from Ukraine's border",
-        "The operation used FP-5 and Neptune cruise missiles along with Sapsan and newly developed FP-7 ballistic missiles\u2014all Ukrainian-made",
-        "Zelensky said Ukraine achieved its goal of deploying domestically-built ballistic missiles operationally before year's end",
-        "The strike came after the first of three short ceasefires ended Friday, with Zelensky warning of possible 'massive' Russian attacks before New Year's Eve"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Detailed technical aspects of missiles used and broader ceasefire context",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC Europe",
-          "lean": "Center",
-          "framing_note": "Same coverage as BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "headline": "Ousted Bangladesh PM Sheikh Hasina Blocked at Border in Attempt to Return from Indian Exile",
-      "category": "Geopolitics",
-      "bullets": [
-        "Former Prime Minister Hasina, 79, arrived at the Petrapole border crossing after two years in exile in India but was refused entry into Bangladesh",
-        "Hasina said authorities locked the gate with a 'heavy chain' and placed trucks and containers to block her passage",
-        "Bangladesh's chief prosecutor stated authorities would 'execute her death sentence' if she entered the country, following her November 2025 conviction for ordering a crackdown that killed an estimated 1,400 people",
-        "Hasina vowed to try again, saying 'No one can stop me from returning to my motherland'"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Provided detailed context on 2024 uprising and death sentence",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Nikkei Asia",
-          "lean": "Center",
-          "framing_note": "Brief factual account focused on border confrontation",
-          "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-s-local-soe-bond-yields-near-two-year-high"
+          "framing_note": "Highlighted Latin American concerns and Brazil's response",
+          "url": "https://www.thehindu.com/news/international/us-strikes-cuba-from-france-to-india-how-the-world-has-reacted-to-american-attack/article71867456.ece"
         },
         {
           "name": "Financial Times",
           "lean": "Center-Right",
-          "framing_note": "Noted she vows to try again next month",
-          "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1"
+          "framing_note": "Noted Trump's 'craving to appear strong' and 'bias for chaos'",
+          "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1"
         },
         {
-          "name": "RFI",
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Focused on Russia-China ties to Cuba and potential responses",
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Putin Acknowledges Russian Cruise Missile Entered Finnish Airspace, Issues Rare Apology",
+      "category": "Geopolitics",
+      "bullets": [
+        "President Putin confirmed a Kh-101 cruise missile with a 400kg warhead entered Finnish airspace on December 23 due to a 'technical malfunction'",
+        "Finland shot down the missile; President Stubb stated Putin apologized during a phone call initiated by Moscow",
+        "Putin assured Finland of a 'thorough investigation' and pledged to prevent future incidents",
+        "Finnish President Stubb noted it was 'quite rare' for Russia to issue such an apology"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
           "lean": "Center",
-          "framing_note": "Included violence context with 30 killed in clashes since November",
-          "url": "#"
+          "framing_note": "Straightforward reporting on diplomatic exchange",
+          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC Europe",
+          "lean": "Center",
+          "framing_note": "Duplicate coverage of same story",
+          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Sheikh Hasina's Failed Border Crossing Strains India-Bangladesh Relations",
+      "category": "Geopolitics",
+      "bullets": [
+        "Former Bangladesh Prime Minister Sheikh Hasina attempted to cross from India at the Petrapole-Benapole border on Monday but was unable to enter Bangladesh",
+        "Hasina, who fled to India in August 2024 after a student-led uprising, has been sentenced to death in absentia for crimes against humanity",
+        "Political violence in Bangladesh has killed at least 17 people since Saturday following her attempted return",
+        "The incident complicates India's diplomatic efforts with the current Bangladesh Nationalist Party-led government"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Analyzed India's diplomatic predicament",
+          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Hindu",
+          "lean": "Center-Left",
+          "framing_note": "Detailed implications for India-Bangladesh ties and noted India's year-long outreach to BNP",
+          "url": "https://www.thehindu.com/news/international/us-strikes-cuba-from-france-to-india-how-the-world-has-reacted-to-american-attack/article71867456.ece"
+        }
+      ]
+    },
+    {
+      "headline": "Serbia's Student-Led Movement Wins Presidential Election in Landslide",
+      "category": "Society",
+      "bullets": [
+        "Student List candidate Radomir Sai\u010di\u0107 won over 80% of the vote according to preliminary results",
+        "The election was held to replace former nationalist leader Aleksandar Vu\u010di\u0107, who was ousted in October's parliamentary elections",
+        "Voter turnout was 33.2%, lower than in October's parliamentary vote",
+        "EU President von der Leyen congratulated Sai\u010di\u0107, citing the mandate for 'strong democratic institutions, free media, the fight against corruption and the rule of law'"
+      ],
+      "sources": [
+        {
+          "name": "BBC Europe",
+          "lean": "Center",
+          "framing_note": null,
+          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Boko Haram Attack Kills 56 Chadian Soldiers in Lake Chad Region",
+      "category": "Conflict",
+      "bullets": [
+        "Boko Haram militants attacked a Chadian military patrol near the Niger border, killing 56 soldiers and wounding 145",
+        "Chad's army claimed more than 200 Boko Haram fighters were killed in the engagement, including four senior leaders",
+        "French President Macron condemned the attack and expressed solidarity with Chad",
+        "The attack reflects a resurgence of jihadist violence in the Lake Chad basin, which has been a stronghold for Boko Haram and Islamic State West Africa Province since 2009"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "Center-Left",
+          "framing_note": null,
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "Boko Haram attack kills 56 Chadian soldiers in Lake Chad region amid resurgence of jihadist violence",
+      "headline": "At least 21 people killed in stadium crush before French rapper Tiakola's concert in Cameroon's capital Yaound\u00e9",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
     },
     {
-      "headline": "Concert crush at Cameroon stadium kills 21 people before rapper Tiakola's performance; organizers arrested",
-      "source": "RFI, The Guardian, Le Monde",
-      "url": "https://www.rfi.fr/en/africa/20261228-cameroon-concert-organisers-arrested-as-anger-mounts-over-deadly-crowd-crush"
+      "headline": "Mongolia appoints 11-year-old boy as new Bogd Gegeen spiritual leader in ceremony that may incite tensions with Beijing",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070"
     },
     {
-      "headline": "Singapore becomes first country to bring criminal charges against Megaspeed in Nvidia chip smuggling scandal",
-      "source": "BBC, Globe and Mail",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
+      "headline": "Russian attacks kill civilians in Zaporizhzhia as Ukraine and Russia prepare to exchange 700 prisoners each before New Year's ceasefire",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
     },
     {
-      "headline": "Trump reverses position on AI chip export bill, says he will not sign legislation restricting semiconductor sales to China",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+      "headline": "Two astronauts complete third spacewalk to repair broken cooling system pump on International Space Station",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump"
     },
     {
-      "headline": "Japanese Education Minister Yoshihiro Seki resigns amid political fundraising controversy, second cabinet departure under PM Takaichi",
+      "headline": "UK Parliament will not invite Chinese Premier Li Qiang to address MPs during next month's visit due to Beijing's sanctions on British legislators",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac"
+    },
+    {
+      "headline": "Chinese semiconductor maker Moore Threads unveils new AI training chips amid tighter US export controls",
       "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/politics/japan-education-minister-resigns-second-to-quit-takaichi-cabinet"
+      "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training"
     },
     {
-      "headline": "Finland accuses Russia of new airspace violation days after shooting down suspected Russian cruise missile",
-      "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"
+      "headline": "C\u00f4te d'Ivoire begins deploying 750 soldiers to Haiti as part of UN-backed force to combat gang violence",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/africa/20261229-c%C3%B4te-d-ivoire-to-deploy-750-soldiers-to-haiti-in-fight-against-armed-gangs"
     },
     {
-      "headline": "Zambian civil society launches 'Black Sunday' campaign against proposed constitutional reform to remove presidential term limits",
-      "source": "RFI",
-      "url": "https://www.rfi.fr/en/africa/20261228-zambia-s-civil-society-rallies-against-bid-to-scrap-presidential-term-limits"
-    },
-    {
-      "headline": "Syria's Foreign Minister says country 'nowhere near' joining Abraham Accords to normalize ties with Israel",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/syria-says-nowhere-near-normalisation-with-israel/article71865682.ece"
-    },
-    {
-      "headline": "US to simplify weapons export procedures for Japan and South Korea to boost defense cooperation",
+      "headline": "Thailand and Malay-Muslim insurgents eye temporary Ramadan truce as peace talks resume after one-year lapse",
       "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/politics/defense/us-to-relax-rules-on-weapons-exports-to-japan-south-korea"
+      "url": "https://asia.nikkei.com/politics/thailand-eyes-temporary-ramadan-truce-with-malay-muslim-insurgents"
     },
     {
-      "headline": "Paris department store BHV Marais closes after 170 years following failed restructuring",
+      "headline": "Former Israeli PM Naftali Bennett submits bill to designate Qatar as 'enemy state'",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state"
+    },
+    {
+      "headline": "Historic Paris BHV Marais department store closes after 170 years in business",
       "source": "BBC Europe",
       "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro"
     }
