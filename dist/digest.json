@@ -1,173 +1,190 @@
 {
-  "date": "Thursday, December 31, 2026",
-  "daily_brief": "The final day of 2026 sees a fragile New Year's ceasefire holding between Russia and Ukraine, with both sides completing their largest prisoner exchange to date\u20141,400 POWs swapped over two days [BBC, Le Monde, The Hindu]. Tensions remain elevated in the Middle East as Iran warns it is 'locked and loaded' following reports that President Trump is considering fresh strikes, sending oil prices up more than 6% [BBC, Financial Times]. The Trump administration continues its economic confrontation with China, signing legislation banning Chinese vehicle sales in the US until 2042 and imposing new tariffs on refined copper imports [BBC, The Hindu]. In South Asia, a devastating avalanche in Kashmir's Gurez Valley has killed at least 31 people, with the death toll expected to reach 60 as rescue operations struggle against harsh conditions [BBC, Al Jazeera]. Meanwhile, tens of thousands of Arab nomads have fled Niger ahead of a mass expulsion deadline, raising concerns about statelessness and human rights [The Guardian]. As the world prepares to welcome 2027, France has deployed 93,000 security personnel amid ongoing social tensions [RFI], while China scales back celebrations ahead of a crucial 2027 Communist Party congress [Nikkei Asia].",
+  "date": "Friday, January 01, 2027",
+  "daily_brief": "The first day of 2027 opened with cautious optimism amid fragile ceasefires. In eastern Democratic Republic of Congo, a one-month humanitarian truce brokered by the US, Qatar, Switzerland, and the African Union took effect between the government and Joseph Kabila's rebel alliance, offering potential relief to over 5 million displaced people and enabling access for Ebola response teams [The Guardian, RFI]. A New Year ceasefire between Russia and Ukraine appeared to largely hold despite mutual accusations of violations, with hundreds of prisoners exchanged even as Ukraine reported six civilian casualties including a 16-year-old boy in Kharkiv [BBC, France 24]. In the Middle East, Israeli strikes killed at least 15 Palestinians in Gaza including two children, marking the deadliest day since Prime Minister Gadi Eisenkot took office three weeks ago [France 24, BBC, ABC Australia]. Tensions between the US and Cuba remained elevated as Ra\u00fal Castro delivered his first public remarks since Monday's US military strike on Havana, while President Trump suggested the Castro family 'would be leaving' the country [BBC, Financial Times]. Meanwhile, France began 2027 with significant domestic policy changes including higher pensions, new energy regulations, and the resumption of domestic paracetamol production after nearly two decades [RFI].",
   "top_stories": [
     {
-      "headline": "Russia-Ukraine New Year Ceasefire Holds as Largest Prisoner Exchange Completed",
+      "headline": "DR Congo and Rebel Alliance Begin One-Month Humanitarian Ceasefire in Ebola-Stricken East",
       "category": "Conflict",
       "bullets": [
-        "A 48-hour ceasefire between Russia and Ukraine took effect at 23:00 Wednesday (21:00 GMT), with no reported violations overnight in Kyiv or along frontlines",
-        "700 prisoners of war were exchanged Thursday, completing a two-day swap of 1,400 POWs\u2014the largest exchange of the war to date",
-        "President Putin spoke with Donald Trump on Wednesday, discussing possible peace talks in January",
-        "Both sides traded deadly strikes before the ceasefire, including a Ukrainian drone attack killing 21 in Kursk and Russian attacks disrupting power and water in Kyiv"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Detailed factual coverage emphasizing the exchange mechanics and diplomatic contacts",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Le Monde",
-          "lean": "Center-Left",
-          "framing_note": "Headline notes Russian claims of violations despite overall observance",
-          "url": "https://www.lemonde.fr/en/environment/article/2026/12/31/massive-winter-storm-slams-california-forcing-postponement-of-rose-parade_6816827_114.html"
-        },
-        {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Focused on prisoner exchange logistics and upcoming Orthodox Christmas ceasefire",
-          "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece"
-        }
-      ]
-    },
-    {
-      "headline": "Iran Warns of Military Readiness as Trump Weighs New Strikes; Oil Prices Surge",
-      "category": "Geopolitics",
-      "bullets": [
-        "Iranian Foreign Minister Abbas Araghchi stated armed forces are 'locked and loaded' after US media reported Trump is considering resuming major combat operations against Iran",
-        "Reports indicate Trump met advisers Wednesday to discuss strikes amid frustration over stalled negotiations and Iranian attacks on shipping in the Strait of Hormuz",
-        "Brent crude rose more than 6% to $89.46 per barrel; previous US-Israel strikes in February killed Ayatollah Khamenei and pushed prices to $120",
-        "A June preliminary agreement to end hostilities collapsed within weeks after Iran resumed attacks on commercial vessels"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Comprehensive coverage including oil market impact and historical context of February strikes",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Financial Times",
-          "lean": "Center-Right",
-          "framing_note": "Brief item focused on oil price movements and Trump's decision-making process",
-          "url": "https://www.ft.com/content/43aac8aa-5227-409d-9124-b66bc454865e?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "headline": "Trump Signs Legislation Banning Chinese Vehicle Sales in US Until 2042",
-      "category": "Economics",
-      "bullets": [
-        "The Connected Vehicle Security Act bans importation, manufacture, and sale of Chinese motor vehicles and related technology for at least 15 years",
-        "Legislation extends prohibitions on Chinese heavy-duty trucks and buses to 2032; also covers vehicles from North Korea, Iran, and Russia",
-        "Commerce Department given authority to extend the ban indefinitely on national security grounds",
-        "Beijing expressed 'strong dissatisfaction and firm opposition,' warning the move risks increasing tensions between the world's two largest economies"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Balanced coverage noting bipartisan support and Chinese response",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Included Chinese foreign ministry response and framed as latest in series of restrictions following Nvidia scandal",
-          "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece"
-        }
-      ]
-    },
-    {
-      "headline": "Deadly Avalanche Buries Kashmir Village; Death Toll Expected to Reach 60",
-      "category": "Climate",
-      "bullets": [
-        "At least 31 people confirmed dead and 25 missing after avalanche struck GG Sheikh village in Gurez Valley near the Line of Control",
-        "Chief Minister Omar Abdullah indicated early estimates suggest death toll could reach approximately 60",
-        "Rescue operations hampered by blocked roads, poor communications, and heavy snowfall preventing helicopter landings",
-        "Prime Minister Modi announced financial assistance for victims' families; National Disaster Response Force teams mobilized"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Detailed on-ground reporting including rescue challenges and official responses",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "lean": "Center-Left",
-          "framing_note": "Reported higher initial death toll of 65; emphasized delayed reporting due to severed communications",
-          "url": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "headline": "Tens of Thousands of Arab Nomads Flee Niger Ahead of Mass Expulsion Deadline",
-      "category": "Society",
-      "bullets": [
-        "Approximately 27,000 displaced Mahamid Arabs have crossed into Nigeria's Yobe state; another 10,000 fled to Chad ahead of December 31 deadline",
-        "Niger's Interior Minister announced expulsion in April, alleging some community members supported jihadist groups in Lake Chad basin",
-        "Government stripped Mahamid community members of civil status papers and withdrew social services",
-        "Human Rights Watch and other organizations warn the expulsion could leave thousands stateless and constitutes collective punishment"
+        "A one-month ceasefire between the DRC government and the Front for the Refoundation of the Nation (FRN), led by former president Joseph Kabila, took effect late Thursday covering North Kivu and South Kivu provinces",
+        "The truce was brokered by the US, Qatar, Switzerland, and Togo on behalf of the African Union under the Doha peace process",
+        "The agreement mandates cessation of hostilities on all active fronts and guarantees humanitarian access and free movement of persons and goods",
+        "Over 5 million people have been displaced by the conflict, and the pause aims to enable response to an Ebola outbreak that has killed 7,143 people since May"
       ],
       "sources": [
         {
           "name": "The Guardian",
           "lean": "Center-Left",
-          "framing_note": "Emphasized human rights concerns and civil society criticism of ruling junta's restrictions on freedoms",
-          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+          "framing_note": "Emphasized humanitarian context and Ebola outbreak severity",
+          "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport"
+        },
+        {
+          "name": "RFI English",
+          "lean": "Center",
+          "framing_note": "Focused on military dimensions and noted over 150,000 displaced since late November fighting",
+          "url": "https://www.rfi.fr/en/international/20270101-fewer-migrants-arrived-in-europe-by-sea-in-2026-but-death-toll-rose-warns-un"
+        }
+      ]
+    },
+    {
+      "headline": "Russia-Ukraine New Year Ceasefire Largely Holds Despite Reported Violations and Civilian Deaths",
+      "category": "Conflict",
+      "bullets": [
+        "A two-day ceasefire between Russia and Ukraine took effect at 23:00 local time on December 31 and is due to last until the evening of January 1",
+        "Ukraine reported six civilian deaths since the ceasefire began, including a 16-year-old boy killed by a drone attack in Kharkiv",
+        "Russia accused Ukraine of hundreds of violations but acknowledged an overall decrease in fire intensity; Ukraine noted no missile strikes, aerial bombs, or massive drone attacks",
+        "Hundreds of prisoners were exchanged between the two sides on the first day of the truce"
+      ],
+      "sources": [
+        {
+          "name": "BBC Europe",
+          "lean": "Center",
+          "framing_note": "Balanced coverage noting violations claimed by both sides",
+          "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": "Brief headline coverage noting six civilian deaths",
+          "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce"
+        }
+      ]
+    },
+    {
+      "headline": "Israeli Strikes Kill 15 Palestinians in Gaza in Deadliest Day Under New Prime Minister",
+      "category": "Conflict",
+      "bullets": [
+        "Israeli air strikes and shelling killed at least 15 Palestinians in Gaza on January 1, including seven members of the same family in Gaza City's Al-Tuffah neighborhood",
+        "Two children, aged 4 and 15, were among the dead; additional strikes hit central Gaza's Nuseirat refugee camp and Deir al-Balah",
+        "The Israeli military confirmed two strikes against 'terrorists' but provided no further details",
+        "Gaza's Hamas-run health ministry reports over 75,000 Palestinians killed since October 2023, with at least 1,851 killed since a ceasefire took effect in October 2025"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": "Described it as 'grisly start to 2027' and provided detailed casualty reporting",
+          "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce"
+        },
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Neutral framing, noted Israeli military's claim of targeting militants",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "ABC Australia",
+          "lean": "Center",
+          "framing_note": "Straightforward factual reporting",
+          "url": "https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442"
+        },
+        {
+          "name": "Le Monde",
+          "lean": "Center-Left",
+          "framing_note": "Content not accessible due to technical issues",
+          "url": "https://www.lemonde.fr/en/international/article/2027/01/01/california-top-court-rejects-governor-s-bid-to-commute-all-death-sentences_6816864_4.html"
+        }
+      ]
+    },
+    {
+      "headline": "Ra\u00fal Castro Speaks Publicly as Trump Suggests Castro Family Will Leave Cuba",
+      "category": "Geopolitics",
+      "bullets": [
+        "Former Cuban president Ra\u00fal Castro, 95, delivered his first public remarks since the US military strike on a Havana naval yard on December 29, saying Cuba will 'overcome all obstacles'",
+        "President Trump told reporters he expected the Castro family 'would be leaving' Cuba and that 'all options' remained on the table",
+        "Trump claimed Israeli intelligence briefed him that Cuban drones could target his Mar-a-Lago estate in Florida",
+        "US Secretary of State Marco Rubio reportedly spoke with Ra\u00fal Castro's grandson following the American strikes; Nigeria recalled its UN ambassador after he condemned the strikes as violating international law"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Comprehensive coverage including CBS News reporting on diplomatic contacts",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Financial Times",
+          "lean": "Center-Right",
+          "framing_note": "Focused on Miami Cuban exile community's renewed hopes for regime change",
+          "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1"
+        },
+        {
+          "name": "The Hindu",
+          "lean": "Center-Left",
+          "framing_note": "Covered Nigeria's diplomatic fallout from the strikes",
+          "url": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece"
+        }
+      ]
+    },
+    {
+      "headline": "France Implements Major Policy Changes Including Pension Increases and New Energy Rules",
+      "category": "Policy",
+      "bullets": [
+        "French state pensions increased from January 1, while the benchmark gas price rose 3.9%, adding an average of \u20ac12 to January bills for affected households",
+        "New homes can no longer be fitted with gas-fired heating, even as backup, and must include automatic temperature regulation systems",
+        "France will resume domestic production of paracetamol's active ingredient in July 2027, with 80% of paracetamol medicines to contain locally produced ingredients by 2028",
+        "The paracetamol production resumption follows Covid-19 supply disruptions and aims to reduce dependence on Asian imports, though raw materials will still come from China"
+      ],
+      "sources": [
+        {
+          "name": "RFI English",
+          "lean": "Center",
+          "framing_note": "Detailed coverage of both consumer impact and industrial policy rationale",
+          "url": "https://www.rfi.fr/en/international/20270101-fewer-migrants-arrived-in-europe-by-sea-in-2026-but-death-toll-rose-warns-un"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "Tourist bus crashes in eastern Turkey, killing 23 and injuring 25 after skidding off icy mountain road",
+      "headline": "Tens of thousands of Mahamid Arabs flee Niger ahead of mass expulsion deadline over alleged jihadist ties",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+    },
+    {
+      "headline": "Lithuania assumes EU Council presidency with defense, Ukraine support, and budget negotiations as top priorities",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/international/20270101-lithuania-takes-the-helm-a-frontline-state-chairs-the-eu"
+    },
+    {
+      "headline": "Tour bus crash in eastern Turkey kills 23 people after vehicle plunges 50 meters down icy mountain slope",
       "source": "BBC Europe",
       "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o"
     },
     {
-      "headline": "France deploys 93,000 police officers for New Year's Eve amid ongoing social tensions from cost-of-living protests",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/france/20261231-france-deploys-93-000-police-officers-in-tightening-of-new-year-s-eve-security"
-    },
-    {
-      "headline": "Trump signs executive order banning money transfers from US to Somalia, cutting vital remittance lifeline",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/africa/20261231-somali-families-face-hardship-as-trump-bans-money-transfers-from-us"
-    },
-    {
-      "headline": "Xi Jinping calls for unity ahead of crucial 2027 Communist Party congress as China scales back New Year celebrations",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/politics/xi-charts-grand-blueprint-in-2027-as-china-cancels-new-year-s-eve-events"
-    },
-    {
-      "headline": "Trump imposes 15% tariff on refined copper imports, doubling to 30% in 2028",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
-    },
-    {
-      "headline": "At least 21 killed in stadium crush before French rapper Tiakola's concert in Cameroon",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
-    },
-    {
-      "headline": "ANC vote share plummets to 30.8% in South African local elections, down from 45.6% in 2021",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading"
-    },
-    {
-      "headline": "Indonesia imposes 60% levy on mining companies and new export controls, sending shockwaves through industry",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/markets/commodities/indonesia-imposes-new-mining-levies-and-export-controls-5-things-to-know"
-    },
-    {
-      "headline": "Corsican crime figure Joseph Menconi shot dead in Cannes in suspected gang settling of scores",
+      "headline": "Switzerland marks one year since Crans-Montana bar fire that killed 41 people on New Year's Eve 2026",
       "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo"
+      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o"
+    },
+    {
+      "headline": "Bangladesh PM Tarique Rahman calls for reset in ties with India amid tensions over Sheikh Hasina's attempted return",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece"
+    },
+    {
+      "headline": "Iran announces regional security summit with Saudi Arabia, Egypt, Turkey, Qatar, and Pakistan amid US tension",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters"
+    },
+    {
+      "headline": "Trump says 'nothing imminent' planned against Iran after reports he was weighing renewed military strikes",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o"
+    },
+    {
+      "headline": "UN reports fewer migrants reached Europe by sea in 2026 but death toll rose to at least 4,400 worldwide",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/international/20270101-fewer-migrants-arrived-in-europe-by-sea-in-2026-but-death-toll-rose-warns-un"
+    },
+    {
+      "headline": "New AI safety reporting laws take effect in New York and Illinois requiring rapid disclosure of breaches",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d"
+    },
+    {
+      "headline": "Chinese court declares Evergrande's onshore unit bankrupt, marking milestone in property sector crisis",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc"
     }
   ]
 }
