@@ -1,190 +1,178 @@
 {
-  "date": "Friday, January 01, 2027",
-  "daily_brief": "The first day of 2027 opened with cautious optimism amid fragile ceasefires. In eastern Democratic Republic of Congo, a one-month humanitarian truce brokered by the US, Qatar, Switzerland, and the African Union took effect between the government and Joseph Kabila's rebel alliance, offering potential relief to over 5 million displaced people and enabling access for Ebola response teams [The Guardian, RFI]. A New Year ceasefire between Russia and Ukraine appeared to largely hold despite mutual accusations of violations, with hundreds of prisoners exchanged even as Ukraine reported six civilian casualties including a 16-year-old boy in Kharkiv [BBC, France 24]. In the Middle East, Israeli strikes killed at least 15 Palestinians in Gaza including two children, marking the deadliest day since Prime Minister Gadi Eisenkot took office three weeks ago [France 24, BBC, ABC Australia]. Tensions between the US and Cuba remained elevated as Ra\u00fal Castro delivered his first public remarks since Monday's US military strike on Havana, while President Trump suggested the Castro family 'would be leaving' the country [BBC, Financial Times]. Meanwhile, France began 2027 with significant domestic policy changes including higher pensions, new energy regulations, and the resumption of domestic paracetamol production after nearly two decades [RFI].",
+  "date": "Saturday, January 02, 2027",
+  "daily_brief": "The dominant story of the day is the resumption of major US-Israeli military operations against Iran, with strikes targeting Supreme Leader Mojtaba Khamenei and killing at least 97 people according to Tehran [BBC, France 24, Al Jazeera]. The US deployed the GBU-43 'Mother of All Bombs' for only its second combat use, while Iran has launched retaliatory strikes across the Gulf region, disrupting air travel and prompting emergency measures at Qatari energy ports [Financial Times, The Hindu]. European and Asian allies have called for restraint as fears mount over energy supply disruptions [Financial Times]. The conflict overshadows other significant developments: a one-month humanitarian ceasefire in eastern DR Congo offers hope for containing the Ebola outbreak that has killed over 7,000 [The Guardian], while UN peacekeepers have begun withdrawing from southern Lebanon after nearly five decades [RFI]. A Russia-Ukraine prisoner exchange proceeded during a fragile New Year ceasefire, though both sides report violations [BBC]. In Niger, tens of thousands of Mahamid Arabs have fled ahead of a mass expulsion deadline, raising concerns about statelessness [The Guardian].",
   "top_stories": [
     {
-      "headline": "DR Congo and Rebel Alliance Begin One-Month Humanitarian Ceasefire in Ebola-Stricken East",
+      "headline": "US and Israel Launch Major Strikes on Iran, Targeting Supreme Leader; Tehran Retaliates Across Region",
       "category": "Conflict",
       "bullets": [
-        "A one-month ceasefire between the DRC government and the Front for the Refoundation of the Nation (FRN), led by former president Joseph Kabila, took effect late Thursday covering North Kivu and South Kivu provinces",
-        "The truce was brokered by the US, Qatar, Switzerland, and Togo on behalf of the African Union under the Doha peace process",
-        "The agreement mandates cessation of hostilities on all active fronts and guarantees humanitarian access and free movement of persons and goods",
-        "Over 5 million people have been displaced by the conflict, and the pause aims to enable response to an Ebola outbreak that has killed 7,143 people since May"
+        "US and Israel launched coordinated missile, aerial, and drone strikes on Iran overnight, with explosions reported in Tehran, Mashhad, and Isfahan; Iran's health ministry reports 97 killed and 389 wounded",
+        "The US deployed the GBU-43 'Mother of All Bombs' on an Iranian island \u2014 only the second combat use of the weapon; Israeli military confirms over 200 aircraft participated in 'Operation True Alliance'",
+        "Israel confirmed it targeted Supreme Leader Mojtaba Khamenei; President Trump said there was a '50-50, maybe 70-30' chance Khamenei was killed; Iran's former nuclear negotiator Saeed Jalili reported killed",
+        "Iran launched retaliatory strikes against targets in Israel, Saudi Arabia, UAE, Qatar, Kuwait, and Jordan; QatarEnergy suspended all port operations; major Gulf airlines cancelled dozens of flights"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "lean": "Center",
+          "framing_note": "Focused on military details and Trump's political motivations ahead of Congress change",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "Center",
+          "framing_note": "Emphasized casualty figures and humanitarian impact; featured regional analyst perspectives",
+          "url": "https://www.france24.com/en/the-war-in-iran-reignites-with-very-intensive-strikes-by-the-us-and-israel"
+        },
+        {
+          "name": "Financial Times",
+          "lean": "Center-Right",
+          "framing_note": "Highlighted economic implications including energy price shock and rift with western allies",
+          "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "Center-Left",
+          "framing_note": "Emphasized Iranian sovereignty violations and featured Iranian official statements on retaliation",
+          "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "lean": "Center-Left",
+          "framing_note": "Included Indian angle with embassy advisory and rejection of US claims about Iranian plots in India",
+          "url": "https://www.thehindu.com/news/international/irans-supreme-leader-mojtaba-khamenei-targeted-us-israel-strikes-army-assessment/article71883341.ece"
+        },
+        {
+          "name": "ABC Australia",
+          "lean": "Center",
+          "framing_note": "Analysis focused on questioning Trump's strategic coherence and timing related to Congress",
+          "url": "https://www.abc.net.au/news/2027-01-02/sa-police-union-president-supports-members-after-custody-death/107551378"
+        }
+      ]
+    },
+    {
+      "headline": "DR Congo and Rebel Alliance Agree to One-Month Humanitarian Ceasefire Amid Ebola Crisis",
+      "category": "Conflict",
+      "bullets": [
+        "The DRC government and the Front for the Refoundation of the Nation (FRN) rebel alliance agreed to a ceasefire covering North Kivu and South Kivu provinces, effective late Thursday",
+        "The ceasefire aims to facilitate humanitarian access in a region where conflict has hampered efforts to contain an Ebola outbreak that has caused 14,324 confirmed cases and over 7,000 deaths since May",
+        "The US, Qatar, Switzerland, and Togo (on behalf of the African Union) brokered the agreement; former President Joseph Kabila leads the FRN",
+        "More than 5 million people have been displaced by the conflict since rebel groups, backed by Rwanda, took over two major cities in early 2025"
       ],
       "sources": [
         {
           "name": "The Guardian",
           "lean": "Center-Left",
-          "framing_note": "Emphasized humanitarian context and Ebola outbreak severity",
+          "framing_note": "Emphasized humanitarian dimensions and Ebola crisis context",
           "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport"
-        },
-        {
-          "name": "RFI English",
-          "lean": "Center",
-          "framing_note": "Focused on military dimensions and noted over 150,000 displaced since late November fighting",
-          "url": "https://www.rfi.fr/en/international/20270101-fewer-migrants-arrived-in-europe-by-sea-in-2026-but-death-toll-rose-warns-un"
         }
       ]
     },
     {
-      "headline": "Russia-Ukraine New Year Ceasefire Largely Holds Despite Reported Violations and Civilian Deaths",
+      "headline": "UN Peacekeepers Begin Year-Long Withdrawal from Southern Lebanon After Nearly 50 Years",
+      "category": "Geopolitics",
+      "bullets": [
+        "UNIFIL announced it has begun a gradual withdrawal from Lebanon following the expiry of its mandate on December 31, with full withdrawal expected by end of 2027",
+        "The force was deployed in 1978 to act as a buffer between Israel and Lebanon and has been central to international stability efforts in the region",
+        "The UN Security Council authorized continued support operations during the transition period to minimize security risks",
+        "French President Macron met with Lebanese President Aoun to discuss post-UNIFIL arrangements"
+      ],
+      "sources": [
+        {
+          "name": "RFI English",
+          "lean": "Center",
+          "framing_note": "Straightforward reporting on procedural aspects of withdrawal",
+          "url": "https://www.rfi.fr/en/france/20270101-french-prosecutors-suspect-same-hacker-behind-four-christmas-cyberattacks"
+        }
+      ]
+    },
+    {
+      "headline": "Russia and Ukraine Exchange Prisoners as New Year Ceasefire Holds Despite Reported Violations",
       "category": "Conflict",
       "bullets": [
-        "A two-day ceasefire between Russia and Ukraine took effect at 23:00 local time on December 31 and is due to last until the evening of January 1",
-        "Ukraine reported six civilian deaths since the ceasefire began, including a 16-year-old boy killed by a drone attack in Kharkiv",
-        "Russia accused Ukraine of hundreds of violations but acknowledged an overall decrease in fire intensity; Ukraine noted no missile strikes, aerial bombs, or massive drone attacks",
-        "Hundreds of prisoners were exchanged between the two sides on the first day of the truce"
+        "Russia and Ukraine exchanged hundreds of prisoners on the first day of a New Year ceasefire that began at 23:00 Wednesday and was set to last until the evening of January 1",
+        "Ukrainian officials reported three people killed and 11 injured since the ceasefire began; a drone attack in Kharkiv killed a 16-year-old boy",
+        "Moscow accused Kyiv of hundreds of violations but acknowledged an overall decrease in fire intensity; Ukraine noted no massive missile, bomb, or drone attacks",
+        "Residents in Kyiv experienced a relatively peaceful night without air raid sirens, though power cuts continued"
       ],
       "sources": [
         {
           "name": "BBC Europe",
           "lean": "Center",
-          "framing_note": "Balanced coverage noting violations claimed by both sides",
+          "framing_note": "Balanced reporting of claims from both sides; included civilian perspectives from Kyiv",
           "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "France 24",
-          "lean": "Center",
-          "framing_note": "Brief headline coverage noting six civilian deaths",
-          "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce"
         }
       ]
     },
     {
-      "headline": "Israeli Strikes Kill 15 Palestinians in Gaza in Deadliest Day Under New Prime Minister",
-      "category": "Conflict",
+      "headline": "Tens of Thousands of Mahamid Arabs Flee Niger Ahead of Mass Expulsion Deadline",
+      "category": "Society",
       "bullets": [
-        "Israeli air strikes and shelling killed at least 15 Palestinians in Gaza on January 1, including seven members of the same family in Gaza City's Al-Tuffah neighborhood",
-        "Two children, aged 4 and 15, were among the dead; additional strikes hit central Gaza's Nuseirat refugee camp and Deir al-Balah",
-        "The Israeli military confirmed two strikes against 'terrorists' but provided no further details",
-        "Gaza's Hamas-run health ministry reports over 75,000 Palestinians killed since October 2023, with at least 1,851 killed since a ceasefire took effect in October 2025"
+        "Approximately 27,000 Mahamid Arabs have crossed into Nigeria's Yobe state and another 10,000 have fled to Chad ahead of a December 31 expulsion deadline",
+        "Niger's Interior Minister announced the expulsion in April, alleging some Mahamid members supported jihadist groups in the Lake Chad basin; the community denies the allegations",
+        "The government has stripped Mahamid community members of civil status papers and withdrawn social services",
+        "Human Rights Watch and other groups warn the expulsion could leave thousands stateless and accused the junta of depriving the community of equal access to water, education, and healthcare"
       ],
       "sources": [
         {
-          "name": "France 24",
-          "lean": "Center",
-          "framing_note": "Described it as 'grisly start to 2027' and provided detailed casualty reporting",
-          "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce"
-        },
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Neutral framing, noted Israeli military's claim of targeting militants",
-          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "ABC Australia",
-          "lean": "Center",
-          "framing_note": "Straightforward factual reporting",
-          "url": "https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442"
-        },
-        {
-          "name": "Le Monde",
+          "name": "The Guardian",
           "lean": "Center-Left",
-          "framing_note": "Content not accessible due to technical issues",
-          "url": "https://www.lemonde.fr/en/international/article/2027/01/01/california-top-court-rejects-governor-s-bid-to-commute-all-death-sentences_6816864_4.html"
-        }
-      ]
-    },
-    {
-      "headline": "Ra\u00fal Castro Speaks Publicly as Trump Suggests Castro Family Will Leave Cuba",
-      "category": "Geopolitics",
-      "bullets": [
-        "Former Cuban president Ra\u00fal Castro, 95, delivered his first public remarks since the US military strike on a Havana naval yard on December 29, saying Cuba will 'overcome all obstacles'",
-        "President Trump told reporters he expected the Castro family 'would be leaving' Cuba and that 'all options' remained on the table",
-        "Trump claimed Israeli intelligence briefed him that Cuban drones could target his Mar-a-Lago estate in Florida",
-        "US Secretary of State Marco Rubio reportedly spoke with Ra\u00fal Castro's grandson following the American strikes; Nigeria recalled its UN ambassador after he condemned the strikes as violating international law"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "lean": "Center",
-          "framing_note": "Comprehensive coverage including CBS News reporting on diplomatic contacts",
-          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Financial Times",
-          "lean": "Center-Right",
-          "framing_note": "Focused on Miami Cuban exile community's renewed hopes for regime change",
-          "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1"
-        },
-        {
-          "name": "The Hindu",
-          "lean": "Center-Left",
-          "framing_note": "Covered Nigeria's diplomatic fallout from the strikes",
-          "url": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece"
-        }
-      ]
-    },
-    {
-      "headline": "France Implements Major Policy Changes Including Pension Increases and New Energy Rules",
-      "category": "Policy",
-      "bullets": [
-        "French state pensions increased from January 1, while the benchmark gas price rose 3.9%, adding an average of \u20ac12 to January bills for affected households",
-        "New homes can no longer be fitted with gas-fired heating, even as backup, and must include automatic temperature regulation systems",
-        "France will resume domestic production of paracetamol's active ingredient in July 2027, with 80% of paracetamol medicines to contain locally produced ingredients by 2028",
-        "The paracetamol production resumption follows Covid-19 supply disruptions and aims to reduce dependence on Asian imports, though raw materials will still come from China"
-      ],
-      "sources": [
-        {
-          "name": "RFI English",
-          "lean": "Center",
-          "framing_note": "Detailed coverage of both consumer impact and industrial policy rationale",
-          "url": "https://www.rfi.fr/en/international/20270101-fewer-migrants-arrived-in-europe-by-sea-in-2026-but-death-toll-rose-warns-un"
+          "framing_note": "Emphasized human rights concerns and junta's curtailment of civic freedoms",
+          "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport"
         }
       ]
     }
   ],
   "additional_stories": [
     {
-      "headline": "Tens of thousands of Mahamid Arabs flee Niger ahead of mass expulsion deadline over alleged jihadist ties",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
-    },
-    {
-      "headline": "Lithuania assumes EU Council presidency with defense, Ukraine support, and budget negotiations as top priorities",
-      "source": "RFI English",
-      "url": "https://www.rfi.fr/en/international/20270101-lithuania-takes-the-helm-a-frontline-state-chairs-the-eu"
-    },
-    {
-      "headline": "Tour bus crash in eastern Turkey kills 23 people after vehicle plunges 50 meters down icy mountain slope",
+      "headline": "Tour bus crash in eastern Turkey kills 23 after vehicle plunges 50 meters down icy mountain slope",
       "source": "BBC Europe",
       "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o"
     },
     {
-      "headline": "Switzerland marks one year since Crans-Montana bar fire that killed 41 people on New Year's Eve 2026",
-      "source": "BBC Europe",
-      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o"
-    },
-    {
-      "headline": "Bangladesh PM Tarique Rahman calls for reset in ties with India amid tensions over Sheikh Hasina's attempted return",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece"
-    },
-    {
-      "headline": "Iran announces regional security summit with Saudi Arabia, Egypt, Turkey, Qatar, and Pakistan amid US tension",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters"
-    },
-    {
-      "headline": "Trump says 'nothing imminent' planned against Iran after reports he was weighing renewed military strikes",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o"
-    },
-    {
-      "headline": "UN reports fewer migrants reached Europe by sea in 2026 but death toll rose to at least 4,400 worldwide",
+      "headline": "French prosecutors link four Christmas cyberattacks to same hacker operating under name '0xRuby', potentially exposing millions of personal records",
       "source": "RFI English",
-      "url": "https://www.rfi.fr/en/international/20270101-fewer-migrants-arrived-in-europe-by-sea-in-2026-but-death-toll-rose-warns-un"
+      "url": "https://www.rfi.fr/en/france/20270101-french-prosecutors-suspect-same-hacker-behind-four-christmas-cyberattacks"
     },
     {
-      "headline": "New AI safety reporting laws take effect in New York and Illinois requiring rapid disclosure of breaches",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d"
+      "headline": "France's Constitutional Council upholds reform allowing more victims of nuclear tests in Algeria and Polynesia to claim compensation",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/france/20270101-france-clears-way-for-more-victims-of-its-nuclear-tests-to-claim-compensation"
     },
     {
-      "headline": "Chinese court declares Evergrande's onshore unit bankrupt, marking milestone in property sector crisis",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc"
+      "headline": "Four dead and 14 missing after migrant boat capsizes off Comoros island while heading to French territory Mayotte",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/four-dead-14-missing-in-comoros-boat-capsize/article71883285.ece"
+    },
+    {
+      "headline": "One year after Swiss ski resort fire killed 41 young people, 17 individuals including bar owners and mayor under investigation",
+      "source": "BBC Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o"
+    },
+    {
+      "headline": "Western Sahara ceasefire remains unmonitored two months after UN peacekeeping mission ended, raising concerns about durability",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/africa/20270102-western-sahara-s-uneasy-truce-two-months-on-from-un-peacekeepers-departure"
+    },
+    {
+      "headline": "Corsican crime figure Joseph Menconi shot dead in Cannes; suspect arrested within an hour",
+      "source": "BBC Europe",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo"
+    },
+    {
+      "headline": "Mining rush for clean energy minerals threatens indigenous communities across Congo Basin's 240 million hectares of concessions",
+      "source": "RFI English",
+      "url": "https://www.rfi.fr/en/africa/20270102-green-minerals-rush-squeezes-congo-basin-s-indigenous-peoples"
+    },
+    {
+      "headline": "Cuba defends drone program as 'defensive' following US strike on military facility in Havana",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo"
+    },
+    {
+      "headline": "The Economist argues UN's inability to select new leader reflects deeper institutional crisis",
+      "source": "The Economist",
+      "url": "https://www.economist.com/international/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise"
     }
   ]
 }

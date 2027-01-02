@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aiashley — Global Digest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@300;400&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* ─── TOKENS ─── */
+        :root {
+            --bg:          #0D0D0D;
+            --bg-card:     #141414;
+            --bg-surface:  #1A1A1A;
+            --border:      #2A2A2A;
+            --border-subtle: #1E1E1E;
+            --text-primary:   #F0EDE8;
+            --text-secondary: #8A8480;
+            --text-tertiary:  #5A5550;
+            --gold:        #C17D3C;
+            --gold-dim:    #C17D3C30;
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body:    'IBM Plex Sans', sans-serif;
+            --font-mono:    'IBM Plex Mono', monospace;
+        }
+
+        /* ─── RESET ─── */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: var(--bg);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-weight: 300;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* ─── GRAIN OVERLAY ─── */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.4;
+        }
+
+        /* ─── LAYOUT ─── */
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ─── HEADER ─── */
+        header {
+            padding: 64px 0 48px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .masthead {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 32px;
+        }
+
+        .wordmark {
+            font-family: var(--font-mono);
+            font-weight: 300;
+            font-size: 13px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+        }
+
+        .edition-info {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .header-title {
+            font-family: var(--font-display);
+            font-size: clamp(36px, 6vw, 58px);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .header-subtitle {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        /* ─── DAILY BRIEF ─── */
+        .brief-section {
+            padding: 40px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .section-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-label::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        .daily-brief-text {
+            font-family: var(--font-display);
+            font-size: 17px;
+            font-weight: 400;
+            line-height: 1.75;
+            color: var(--text-primary);
+            max-width: 720px;
+        }
+
+        .daily-brief-text cite {
+            font-style: normal;
+            color: var(--gold);
+            font-size: 0.85em;
+            font-family: var(--font-mono);
+            vertical-align: super;
+            font-size: 10px;
+            letter-spacing: 0.05em;
+        }
+
+        /* ─── TOP STORIES ─── */
+        .stories-section {
+            padding: 40px 0;
+        }
+
+        .story-card {
+            padding: 32px 0;
+            border-bottom: 1px solid var(--border-subtle);
+            position: relative;
+        }
+
+        .story-card::before {
+            content: '';
+            position: absolute;
+            left: -24px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--cat-color, var(--gold));
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+
+        .story-card:hover::before {
+            opacity: 1;
+        }
+
+        .story-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .story-number {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        .category-tag {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            border: 1px solid;
+            border-radius: 2px;
+        }
+
+        .story-headline {
+            font-family: var(--font-display);
+            font-size: clamp(20px, 3vw, 26px);
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+            letter-spacing: -0.01em;
+        }
+
+        .story-bullets {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .story-bullets li {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            padding: 4px 0 4px 16px;
+            position: relative;
+            font-weight: 300;
+        }
+
+        .story-bullets li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--text-tertiary);
+            font-size: 12px;
+        }
+
+        .source-coverage {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .coverage-label {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text-tertiary);
+            padding-top: 5px;
+            white-space: nowrap;
+        }
+
+        .source-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .source-chip {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            padding: 4px 10px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            border-radius: 2px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.15s;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .source-chip:hover {
+            border-color: var(--gold);
+            color: var(--text-primary);
+            background: var(--gold-dim);
+        }
+
+        .framing-note {
+            font-size: 9px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.05em;
+            font-style: italic;
+        }
+
+        /* ─── ADDITIONAL STORIES ─── */
+        .additional-section {
+            padding: 40px 0 80px;
+        }
+
+        .additional-list {
+            list-style: none;
+        }
+
+        .additional-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .additional-item a {
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            line-height: 1.5;
+            transition: color 0.15s;
+            flex: 1;
+        }
+
+        .additional-item a:hover {
+            color: var(--text-primary);
+        }
+
+        .additional-source {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+            white-space: nowrap;
+        }
+
+        /* ─── FOOTER ─── */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 32px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-brand {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.15em;
+        }
+
+        .footer-brand span {
+            color: var(--gold);
+        }
+
+        .footer-meta {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--text-tertiary);
+            letter-spacing: 0.08em;
+        }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 600px) {
+            .masthead { flex-direction: column; gap: 8px; }
+            .additional-item { flex-direction: column; gap: 4px; }
+            footer { flex-direction: column; gap: 12px; text-align: center; }
+        }
+
+        /* ─── FADE IN ─── */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .story-card, .brief-section, .additional-section {
+            animation: fadeUp 0.4s ease both;
+        }
+
+        .story-card:nth-child(1) { animation-delay: 0.05s; }
+        .story-card:nth-child(2) { animation-delay: 0.10s; }
+        .story-card:nth-child(3) { animation-delay: 0.15s; }
+        .story-card:nth-child(4) { animation-delay: 0.20s; }
+        .story-card:nth-child(5) { animation-delay: 0.25s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <div class="masthead">
+                <span class="wordmark">aiashley — global digest</span>
+                <span class="edition-info">Generated 12:59 UTC</span>
+            </div>
+            <h1 class="header-title">Saturday, January 02, 2027</h1>
+            <p class="header-subtitle">International News · 16 Sources · 4 Regions</p>
+        </header>
+
+        <section class="brief-section">
+            <div class="section-label">Daily Brief</div>
+            <p class="daily-brief-text">The dominant story of the day is the resumption of major US-Israeli military operations against Iran, with strikes targeting Supreme Leader Mojtaba Khamenei and killing at least 97 people according to Tehran [BBC, France 24, Al Jazeera]. The US deployed the GBU-43 'Mother of All Bombs' for only its second combat use, while Iran has launched retaliatory strikes across the Gulf region, disrupting air travel and prompting emergency measures at Qatari energy ports [Financial Times, The Hindu]. European and Asian allies have called for restraint as fears mount over energy supply disruptions [Financial Times]. The conflict overshadows other significant developments: a one-month humanitarian ceasefire in eastern DR Congo offers hope for containing the Ebola outbreak that has killed over 7,000 [The Guardian], while UN peacekeepers have begun withdrawing from southern Lebanon after nearly five decades [RFI]. A Russia-Ukraine prisoner exchange proceeded during a fragile New Year ceasefire, though both sides report violations [BBC]. In Niger, tens of thousands of Mahamid Arabs have fled ahead of a mass expulsion deadline, raising concerns about statelessness [The Guardian].</p>
+        </section>
+
+        <section class="stories-section">
+            <div class="section-label">Top Stories</div>
+            
+        <article class="story-card" style="--cat-color: #B05A5A">
+            <div class="story-meta">
+                <span class="story-number">01</span>
+                <span class="category-tag" style="color: #B05A5A; border-color: #B05A5A40">Conflict</span>
+            </div>
+            <h2 class="story-headline">US and Israel Launch Major Strikes on Iran, Targeting Supreme Leader; Tehran Retaliates Across Region</h2>
+            <ul class="story-bullets"><li>US and Israel launched coordinated missile, aerial, and drone strikes on Iran overnight, with explosions reported in Tehran, Mashhad, and Isfahan; Iran's health ministry reports 97 killed and 389 wounded</li><li>The US deployed the GBU-43 'Mother of All Bombs' on an Iranian island — only the second combat use of the weapon; Israeli military confirms over 200 aircraft participated in 'Operation True Alliance'</li><li>Israel confirmed it targeted Supreme Leader Mojtaba Khamenei; President Trump said there was a '50-50, maybe 70-30' chance Khamenei was killed; Iran's former nuclear negotiator Saeed Jalili reported killed</li><li>Iran launched retaliatory strikes against targets in Israel, Saudi Arabia, UAE, Qatar, Kuwait, and Jordan; QatarEnergy suspended all port operations; major Gulf airlines cancelled dozens of flights</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC World<span class="framing-note">Focused on military details and Trump's political motivations ahead of Congress change</span>
+            </a>
+            <a href="https://www.france24.com/en/the-war-in-iran-reignites-with-very-intensive-strikes-by-the-us-and-israel" target="_blank" rel="noopener" class="source-chip lean-center">
+                France 24<span class="framing-note">Emphasized casualty figures and humanitarian impact; featured regional analyst perspectives</span>
+            </a>
+            <a href="https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1" target="_blank" rel="noopener" class="source-chip lean-centerright">
+                Financial Times<span class="framing-note">Highlighted economic implications including energy price shock and rift with western allies</span>
+            </a>
+            <a href="https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                Al Jazeera<span class="framing-note">Emphasized Iranian sovereignty violations and featured Iranian official statements on retaliation</span>
+            </a>
+            <a href="https://www.thehindu.com/news/international/irans-supreme-leader-mojtaba-khamenei-targeted-us-israel-strikes-army-assessment/article71883341.ece" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                The Hindu<span class="framing-note">Included Indian angle with embassy advisory and rejection of US claims about Iranian plots in India</span>
+            </a>
+            <a href="https://www.abc.net.au/news/2027-01-02/sa-police-union-president-supports-members-after-custody-death/107551378" target="_blank" rel="noopener" class="source-chip lean-center">
+                ABC Australia<span class="framing-note">Analysis focused on questioning Trump's strategic coherence and timing related to Congress</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #B05A5A">
+            <div class="story-meta">
+                <span class="story-number">02</span>
+                <span class="category-tag" style="color: #B05A5A; border-color: #B05A5A40">Conflict</span>
+            </div>
+            <h2 class="story-headline">DR Congo and Rebel Alliance Agree to One-Month Humanitarian Ceasefire Amid Ebola Crisis</h2>
+            <ul class="story-bullets"><li>The DRC government and the Front for the Refoundation of the Nation (FRN) rebel alliance agreed to a ceasefire covering North Kivu and South Kivu provinces, effective late Thursday</li><li>The ceasefire aims to facilitate humanitarian access in a region where conflict has hampered efforts to contain an Ebola outbreak that has caused 14,324 confirmed cases and over 7,000 deaths since May</li><li>The US, Qatar, Switzerland, and Togo (on behalf of the African Union) brokered the agreement; former President Joseph Kabila leads the FRN</li><li>More than 5 million people have been displaced by the conflict since rebel groups, backed by Rwanda, took over two major cities in early 2025</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                The Guardian<span class="framing-note">Emphasized humanitarian dimensions and Ebola crisis context</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #C17D3C">
+            <div class="story-meta">
+                <span class="story-number">03</span>
+                <span class="category-tag" style="color: #C17D3C; border-color: #C17D3C40">Geopolitics</span>
+            </div>
+            <h2 class="story-headline">UN Peacekeepers Begin Year-Long Withdrawal from Southern Lebanon After Nearly 50 Years</h2>
+            <ul class="story-bullets"><li>UNIFIL announced it has begun a gradual withdrawal from Lebanon following the expiry of its mandate on December 31, with full withdrawal expected by end of 2027</li><li>The force was deployed in 1978 to act as a buffer between Israel and Lebanon and has been central to international stability efforts in the region</li><li>The UN Security Council authorized continued support operations during the transition period to minimize security risks</li><li>French President Macron met with Lebanese President Aoun to discuss post-UNIFIL arrangements</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.rfi.fr/en/france/20270101-french-prosecutors-suspect-same-hacker-behind-four-christmas-cyberattacks" target="_blank" rel="noopener" class="source-chip lean-center">
+                RFI English<span class="framing-note">Straightforward reporting on procedural aspects of withdrawal</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #B05A5A">
+            <div class="story-meta">
+                <span class="story-number">04</span>
+                <span class="category-tag" style="color: #B05A5A; border-color: #B05A5A40">Conflict</span>
+            </div>
+            <h2 class="story-headline">Russia and Ukraine Exchange Prisoners as New Year Ceasefire Holds Despite Reported Violations</h2>
+            <ul class="story-bullets"><li>Russia and Ukraine exchanged hundreds of prisoners on the first day of a New Year ceasefire that began at 23:00 Wednesday and was set to last until the evening of January 1</li><li>Ukrainian officials reported three people killed and 11 injured since the ceasefire began; a drone attack in Kharkiv killed a 16-year-old boy</li><li>Moscow accused Kyiv of hundreds of violations but acknowledged an overall decrease in fire intensity; Ukraine noted no massive missile, bomb, or drone attacks</li><li>Residents in Kyiv experienced a relatively peaceful night without air raid sirens, though power cuts continued</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener" class="source-chip lean-center">
+                BBC Europe<span class="framing-note">Balanced reporting of claims from both sides; included civilian perspectives from Kyiv</span>
+            </a></div>
+            </div>
+        </article>
+        <article class="story-card" style="--cat-color: #9E7B4A">
+            <div class="story-meta">
+                <span class="story-number">05</span>
+                <span class="category-tag" style="color: #9E7B4A; border-color: #9E7B4A40">Society</span>
+            </div>
+            <h2 class="story-headline">Tens of Thousands of Mahamid Arabs Flee Niger Ahead of Mass Expulsion Deadline</h2>
+            <ul class="story-bullets"><li>Approximately 27,000 Mahamid Arabs have crossed into Nigeria's Yobe state and another 10,000 have fled to Chad ahead of a December 31 expulsion deadline</li><li>Niger's Interior Minister announced the expulsion in April, alleging some Mahamid members supported jihadist groups in the Lake Chad basin; the community denies the allegations</li><li>The government has stripped Mahamid community members of civil status papers and withdrawn social services</li><li>Human Rights Watch and other groups warn the expulsion could leave thousands stateless and accused the junta of depriving the community of equal access to water, education, and healthcare</li></ul>
+            <div class="source-coverage">
+                <span class="coverage-label">Coverage</span>
+                <div class="source-chips">
+            <a href="https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport" target="_blank" rel="noopener" class="source-chip lean-centerleft">
+                The Guardian<span class="framing-note">Emphasized human rights concerns and junta's curtailment of civic freedoms</span>
+            </a></div>
+            </div>
+        </article>
+        </section>
+
+        <section class="additional-section">
+            <div class="section-label">Also Today</div>
+            <ul class="additional-list">
+                
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/cxg55q0zp831o" target="_blank" rel="noopener">Tour bus crash in eastern Turkey kills 23 after vehicle plunges 50 meters down icy mountain slope</a>
+            <span class="additional-source">BBC Europe</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.rfi.fr/en/france/20270101-french-prosecutors-suspect-same-hacker-behind-four-christmas-cyberattacks" target="_blank" rel="noopener">French prosecutors link four Christmas cyberattacks to same hacker operating under name '0xRuby', potentially exposing millions of personal records</a>
+            <span class="additional-source">RFI English</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.rfi.fr/en/france/20270101-france-clears-way-for-more-victims-of-its-nuclear-tests-to-claim-compensation" target="_blank" rel="noopener">France's Constitutional Council upholds reform allowing more victims of nuclear tests in Algeria and Polynesia to claim compensation</a>
+            <span class="additional-source">RFI English</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.thehindu.com/news/international/four-dead-14-missing-in-comoros-boat-capsize/article71883285.ece" target="_blank" rel="noopener">Four dead and 14 missing after migrant boat capsizes off Comoros island while heading to French territory Mayotte</a>
+            <span class="additional-source">The Hindu</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o" target="_blank" rel="noopener">One year after Swiss ski resort fire killed 41 young people, 17 individuals including bar owners and mayor under investigation</a>
+            <span class="additional-source">BBC Europe</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.rfi.fr/en/africa/20270102-western-sahara-s-uneasy-truce-two-months-on-from-un-peacekeepers-departure" target="_blank" rel="noopener">Western Sahara ceasefire remains unmonitored two months after UN peacekeeping mission ended, raising concerns about durability</a>
+            <span class="additional-source">RFI English</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/c64ggenxepklo" target="_blank" rel="noopener">Corsican crime figure Joseph Menconi shot dead in Cannes; suspect arrested within an hour</a>
+            <span class="additional-source">BBC Europe</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.rfi.fr/en/africa/20270102-green-minerals-rush-squeezes-congo-basin-s-indigenous-peoples" target="_blank" rel="noopener">Mining rush for clean energy minerals threatens indigenous communities across Congo Basin's 240 million hectares of concessions</a>
+            <span class="additional-source">RFI English</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.bbc.co.uk/news/articles/c94ggked2rzjo" target="_blank" rel="noopener">Cuba defends drone program as 'defensive' following US strike on military facility in Havana</a>
+            <span class="additional-source">BBC World</span>
+        </li>
+        <li class="additional-item">
+            <a href="https://www.economist.com/international/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise" target="_blank" rel="noopener">The Economist argues UN's inability to select new leader reflects deeper institutional crisis</a>
+            <span class="additional-source">The Economist</span>
+        </li>
+            </ul>
+        </section>
+
+        <footer>
+            <span class="footer-brand"><span>aiashley</span> · global digest</span>
+            <span class="footer-meta">Built with Reuters · BBC · Le Monde · Al Jazeera + 12 more</span>
+        </footer>
+
+    </div>
+</body>
+</html>
